@@ -1,0 +1,3001 @@
+customer_id,churn_probability,risk_tier,tenure_months,monthly_charges,contract,num_support_tickets,satisfaction_score
+CUST-01175,0.9784,High,1,104.21,Month-to-month,3,1
+CUST-02095,0.977,High,12,97.81,Month-to-month,1,1
+CUST-01055,0.9736,High,6,73.71,Month-to-month,1,1
+CUST-02364,0.9665,High,9,63.68,Month-to-month,4,1
+CUST-01316,0.9643,High,22,149.04,Month-to-month,1,5
+CUST-02909,0.9624,High,10,65.88,Month-to-month,0,1
+CUST-00157,0.9609,High,9,157.43,Month-to-month,1,4
+CUST-00139,0.9606,High,25,117.33,Month-to-month,1,1
+CUST-00327,0.9577,High,17,103.28,Month-to-month,3,2
+CUST-02442,0.9571,High,1,89.88,Two year,3,3
+CUST-00637,0.956,High,17,96.12,Month-to-month,2,5
+CUST-01697,0.955,High,34,150.15,Month-to-month,1,3
+CUST-00439,0.9545,High,6,56.5,Month-to-month,2,1
+CUST-02308,0.9539,High,11,83.38,Month-to-month,1,2
+CUST-00465,0.9519,High,1,68.35,Month-to-month,2,2
+CUST-00142,0.951,High,16,103.98,Month-to-month,1,3
+CUST-01889,0.951,High,5,86.18,Month-to-month,2,4
+CUST-01289,0.9508,High,8,65.0,Month-to-month,1,2
+CUST-01452,0.9504,High,3,126.64,Month-to-month,0,8
+CUST-01076,0.95,High,12,101.37,Month-to-month,1,1
+CUST-02315,0.9483,High,17,102.71,Month-to-month,1,3
+CUST-01798,0.9464,High,14,119.33,Month-to-month,0,3
+CUST-00752,0.9462,High,11,99.39,Month-to-month,1,2
+CUST-00604,0.9462,High,10,81.39,Month-to-month,2,1
+CUST-02006,0.946,High,10,131.92,One year,1,1
+CUST-01550,0.9452,High,1,92.19,Month-to-month,3,1
+CUST-01520,0.9445,High,33,138.99,Month-to-month,2,1
+CUST-00182,0.9441,High,11,85.09,Month-to-month,1,6
+CUST-02554,0.9432,High,14,121.68,Month-to-month,0,3
+CUST-01913,0.9431,High,1,25.68,Month-to-month,2,5
+CUST-00498,0.9429,High,27,33.92,Month-to-month,4,1
+CUST-00429,0.9425,High,2,23.16,Month-to-month,3,5
+CUST-00678,0.9424,High,6,95.39,Month-to-month,1,3
+CUST-00117,0.9417,High,3,70.88,Month-to-month,2,4
+CUST-02133,0.9414,High,37,124.03,Month-to-month,3,4
+CUST-02200,0.9406,High,12,70.13,Month-to-month,2,1
+CUST-01186,0.9406,High,22,65.31,Month-to-month,3,1
+CUST-00705,0.9404,High,10,88.15,Month-to-month,1,1
+CUST-00111,0.9402,High,20,70.75,Month-to-month,0,1
+CUST-00371,0.9385,High,24,92.42,Month-to-month,2,1
+CUST-02764,0.938,High,3,34.23,Month-to-month,1,4
+CUST-00272,0.9376,High,2,69.08,Month-to-month,1,2
+CUST-00436,0.9366,High,9,52.55,Month-to-month,3,6
+CUST-01993,0.9362,High,21,128.23,Month-to-month,2,1
+CUST-02311,0.936,High,20,56.82,Month-to-month,2,6
+CUST-00583,0.9356,High,8,127.49,Month-to-month,1,10
+CUST-00469,0.9352,High,13,95.99,Month-to-month,3,4
+CUST-00540,0.9351,High,2,136.42,Two year,2,6
+CUST-00580,0.9345,High,8,78.84,Month-to-month,1,3
+CUST-01953,0.9336,High,6,73.88,One year,5,1
+CUST-02259,0.9335,High,1,83.66,Month-to-month,1,1
+CUST-00873,0.9322,High,9,77.82,Month-to-month,1,6
+CUST-02186,0.932,High,21,25.68,Month-to-month,3,1
+CUST-02322,0.9316,High,3,15.0,Month-to-month,0,2
+CUST-00543,0.9311,High,14,83.02,Month-to-month,0,5
+CUST-02041,0.9301,High,21,62.69,Month-to-month,1,3
+CUST-01229,0.93,High,11,108.61,Month-to-month,1,6
+CUST-01702,0.9297,High,13,86.4,Month-to-month,2,2
+CUST-02550,0.9292,High,10,104.99,Two year,1,1
+CUST-02780,0.9288,High,4,89.22,Month-to-month,1,1
+CUST-01466,0.9281,High,8,96.96,Month-to-month,2,8
+CUST-01949,0.9276,High,1,84.8,One year,2,3
+CUST-00831,0.9256,High,18,83.4,Month-to-month,1,3
+CUST-01046,0.9247,High,11,97.58,Month-to-month,1,3
+CUST-00077,0.9243,High,24,92.48,Month-to-month,1,2
+CUST-02505,0.9232,High,4,62.82,One year,6,8
+CUST-02776,0.9231,High,22,87.99,Month-to-month,3,1
+CUST-02712,0.9231,High,2,88.21,Month-to-month,1,5
+CUST-01772,0.9231,High,27,115.3,Month-to-month,3,6
+CUST-01543,0.9223,High,7,128.98,Month-to-month,0,10
+CUST-01836,0.9215,High,10,88.61,Month-to-month,2,4
+CUST-01852,0.9215,High,18,89.43,Month-to-month,2,1
+CUST-00823,0.9208,High,10,103.15,Month-to-month,2,4
+CUST-00280,0.9201,High,6,73.34,Month-to-month,1,6
+CUST-02366,0.9193,High,7,62.33,Month-to-month,4,8
+CUST-00937,0.9189,High,12,56.74,Month-to-month,1,3
+CUST-02273,0.9184,High,22,155.36,One year,1,7
+CUST-02790,0.9183,High,60,113.97,Month-to-month,3,1
+CUST-02177,0.9182,High,8,62.09,Month-to-month,1,4
+CUST-01851,0.9174,High,6,54.81,Month-to-month,0,1
+CUST-01052,0.9163,High,26,121.2,Month-to-month,2,4
+CUST-00832,0.9152,High,18,104.24,Month-to-month,0,2
+CUST-02026,0.9149,High,34,102.44,Month-to-month,1,6
+CUST-02529,0.9148,High,7,105.9,One year,4,5
+CUST-01639,0.9144,High,13,130.4,Month-to-month,1,7
+CUST-01096,0.913,High,6,58.6,Month-to-month,1,4
+CUST-01926,0.9127,High,10,82.78,Month-to-month,2,3
+CUST-01382,0.9121,High,21,102.88,Month-to-month,0,2
+CUST-00546,0.912,High,4,103.68,Month-to-month,3,5
+CUST-01523,0.9116,High,14,64.13,Month-to-month,1,2
+CUST-00350,0.9114,High,12,98.82,Month-to-month,2,4
+CUST-02182,0.9108,High,18,119.94,One year,1,3
+CUST-00303,0.9099,High,1,51.1,Month-to-month,3,5
+CUST-01035,0.9093,High,5,102.72,Month-to-month,2,9
+CUST-02951,0.9093,High,3,112.85,Month-to-month,0,8
+CUST-02699,0.9093,High,10,101.57,Month-to-month,2,4
+CUST-01122,0.9091,High,6,99.04,Month-to-month,1,10
+CUST-01694,0.9088,High,29,65.98,Month-to-month,1,2
+CUST-01693,0.9077,High,47,82.55,Month-to-month,2,1
+CUST-01215,0.9075,High,6,62.81,Month-to-month,1,2
+CUST-01917,0.907,High,21,88.76,Month-to-month,0,3
+CUST-00497,0.907,High,9,97.24,Month-to-month,1,2
+CUST-02727,0.9058,High,10,81.99,Month-to-month,1,2
+CUST-02483,0.9057,High,13,44.87,Month-to-month,1,4
+CUST-00369,0.9057,High,2,43.72,Month-to-month,2,4
+CUST-01979,0.9057,High,5,61.48,Month-to-month,1,1
+CUST-02765,0.9054,High,15,49.32,Month-to-month,2,3
+CUST-01367,0.9054,High,22,125.26,Month-to-month,1,1
+CUST-00431,0.9053,High,6,100.74,Month-to-month,0,6
+CUST-02229,0.9052,High,21,148.79,One year,1,2
+CUST-00170,0.9049,High,2,102.34,Two year,0,3
+CUST-02544,0.9048,High,28,137.16,Month-to-month,0,2
+CUST-01342,0.9046,High,10,99.09,One year,3,2
+CUST-01624,0.9044,High,2,54.33,One year,1,4
+CUST-01359,0.9041,High,8,92.59,Month-to-month,1,1
+CUST-01807,0.9036,High,1,15.0,Month-to-month,2,5
+CUST-00519,0.9035,High,34,117.25,Month-to-month,1,3
+CUST-00365,0.9034,High,9,43.61,Month-to-month,2,7
+CUST-00839,0.9033,High,2,54.78,Month-to-month,1,4
+CUST-00262,0.9032,High,13,28.07,Month-to-month,3,1
+CUST-00201,0.9028,High,27,141.61,Month-to-month,0,1
+CUST-02090,0.9026,High,2,87.05,Month-to-month,1,6
+CUST-01392,0.9025,High,38,112.93,Month-to-month,0,1
+CUST-00068,0.9023,High,27,64.89,Month-to-month,0,1
+CUST-00121,0.9022,High,32,105.69,Month-to-month,2,2
+CUST-01656,0.9021,High,17,92.46,Month-to-month,2,6
+CUST-01594,0.9021,High,2,67.73,Month-to-month,1,1
+CUST-00075,0.9012,High,49,130.26,Month-to-month,1,2
+CUST-01677,0.9009,High,11,107.97,Month-to-month,1,4
+CUST-00957,0.9003,High,29,47.65,Month-to-month,2,5
+CUST-00052,0.8992,High,14,86.44,Month-to-month,1,4
+CUST-01473,0.899,High,32,105.35,Month-to-month,2,5
+CUST-01225,0.8979,High,30,25.43,Month-to-month,3,1
+CUST-02819,0.8976,High,10,58.65,Month-to-month,3,8
+CUST-00188,0.8969,High,28,105.09,Month-to-month,1,6
+CUST-01358,0.8964,High,10,93.4,One year,1,4
+CUST-02667,0.8963,High,18,100.3,Month-to-month,0,6
+CUST-02013,0.896,High,11,102.87,One year,1,2
+CUST-00426,0.8959,High,15,78.0,Month-to-month,1,5
+CUST-01774,0.8958,High,28,96.09,Month-to-month,0,1
+CUST-01590,0.8956,High,3,112.71,Month-to-month,4,10
+CUST-01872,0.8955,High,15,68.96,Month-to-month,1,4
+CUST-01942,0.8954,High,18,94.75,Two year,4,2
+CUST-01791,0.8954,High,42,104.48,Month-to-month,4,2
+CUST-00889,0.8951,High,2,115.06,Month-to-month,0,2
+CUST-01787,0.8945,High,15,44.69,Two year,2,1
+CUST-00192,0.8945,High,45,108.19,Month-to-month,2,3
+CUST-00898,0.8937,High,4,79.72,Month-to-month,2,2
+CUST-02339,0.8929,High,4,95.18,Month-to-month,1,10
+CUST-02106,0.8926,High,20,120.3,Month-to-month,4,7
+CUST-00413,0.8925,High,20,51.51,Month-to-month,0,2
+CUST-01338,0.8922,High,22,62.27,Month-to-month,1,5
+CUST-02594,0.8919,High,7,53.75,Month-to-month,1,1
+CUST-01411,0.8912,High,5,15.0,Month-to-month,0,2
+CUST-00250,0.8909,High,3,65.08,Month-to-month,1,6
+CUST-01553,0.8899,High,38,57.37,Month-to-month,4,4
+CUST-00891,0.8891,High,8,89.55,Month-to-month,2,1
+CUST-02618,0.8889,High,4,55.57,One year,2,6
+CUST-02178,0.8881,High,35,110.09,Month-to-month,2,4
+CUST-01485,0.8867,High,30,66.04,Month-to-month,0,3
+CUST-02222,0.8859,High,11,86.85,Month-to-month,1,4
+CUST-00066,0.8858,High,24,102.37,Month-to-month,1,4
+CUST-02723,0.8852,High,9,27.49,Month-to-month,1,4
+CUST-01190,0.8847,High,1,141.78,Month-to-month,0,7
+CUST-00581,0.8846,High,7,97.68,Two year,1,7
+CUST-01630,0.8839,High,10,99.08,Month-to-month,1,9
+CUST-01551,0.8838,High,20,140.79,One year,3,6
+CUST-01200,0.8838,High,45,83.49,Month-to-month,1,2
+CUST-00575,0.8837,High,1,73.41,Two year,1,2
+CUST-02954,0.8836,High,32,47.44,Month-to-month,1,1
+CUST-00574,0.8834,High,4,58.09,Month-to-month,1,7
+CUST-02823,0.8832,High,10,93.94,Month-to-month,0,7
+CUST-00462,0.8825,High,10,100.81,Month-to-month,0,7
+CUST-02993,0.8819,High,14,29.67,Month-to-month,2,8
+CUST-02683,0.8818,High,28,78.55,Month-to-month,4,3
+CUST-00881,0.8817,High,7,114.38,Month-to-month,2,7
+CUST-00187,0.8808,High,12,66.42,Month-to-month,1,1
+CUST-00908,0.8802,High,13,58.37,Two year,1,1
+CUST-02595,0.8789,High,22,87.16,Month-to-month,3,6
+CUST-01368,0.8787,High,33,127.73,Month-to-month,1,1
+CUST-02630,0.8784,High,3,92.64,One year,1,1
+CUST-01128,0.8782,High,46,112.3,Month-to-month,2,6
+CUST-01969,0.8779,High,60,126.31,Month-to-month,1,4
+CUST-01610,0.8779,High,9,44.64,Month-to-month,1,5
+CUST-01739,0.8778,High,1,100.74,Month-to-month,0,8
+CUST-00306,0.8778,High,10,65.67,Month-to-month,0,2
+CUST-01581,0.8778,High,22,107.79,One year,1,1
+CUST-00564,0.8768,High,13,67.91,Two year,0,1
+CUST-00238,0.8762,High,31,141.24,Month-to-month,0,7
+CUST-00148,0.8759,High,17,75.86,One year,3,5
+CUST-00538,0.8758,High,9,67.25,Month-to-month,1,1
+CUST-02658,0.8758,High,20,99.24,Month-to-month,1,7
+CUST-02340,0.8752,High,7,68.5,Month-to-month,0,6
+CUST-00474,0.8751,High,34,108.81,Two year,3,4
+CUST-01664,0.8749,High,40,86.38,Month-to-month,4,5
+CUST-02792,0.8746,High,12,57.0,One year,0,1
+CUST-02399,0.8728,High,18,57.75,Month-to-month,1,2
+CUST-01655,0.8721,High,12,78.62,Month-to-month,5,3
+CUST-00552,0.8716,High,28,123.32,One year,0,4
+CUST-01167,0.8714,High,2,110.59,Two year,1,7
+CUST-01235,0.8712,High,46,111.97,Month-to-month,0,3
+CUST-02975,0.871,High,2,127.24,Month-to-month,0,5
+CUST-00924,0.8709,High,11,54.49,Month-to-month,0,8
+CUST-01588,0.8709,High,6,85.69,Month-to-month,0,4
+CUST-01236,0.8708,High,25,98.63,Month-to-month,2,1
+CUST-00595,0.8701,High,23,80.99,Month-to-month,2,1
+CUST-01652,0.8701,High,2,106.46,Month-to-month,0,7
+CUST-00838,0.87,High,15,47.5,Month-to-month,0,5
+CUST-01556,0.8698,High,12,53.0,Month-to-month,3,10
+CUST-02537,0.8698,High,24,100.35,Month-to-month,1,4
+CUST-00877,0.8697,High,39,153.02,Two year,0,1
+CUST-01527,0.8693,High,23,76.32,Month-to-month,1,6
+CUST-01663,0.8692,High,14,90.63,Month-to-month,1,3
+CUST-00993,0.8687,High,14,86.23,Month-to-month,2,6
+CUST-01309,0.8684,High,30,94.77,Month-to-month,1,8
+CUST-01563,0.8678,High,18,82.06,Month-to-month,0,6
+CUST-00663,0.8658,High,3,45.73,Month-to-month,2,9
+CUST-02220,0.8657,High,14,72.39,One year,2,6
+CUST-02891,0.8654,High,11,64.01,Month-to-month,1,2
+CUST-01220,0.8653,High,32,83.62,Month-to-month,1,4
+CUST-00506,0.8653,High,33,84.55,Month-to-month,1,2
+CUST-02845,0.8646,High,33,70.31,Month-to-month,0,2
+CUST-01132,0.8644,High,48,134.76,Month-to-month,4,2
+CUST-01605,0.8642,High,9,61.3,One year,2,8
+CUST-00418,0.8642,High,9,124.27,Month-to-month,0,7
+CUST-00644,0.8637,High,35,93.16,Month-to-month,4,7
+CUST-02328,0.8631,High,12,71.28,Month-to-month,1,1
+CUST-00041,0.8629,High,12,53.01,Month-to-month,1,7
+CUST-00952,0.8628,High,22,117.27,Month-to-month,1,8
+CUST-01582,0.8627,High,16,66.43,One year,1,3
+CUST-00614,0.8626,High,28,62.15,Month-to-month,3,2
+CUST-02998,0.8626,High,25,61.97,Month-to-month,0,6
+CUST-00647,0.8624,High,33,112.03,Month-to-month,0,4
+CUST-00224,0.8624,High,15,106.85,Month-to-month,1,6
+CUST-02657,0.8614,High,5,103.81,Month-to-month,2,1
+CUST-02742,0.8614,High,7,15.0,Month-to-month,2,6
+CUST-00661,0.8611,High,13,86.65,Month-to-month,2,2
+CUST-02545,0.8604,High,58,112.89,Month-to-month,2,1
+CUST-02293,0.8602,High,17,64.66,Month-to-month,1,7
+CUST-02217,0.8601,High,32,38.58,Month-to-month,0,2
+CUST-00632,0.8599,High,24,88.88,Month-to-month,2,10
+CUST-01003,0.8599,High,40,65.36,Month-to-month,2,4
+CUST-00310,0.8596,High,8,154.29,Month-to-month,3,4
+CUST-01759,0.8596,High,41,137.02,Month-to-month,0,3
+CUST-01502,0.859,High,19,69.18,Month-to-month,3,10
+CUST-02787,0.859,High,21,76.46,Month-to-month,3,8
+CUST-00226,0.859,High,22,89.21,Month-to-month,2,1
+CUST-01446,0.8589,High,3,71.24,One year,3,8
+CUST-02375,0.8588,High,50,112.93,Month-to-month,1,3
+CUST-01744,0.8584,High,2,103.13,Month-to-month,0,10
+CUST-02261,0.8584,High,2,71.39,One year,0,3
+CUST-02460,0.858,High,5,81.86,Month-to-month,2,2
+CUST-02977,0.858,High,36,57.31,Month-to-month,2,4
+CUST-01531,0.8579,High,7,89.22,Month-to-month,1,8
+CUST-01738,0.8572,High,8,63.81,Month-to-month,2,7
+CUST-00118,0.857,High,10,100.86,One year,2,2
+CUST-02553,0.8546,High,16,90.61,One year,1,3
+CUST-00653,0.8545,High,15,97.34,Month-to-month,1,6
+CUST-01308,0.8544,High,17,122.58,Month-to-month,0,6
+CUST-00074,0.8544,High,10,35.06,Month-to-month,2,2
+CUST-02636,0.8537,High,2,17.06,Month-to-month,0,4
+CUST-02795,0.8531,High,5,46.28,One year,0,8
+CUST-00147,0.8511,High,3,85.24,Month-to-month,1,4
+CUST-02499,0.8511,High,3,51.13,Month-to-month,0,6
+CUST-02195,0.8507,High,47,88.7,Month-to-month,2,6
+CUST-02966,0.8506,High,43,91.83,Month-to-month,2,2
+CUST-00397,0.8502,High,4,64.94,Month-to-month,1,3
+CUST-00140,0.8502,High,32,37.97,Month-to-month,2,3
+CUST-01718,0.8501,High,27,75.31,Month-to-month,1,1
+CUST-01174,0.8501,High,13,70.16,Two year,1,3
+CUST-01489,0.8498,High,8,91.78,Month-to-month,1,5
+CUST-02763,0.849,High,26,168.13,Month-to-month,2,6
+CUST-00759,0.8489,High,10,50.52,Month-to-month,4,1
+CUST-01503,0.8484,High,17,79.13,Month-to-month,0,9
+CUST-02443,0.8477,High,1,24.33,Month-to-month,0,1
+CUST-00049,0.8477,High,49,129.93,Month-to-month,3,7
+CUST-02167,0.8476,High,23,71.39,Month-to-month,1,7
+CUST-01450,0.8474,High,8,86.32,Month-to-month,0,10
+CUST-01651,0.8473,High,14,77.05,Month-to-month,1,2
+CUST-01846,0.8471,High,44,85.48,Month-to-month,2,2
+CUST-01256,0.847,High,7,72.03,One year,2,2
+CUST-01614,0.8469,High,50,93.12,Month-to-month,2,3
+CUST-02116,0.8466,High,15,15.0,One year,1,2
+CUST-01493,0.8449,High,3,61.16,One year,1,7
+CUST-00386,0.8447,High,9,15.0,Month-to-month,1,7
+CUST-01356,0.8446,High,36,53.94,Month-to-month,1,2
+CUST-02038,0.8444,High,3,102.38,Month-to-month,2,1
+CUST-02489,0.8441,High,38,68.34,Month-to-month,2,5
+CUST-01202,0.8439,High,34,49.0,Month-to-month,2,1
+CUST-00346,0.8435,High,19,15.0,Month-to-month,0,1
+CUST-00646,0.8424,High,24,54.64,Month-to-month,1,2
+CUST-00032,0.8423,High,17,69.32,Month-to-month,2,4
+CUST-01307,0.8422,High,19,15.36,Month-to-month,4,1
+CUST-02581,0.8411,High,28,72.77,One year,3,3
+CUST-01576,0.8409,High,23,84.6,Month-to-month,2,3
+CUST-00137,0.8401,High,43,79.63,Month-to-month,3,2
+CUST-02856,0.8398,High,6,68.42,Month-to-month,0,6
+CUST-02272,0.8391,High,23,91.04,Month-to-month,0,4
+CUST-02802,0.8385,High,32,103.57,Month-to-month,1,1
+CUST-00256,0.8379,High,11,73.8,One year,2,1
+CUST-02650,0.8378,High,24,70.9,Two year,2,6
+CUST-02130,0.8375,High,23,53.59,Month-to-month,1,2
+CUST-02421,0.8374,High,19,55.34,One year,3,1
+CUST-02936,0.8373,High,17,77.51,Month-to-month,2,7
+CUST-00138,0.8372,High,3,77.16,Month-to-month,1,9
+CUST-00769,0.8368,High,10,135.58,Month-to-month,0,2
+CUST-01532,0.8367,High,1,118.82,Month-to-month,0,4
+CUST-02307,0.8363,High,24,97.74,One year,1,8
+CUST-00400,0.836,High,23,28.09,Month-to-month,2,3
+CUST-00357,0.8359,High,11,89.93,Month-to-month,1,9
+CUST-02665,0.8357,High,16,92.41,Two year,0,2
+CUST-00295,0.8354,High,39,102.98,Month-to-month,2,8
+CUST-01709,0.8353,High,18,42.47,Month-to-month,2,6
+CUST-01992,0.8353,High,32,91.13,Two year,3,1
+CUST-02810,0.8353,High,14,64.48,Month-to-month,1,4
+CUST-02510,0.8351,High,9,38.96,One year,1,1
+CUST-01425,0.8351,High,19,69.94,Month-to-month,0,7
+CUST-02779,0.8348,High,28,67.64,Month-to-month,2,5
+CUST-01187,0.8347,High,11,119.21,Month-to-month,0,3
+CUST-01761,0.8346,High,28,112.81,Month-to-month,0,5
+CUST-00056,0.8346,High,4,76.31,Month-to-month,1,1
+CUST-00588,0.8342,High,8,84.94,Month-to-month,2,7
+CUST-01517,0.8335,High,35,46.47,Month-to-month,1,3
+CUST-00541,0.833,High,51,56.44,Month-to-month,3,4
+CUST-00398,0.8329,High,14,101.31,Month-to-month,2,8
+CUST-01160,0.8327,High,25,119.72,Two year,1,4
+CUST-00651,0.8326,High,35,81.71,Month-to-month,3,4
+CUST-02467,0.8323,High,22,93.7,Month-to-month,2,10
+CUST-02109,0.8321,High,20,84.72,Month-to-month,3,2
+CUST-02511,0.8317,High,15,23.09,Month-to-month,1,3
+CUST-00058,0.8311,High,11,109.36,One year,3,2
+CUST-02329,0.831,High,2,123.44,Month-to-month,2,9
+CUST-02314,0.8308,High,4,86.38,One year,0,5
+CUST-00761,0.8306,High,13,72.78,Month-to-month,0,3
+CUST-02313,0.8305,High,37,82.61,Month-to-month,1,6
+CUST-02330,0.8305,High,11,55.21,Month-to-month,3,4
+CUST-00411,0.8304,High,13,96.16,Month-to-month,0,8
+CUST-01886,0.8303,High,13,63.03,Month-to-month,1,2
+CUST-01695,0.83,High,12,51.75,Month-to-month,1,4
+CUST-00209,0.8299,High,19,78.46,Month-to-month,4,4
+CUST-01880,0.8298,High,8,21.16,Month-to-month,1,8
+CUST-00623,0.8296,High,12,35.39,Month-to-month,1,9
+CUST-00222,0.8288,High,33,39.24,Month-to-month,2,4
+CUST-01541,0.8281,High,34,107.47,Two year,2,4
+CUST-01393,0.828,High,70,111.05,Month-to-month,3,2
+CUST-00717,0.8279,High,37,84.43,Month-to-month,0,7
+CUST-01769,0.8277,High,5,88.47,Month-to-month,0,6
+CUST-02045,0.8275,High,20,74.85,Month-to-month,0,9
+CUST-02860,0.8274,High,32,160.71,One year,0,7
+CUST-01995,0.8272,High,54,113.85,Month-to-month,0,2
+CUST-02203,0.8271,High,3,57.12,Month-to-month,0,6
+CUST-01958,0.8271,High,38,98.33,Month-to-month,3,8
+CUST-01090,0.8269,High,11,84.99,Month-to-month,1,3
+CUST-02681,0.826,High,9,65.62,Two year,0,4
+CUST-00180,0.826,High,36,63.89,Month-to-month,0,2
+CUST-00419,0.8259,High,22,112.76,Month-to-month,1,4
+CUST-02502,0.8248,High,8,110.21,One year,0,10
+CUST-00322,0.8246,High,8,72.86,Month-to-month,0,2
+CUST-02874,0.8242,High,16,100.65,Month-to-month,2,3
+CUST-02985,0.824,High,52,73.04,Month-to-month,1,4
+CUST-01579,0.8238,High,9,44.95,One year,1,9
+CUST-00628,0.8237,High,27,55.96,Month-to-month,0,6
+CUST-01113,0.8235,High,14,114.2,One year,1,3
+CUST-00105,0.8223,High,57,41.79,Month-to-month,2,3
+CUST-01209,0.8221,High,21,69.4,Month-to-month,3,2
+CUST-02576,0.822,High,24,74.85,Month-to-month,1,7
+CUST-02391,0.8217,High,33,87.73,Month-to-month,1,2
+CUST-01330,0.821,High,25,56.52,Month-to-month,2,2
+CUST-00124,0.821,High,34,48.91,Two year,5,1
+CUST-02477,0.8207,High,38,105.99,Month-to-month,2,9
+CUST-01402,0.8203,High,18,88.99,One year,1,6
+CUST-01481,0.8202,High,11,119.28,Month-to-month,2,10
+CUST-02378,0.8202,High,10,65.86,Month-to-month,1,4
+CUST-02103,0.8199,High,13,32.32,Month-to-month,2,3
+CUST-02207,0.8197,High,10,70.29,One year,2,9
+CUST-01561,0.8189,High,21,33.24,Month-to-month,1,6
+CUST-01158,0.8188,High,61,97.91,Month-to-month,3,8
+CUST-00777,0.8186,High,31,68.83,Month-to-month,1,3
+CUST-00919,0.8184,High,19,71.28,Month-to-month,1,4
+CUST-02194,0.8183,High,16,91.57,Month-to-month,0,7
+CUST-01028,0.818,High,20,95.44,One year,2,8
+CUST-02519,0.818,High,11,92.33,Month-to-month,1,7
+CUST-02639,0.8173,High,11,83.09,Two year,1,2
+CUST-01437,0.8167,High,31,99.37,Month-to-month,0,2
+CUST-01524,0.8165,High,11,77.78,Month-to-month,0,2
+CUST-01908,0.8161,High,12,61.51,Two year,2,6
+CUST-00567,0.816,High,17,86.95,Month-to-month,0,9
+CUST-02484,0.8153,High,23,91.09,Month-to-month,3,7
+CUST-02871,0.8152,High,21,125.11,Month-to-month,3,1
+CUST-02485,0.815,High,25,107.11,Month-to-month,2,7
+CUST-01763,0.8145,High,1,20.15,One year,2,1
+CUST-01115,0.8144,High,14,67.8,Month-to-month,1,1
+CUST-02687,0.8143,High,18,72.83,Month-to-month,0,9
+CUST-02202,0.8137,High,1,82.07,Two year,2,7
+CUST-01857,0.8134,High,27,65.15,Month-to-month,0,2
+CUST-01959,0.8134,High,47,74.1,Month-to-month,2,1
+CUST-02333,0.8134,High,20,58.76,Month-to-month,1,2
+CUST-02418,0.8131,High,19,79.59,Month-to-month,1,1
+CUST-00480,0.8131,High,8,45.95,Month-to-month,0,7
+CUST-00154,0.8124,High,21,72.36,Month-to-month,1,5
+CUST-01685,0.8122,High,26,58.07,Month-to-month,1,2
+CUST-00674,0.8111,High,7,79.72,Month-to-month,1,2
+CUST-01855,0.8109,High,8,102.62,One year,0,2
+CUST-00253,0.8107,High,14,89.23,Month-to-month,1,1
+CUST-02302,0.8105,High,11,92.78,Month-to-month,2,2
+CUST-02662,0.8103,High,56,91.98,Month-to-month,2,6
+CUST-02210,0.8102,High,10,74.11,Month-to-month,2,8
+CUST-01575,0.81,High,11,102.75,Month-to-month,2,4
+CUST-02283,0.8099,High,23,18.75,Month-to-month,0,2
+CUST-01118,0.8095,High,42,41.09,Month-to-month,3,2
+CUST-01906,0.8094,High,18,31.54,Month-to-month,1,3
+CUST-01680,0.8092,High,37,129.17,Month-to-month,1,3
+CUST-00425,0.8087,High,30,15.0,Month-to-month,1,5
+CUST-02623,0.8082,High,8,72.34,Month-to-month,1,8
+CUST-02111,0.8081,High,20,91.77,Month-to-month,4,6
+CUST-01240,0.8081,High,3,44.14,Month-to-month,0,7
+CUST-02034,0.8078,High,49,77.24,Month-to-month,2,9
+CUST-01591,0.8073,High,53,99.88,Month-to-month,4,3
+CUST-00562,0.8073,High,4,46.3,Month-to-month,3,3
+CUST-02072,0.8066,High,46,64.4,Month-to-month,0,4
+CUST-02881,0.8065,High,3,15.0,One year,2,6
+CUST-00638,0.8063,High,22,45.86,Month-to-month,1,1
+CUST-02079,0.8062,High,19,95.89,Month-to-month,0,2
+CUST-02761,0.8061,High,10,118.69,Month-to-month,1,2
+CUST-01285,0.8056,High,28,100.59,One year,2,3
+CUST-00947,0.8052,High,70,78.72,Month-to-month,1,2
+CUST-02127,0.8049,High,22,39.29,Month-to-month,2,9
+CUST-00174,0.8048,High,52,69.49,Month-to-month,3,5
+CUST-00415,0.8045,High,2,38.07,Two year,2,8
+CUST-02890,0.8044,High,14,85.57,Two year,3,9
+CUST-02055,0.8042,High,51,80.7,Month-to-month,0,4
+CUST-02080,0.8041,High,9,45.57,One year,1,10
+CUST-01484,0.8038,High,8,61.2,Month-to-month,4,5
+CUST-02269,0.8034,High,9,78.46,Two year,0,4
+CUST-01915,0.8034,High,24,69.75,Month-to-month,0,9
+CUST-02039,0.8031,High,71,63.06,Month-to-month,3,1
+CUST-02541,0.8021,High,21,77.6,Month-to-month,0,5
+CUST-00682,0.8019,High,10,60.03,Month-to-month,3,10
+CUST-00023,0.8014,High,13,73.44,Two year,2,4
+CUST-01021,0.8011,High,4,124.5,Two year,2,7
+CUST-00279,0.8009,High,5,45.41,Month-to-month,0,8
+CUST-01786,0.8007,High,18,80.11,One year,1,5
+CUST-01768,0.799,High,34,68.12,Month-to-month,0,2
+CUST-02912,0.799,High,7,52.3,Month-to-month,1,10
+CUST-01418,0.7986,High,32,53.88,Two year,4,6
+CUST-02717,0.7984,High,31,82.3,Month-to-month,1,8
+CUST-02361,0.7983,High,47,98.76,Month-to-month,0,6
+CUST-00846,0.7983,High,1,55.2,Month-to-month,1,2
+CUST-02955,0.7982,High,20,65.05,Month-to-month,3,1
+CUST-00532,0.7974,High,12,86.36,One year,3,1
+CUST-01345,0.7974,High,14,44.33,Month-to-month,2,3
+CUST-01720,0.7974,High,37,81.4,Two year,0,3
+CUST-00133,0.7974,High,7,64.78,Month-to-month,0,10
+CUST-01866,0.7967,High,29,78.52,Month-to-month,1,10
+CUST-02959,0.7965,High,37,81.01,Month-to-month,2,7
+CUST-01571,0.7964,High,6,67.0,Month-to-month,1,6
+CUST-01805,0.7963,High,10,55.29,One year,2,1
+CUST-00083,0.7963,High,12,77.11,Month-to-month,1,4
+CUST-02060,0.796,High,29,89.7,Month-to-month,1,9
+CUST-01717,0.7958,High,46,95.89,Month-to-month,1,3
+CUST-02522,0.7954,High,4,62.33,One year,3,4
+CUST-02644,0.7953,High,34,125.51,Month-to-month,0,9
+CUST-00704,0.7939,High,13,89.0,Two year,1,6
+CUST-00848,0.7937,High,4,70.4,Month-to-month,0,1
+CUST-02466,0.7935,High,14,96.65,Month-to-month,3,10
+CUST-01267,0.7934,High,4,42.86,Month-to-month,3,8
+CUST-00899,0.7933,High,5,106.28,One year,2,10
+CUST-01876,0.7932,High,9,61.56,Month-to-month,3,9
+CUST-02007,0.793,High,31,110.87,Month-to-month,1,6
+CUST-01409,0.7928,High,1,71.94,Two year,2,6
+CUST-01123,0.7923,High,20,67.39,Month-to-month,1,4
+CUST-02248,0.7919,High,13,87.91,Month-to-month,1,5
+CUST-02608,0.7918,High,19,67.76,One year,2,9
+CUST-01820,0.7911,High,21,58.01,Month-to-month,1,8
+CUST-00070,0.791,High,34,88.52,One year,2,2
+CUST-02033,0.7907,High,7,61.54,Month-to-month,2,8
+CUST-02275,0.7907,High,13,72.13,Two year,5,4
+CUST-01253,0.7906,High,6,67.76,Month-to-month,2,7
+CUST-02215,0.7904,High,9,29.17,One year,3,2
+CUST-02071,0.7903,High,14,116.84,Month-to-month,0,1
+CUST-01668,0.7901,High,49,82.39,Two year,3,5
+CUST-01458,0.79,High,33,124.93,Month-to-month,1,10
+CUST-00569,0.7894,High,46,76.16,Month-to-month,2,2
+CUST-01712,0.7894,High,34,90.66,Month-to-month,0,5
+CUST-02479,0.7892,High,6,72.04,Month-to-month,0,10
+CUST-00855,0.7891,High,21,84.88,Month-to-month,1,6
+CUST-00983,0.7888,High,39,40.85,One year,0,1
+CUST-02423,0.7885,High,8,79.71,Month-to-month,0,8
+CUST-00770,0.7884,High,27,78.32,Month-to-month,0,1
+CUST-00332,0.7883,High,27,69.76,Month-to-month,2,3
+CUST-02441,0.7882,High,26,89.27,Month-to-month,3,5
+CUST-02367,0.7881,High,24,95.63,One year,2,7
+CUST-02082,0.7878,High,7,80.56,Month-to-month,1,9
+CUST-02022,0.7877,High,47,96.68,Month-to-month,3,2
+CUST-01372,0.7876,High,25,99.42,Month-to-month,1,2
+CUST-00656,0.7875,High,38,62.22,Month-to-month,2,3
+CUST-01615,0.7871,High,5,108.03,Month-to-month,2,6
+CUST-00349,0.7868,High,13,71.19,Two year,1,3
+CUST-01853,0.7864,High,33,64.77,Month-to-month,0,4
+CUST-01633,0.7862,High,7,98.12,Month-to-month,1,9
+CUST-02582,0.7859,High,33,65.46,Month-to-month,1,1
+CUST-01403,0.7859,High,22,46.5,Month-to-month,0,4
+CUST-01404,0.7858,High,23,161.79,One year,1,8
+CUST-02446,0.7854,High,64,143.39,Month-to-month,0,2
+CUST-00442,0.7851,High,22,102.14,One year,1,1
+CUST-02703,0.7846,High,16,86.0,One year,2,9
+CUST-00718,0.7841,High,35,85.23,Two year,1,5
+CUST-01395,0.7839,High,16,45.34,Month-to-month,1,7
+CUST-01453,0.7838,High,4,69.97,Two year,2,7
+CUST-00230,0.7838,High,13,96.19,Month-to-month,3,8
+CUST-01270,0.7838,High,4,32.07,Month-to-month,1,3
+CUST-00792,0.7836,High,33,67.46,One year,0,1
+CUST-00934,0.7835,High,47,79.26,Month-to-month,0,4
+CUST-00072,0.7834,High,14,79.28,Month-to-month,0,4
+CUST-02751,0.7832,High,18,71.03,Month-to-month,0,8
+CUST-00315,0.783,High,18,103.59,Month-to-month,1,4
+CUST-02327,0.7826,High,25,60.12,Month-to-month,0,8
+CUST-02495,0.7825,High,30,70.78,Month-to-month,1,8
+CUST-01008,0.7819,High,36,109.68,Month-to-month,0,4
+CUST-01499,0.7817,High,34,75.53,Month-to-month,0,5
+CUST-01710,0.7816,High,16,34.35,Month-to-month,0,6
+CUST-02921,0.7813,High,24,128.34,One year,2,6
+CUST-00669,0.7808,High,66,82.67,Month-to-month,2,4
+CUST-00367,0.7798,High,34,95.82,One year,2,3
+CUST-02362,0.7797,High,54,106.96,Month-to-month,1,4
+CUST-00700,0.7791,High,7,47.68,Month-to-month,0,6
+CUST-00385,0.7788,High,3,30.69,One year,3,6
+CUST-01480,0.7784,High,30,47.48,Month-to-month,1,2
+CUST-02512,0.7781,High,61,76.58,Month-to-month,1,2
+CUST-00175,0.7781,High,50,78.49,One year,2,5
+CUST-02249,0.7781,High,12,65.74,Month-to-month,0,1
+CUST-00974,0.7776,High,34,73.07,Month-to-month,2,2
+CUST-01462,0.7773,High,23,76.73,Month-to-month,1,10
+CUST-00688,0.7772,High,43,98.1,Month-to-month,0,7
+CUST-02010,0.7771,High,45,98.09,Month-to-month,4,7
+CUST-02250,0.7766,High,31,61.65,Month-to-month,1,9
+CUST-02808,0.7762,High,23,80.28,Month-to-month,0,5
+CUST-00408,0.7757,High,11,90.36,Month-to-month,1,1
+CUST-02972,0.7756,High,4,20.34,Month-to-month,1,2
+CUST-00970,0.7754,High,3,124.66,Two year,2,1
+CUST-01126,0.7753,High,60,99.83,Month-to-month,2,4
+CUST-01607,0.7753,High,11,77.69,Month-to-month,1,1
+CUST-00655,0.7752,High,40,84.68,Month-to-month,1,5
+CUST-02126,0.7751,High,19,130.97,Month-to-month,1,7
+CUST-00455,0.7747,High,43,105.71,Month-to-month,1,1
+CUST-01193,0.7745,High,13,108.6,Month-to-month,1,10
+CUST-00186,0.7745,High,32,71.6,Month-to-month,1,5
+CUST-02534,0.7744,High,13,49.29,Month-to-month,2,8
+CUST-02697,0.774,High,10,80.84,Two year,0,1
+CUST-01360,0.774,High,26,95.3,One year,1,2
+CUST-02180,0.7739,High,33,29.62,Month-to-month,1,1
+CUST-02615,0.7735,High,8,33.53,Month-to-month,1,8
+CUST-02745,0.7734,High,15,111.69,Month-to-month,1,9
+CUST-00518,0.7734,High,5,76.52,Month-to-month,0,5
+CUST-01047,0.7731,High,17,115.65,One year,0,3
+CUST-01976,0.773,High,4,85.79,Two year,4,4
+CUST-01433,0.7725,High,13,67.18,Two year,1,9
+CUST-02664,0.7721,High,36,80.7,Month-to-month,2,5
+CUST-00659,0.772,High,6,76.45,Month-to-month,0,6
+CUST-00948,0.7716,High,10,59.36,Month-to-month,1,10
+CUST-00724,0.7715,High,9,39.93,Month-to-month,1,6
+CUST-00505,0.7709,High,20,47.97,Month-to-month,0,5
+CUST-02025,0.7704,High,6,96.23,Month-to-month,0,5
+CUST-01756,0.7703,High,23,83.99,Month-to-month,2,2
+CUST-01526,0.7702,High,4,56.59,Month-to-month,0,5
+CUST-00521,0.7701,High,26,75.12,Month-to-month,1,4
+CUST-00738,0.7701,High,24,70.42,One year,3,1
+CUST-02433,0.77,High,12,15.0,Month-to-month,0,8
+CUST-00282,0.7699,High,35,114.32,Month-to-month,0,8
+CUST-02700,0.7697,High,9,83.68,One year,2,2
+CUST-00737,0.7675,High,52,64.59,One year,1,3
+CUST-00114,0.7668,High,33,69.61,Month-to-month,1,4
+CUST-00166,0.7668,High,58,103.96,Month-to-month,2,10
+CUST-00229,0.7667,High,39,65.76,Two year,2,2
+CUST-00440,0.7667,High,29,37.73,Month-to-month,1,2
+CUST-02852,0.7662,High,28,71.14,Month-to-month,0,8
+CUST-01116,0.766,High,35,81.44,Two year,2,1
+CUST-00719,0.7659,High,17,88.09,Month-to-month,3,7
+CUST-01474,0.7657,High,15,101.69,Month-to-month,1,3
+CUST-00571,0.7656,High,68,109.25,Month-to-month,2,1
+CUST-01911,0.7656,High,6,62.35,Month-to-month,0,9
+CUST-01640,0.7656,High,20,87.74,Month-to-month,1,7
+CUST-02278,0.7655,High,4,116.33,One year,1,1
+CUST-02663,0.7655,High,11,40.0,Month-to-month,1,6
+CUST-00525,0.765,High,23,46.42,Month-to-month,1,5
+CUST-01719,0.765,High,30,88.81,Month-to-month,2,4
+CUST-00097,0.7645,High,18,48.14,Two year,2,3
+CUST-01252,0.7644,High,30,91.2,Month-to-month,1,5
+CUST-00246,0.7635,High,6,127.09,Month-to-month,3,10
+CUST-02741,0.7634,High,14,45.73,Month-to-month,0,6
+CUST-00707,0.7633,High,1,154.38,Two year,1,3
+CUST-00821,0.7632,High,2,107.06,One year,1,5
+CUST-02420,0.763,High,30,78.89,Month-to-month,0,8
+CUST-02768,0.763,High,71,128.5,Month-to-month,0,4
+CUST-00966,0.7627,High,42,104.01,Month-to-month,1,6
+CUST-00152,0.7626,High,20,62.43,Month-to-month,1,6
+CUST-01487,0.7626,High,12,118.0,Month-to-month,0,7
+CUST-00961,0.7623,High,11,15.0,Two year,1,3
+CUST-02187,0.7623,High,22,112.69,Month-to-month,0,4
+CUST-00826,0.7621,High,7,80.89,One year,0,10
+CUST-01519,0.762,High,36,51.7,Month-to-month,1,1
+CUST-02404,0.762,High,40,119.28,One year,1,3
+CUST-01789,0.7617,High,34,96.17,Month-to-month,0,3
+CUST-02606,0.7617,High,54,82.46,Month-to-month,0,1
+CUST-00273,0.7615,High,11,63.57,Month-to-month,3,3
+CUST-02656,0.7614,High,41,51.74,Month-to-month,0,5
+CUST-02848,0.7613,High,28,132.75,Month-to-month,1,6
+CUST-00214,0.7613,High,32,83.5,Month-to-month,0,8
+CUST-02191,0.7611,High,26,112.89,Month-to-month,2,10
+CUST-01507,0.7609,High,65,112.3,Month-to-month,1,4
+CUST-02789,0.7607,High,1,51.18,One year,2,8
+CUST-00165,0.7604,High,30,75.77,Month-to-month,1,9
+CUST-01014,0.7603,High,23,87.53,Two year,2,7
+CUST-02074,0.7601,High,25,80.56,One year,1,1
+CUST-02718,0.76,High,49,80.1,Month-to-month,0,2
+CUST-00085,0.7599,High,45,110.92,Month-to-month,3,6
+CUST-00809,0.7598,High,28,15.0,One year,2,5
+CUST-01817,0.7597,High,17,98.83,Two year,0,3
+CUST-01291,0.7596,High,17,81.74,Two year,2,10
+CUST-01790,0.7595,High,54,75.58,Month-to-month,2,8
+CUST-02021,0.7592,High,22,55.03,Month-to-month,0,6
+CUST-02008,0.7588,High,11,15.0,One year,2,6
+CUST-00239,0.758,High,22,17.87,Month-to-month,2,9
+CUST-01963,0.7579,High,11,101.93,Month-to-month,2,9
+CUST-01397,0.7574,High,45,68.17,Month-to-month,2,8
+CUST-01257,0.7565,High,16,73.45,Two year,1,3
+CUST-00443,0.7561,High,10,88.09,One year,0,9
+CUST-01780,0.756,High,49,35.45,Month-to-month,1,4
+CUST-00412,0.7559,High,17,53.15,Month-to-month,0,4
+CUST-02148,0.7557,High,67,114.04,Month-to-month,1,3
+CUST-02967,0.7555,High,18,75.12,Month-to-month,2,2
+CUST-01297,0.7554,High,19,89.16,Month-to-month,1,8
+CUST-02244,0.7551,High,8,46.56,Month-to-month,1,9
+CUST-02815,0.7546,High,15,81.81,Month-to-month,2,6
+CUST-01013,0.7544,High,18,79.83,One year,0,1
+CUST-00869,0.7539,High,32,75.08,Month-to-month,2,1
+CUST-00625,0.7531,High,43,100.67,One year,1,5
+CUST-00913,0.7523,High,27,66.56,Month-to-month,2,2
+CUST-00731,0.7521,High,52,91.78,One year,3,4
+CUST-00811,0.752,High,4,82.49,One year,1,9
+CUST-02258,0.7519,High,47,83.35,Month-to-month,1,7
+CUST-02812,0.7518,High,21,37.52,Month-to-month,1,1
+CUST-00468,0.7517,High,43,39.48,Month-to-month,2,4
+CUST-01612,0.7514,High,11,76.23,One year,3,4
+CUST-01176,0.7497,High,25,106.22,One year,2,3
+CUST-02059,0.7497,High,28,70.38,Month-to-month,2,2
+CUST-01456,0.7494,High,5,128.34,Two year,1,9
+CUST-01871,0.7489,High,4,70.57,Month-to-month,1,8
+CUST-00912,0.7486,High,14,62.85,Month-to-month,0,10
+CUST-02078,0.7485,High,32,59.95,Month-to-month,0,1
+CUST-01227,0.7482,High,8,17.31,One year,0,4
+CUST-01683,0.7481,High,3,63.17,Two year,3,3
+CUST-02407,0.748,High,27,82.52,Month-to-month,3,5
+CUST-01954,0.7479,High,34,59.26,Month-to-month,1,7
+CUST-01424,0.7479,High,48,104.22,Two year,2,3
+CUST-01351,0.7479,High,5,50.97,One year,1,9
+CUST-00870,0.7477,High,3,99.99,One year,0,4
+CUST-00814,0.7477,High,21,97.25,Month-to-month,1,7
+CUST-02984,0.7471,High,59,39.39,Month-to-month,3,1
+CUST-02982,0.7471,High,5,15.0,Month-to-month,2,4
+CUST-02562,0.7468,High,26,80.85,Month-to-month,0,3
+CUST-00819,0.7466,High,48,53.6,Month-to-month,1,6
+CUST-02525,0.7465,High,5,45.82,Month-to-month,1,2
+CUST-01781,0.7462,High,4,103.41,One year,1,3
+CUST-01095,0.7462,High,24,81.67,One year,3,2
+CUST-02108,0.746,High,10,34.29,Month-to-month,2,9
+CUST-02961,0.746,High,66,104.69,Month-to-month,1,4
+CUST-00995,0.7459,High,38,57.68,Month-to-month,1,10
+CUST-02794,0.7454,High,38,15.0,Month-to-month,1,1
+CUST-02708,0.7451,High,22,39.27,Month-to-month,1,10
+CUST-02680,0.745,High,27,79.16,Month-to-month,2,5
+CUST-01940,0.7449,High,15,55.17,One year,1,8
+CUST-01793,0.7447,High,25,27.85,Two year,0,1
+CUST-01222,0.7447,High,40,63.35,Two year,2,4
+CUST-00954,0.7441,High,31,26.76,Month-to-month,1,6
+CUST-02613,0.744,High,13,65.19,Two year,3,7
+CUST-01948,0.7431,High,66,120.13,Month-to-month,0,7
+CUST-01883,0.7431,High,13,120.63,Month-to-month,0,7
+CUST-02641,0.743,High,18,86.95,Month-to-month,1,6
+CUST-02674,0.7422,High,14,67.86,Month-to-month,2,8
+CUST-01616,0.741,High,13,44.28,Month-to-month,0,1
+CUST-00237,0.7399,High,48,56.03,Month-to-month,1,2
+CUST-02371,0.7385,High,4,40.98,One year,0,10
+CUST-02626,0.7384,High,42,69.41,Month-to-month,0,6
+CUST-02692,0.7383,High,44,113.64,Month-to-month,2,4
+CUST-02392,0.7382,High,14,47.74,Month-to-month,0,10
+CUST-02472,0.7381,High,8,92.66,Month-to-month,0,7
+CUST-02408,0.738,High,51,119.93,Month-to-month,1,1
+CUST-00218,0.7379,High,7,80.94,Two year,0,3
+CUST-01881,0.737,High,28,59.55,Month-to-month,0,3
+CUST-02864,0.7369,High,44,73.49,One year,2,6
+CUST-02602,0.7369,High,16,101.91,One year,1,1
+CUST-00617,0.7367,High,18,68.97,Month-to-month,1,1
+CUST-02766,0.7365,High,38,82.56,Month-to-month,2,7
+CUST-00572,0.7363,High,30,55.2,Month-to-month,1,2
+CUST-00243,0.7362,High,7,74.24,One year,1,4
+CUST-00017,0.7359,High,37,132.88,One year,0,6
+CUST-02607,0.7357,High,38,45.28,Month-to-month,3,1
+CUST-01801,0.7354,High,5,73.22,Month-to-month,1,9
+CUST-00050,0.7351,High,56,73.97,Month-to-month,1,1
+CUST-02923,0.735,High,9,84.24,Month-to-month,2,1
+CUST-00837,0.7349,High,58,147.18,Month-to-month,0,4
+CUST-00453,0.7347,High,36,86.56,Month-to-month,0,5
+CUST-00629,0.7344,High,36,51.12,One year,0,4
+CUST-02196,0.734,High,58,80.44,Month-to-month,1,5
+CUST-00905,0.7339,High,33,145.96,Month-to-month,2,7
+CUST-02752,0.7339,High,6,79.02,Two year,4,7
+CUST-02384,0.7333,High,28,125.51,One year,0,1
+CUST-02539,0.7317,High,38,50.51,Month-to-month,3,8
+CUST-00929,0.7316,High,30,103.69,Month-to-month,2,10
+CUST-02773,0.7314,High,15,41.17,Month-to-month,0,6
+CUST-01213,0.7306,High,33,56.07,Month-to-month,1,5
+CUST-00795,0.7305,High,31,101.01,Two year,2,2
+CUST-01140,0.7305,High,39,101.15,Month-to-month,2,1
+CUST-00849,0.7304,High,59,108.73,Month-to-month,0,7
+CUST-01237,0.7301,High,1,84.86,One year,2,7
+CUST-01032,0.7301,High,13,48.95,Two year,1,1
+CUST-02123,0.73,High,42,72.35,Two year,1,1
+CUST-00467,0.7296,High,12,52.51,Two year,2,10
+CUST-00508,0.7294,High,18,67.34,Month-to-month,1,5
+CUST-00329,0.7291,High,11,79.05,Month-to-month,0,9
+CUST-00450,0.7289,High,21,83.06,Month-to-month,0,9
+CUST-02839,0.7288,High,16,120.33,Month-to-month,1,1
+CUST-01592,0.7287,High,25,41.97,Month-to-month,1,10
+CUST-02820,0.7285,High,51,41.25,Month-to-month,0,3
+CUST-01066,0.7285,High,28,90.47,Month-to-month,3,8
+CUST-00903,0.7283,High,16,59.43,Month-to-month,2,9
+CUST-00950,0.7282,High,20,53.93,Month-to-month,0,4
+CUST-01819,0.7281,High,10,47.01,One year,0,6
+CUST-01675,0.7281,High,51,54.2,One year,2,1
+CUST-00931,0.7281,High,39,15.0,Month-to-month,2,4
+CUST-00326,0.7275,High,17,106.39,Month-to-month,0,2
+CUST-02846,0.7274,High,33,70.01,One year,1,5
+CUST-00207,0.727,High,55,76.72,Month-to-month,5,8
+CUST-02523,0.7266,High,15,59.27,Month-to-month,1,5
+CUST-01341,0.7264,High,38,62.21,Two year,3,2
+CUST-02009,0.7261,High,56,112.63,One year,1,2
+CUST-01137,0.726,High,52,107.14,Month-to-month,2,3
+CUST-02698,0.726,High,30,110.15,Month-to-month,0,8
+CUST-00728,0.7257,High,7,55.95,Two year,1,5
+CUST-02587,0.7253,High,27,65.04,One year,1,2
+CUST-00985,0.7244,High,42,94.58,Month-to-month,1,3
+CUST-02092,0.7244,High,24,34.46,One year,0,7
+CUST-01848,0.7243,High,39,91.12,Month-to-month,0,7
+CUST-01512,0.7239,High,17,68.4,One year,2,4
+CUST-01891,0.7239,High,14,71.95,One year,1,3
+CUST-01277,0.7237,High,47,41.67,Month-to-month,1,3
+CUST-01327,0.7237,High,49,70.32,One year,1,2
+CUST-00897,0.7229,High,37,74.5,Month-to-month,3,5
+CUST-00090,0.7219,High,60,81.87,Month-to-month,1,2
+CUST-00045,0.7219,High,5,63.65,Two year,1,10
+CUST-00410,0.7216,High,1,77.07,One year,2,7
+CUST-00363,0.7216,High,16,106.65,Month-to-month,3,7
+CUST-01868,0.7214,High,54,71.92,Month-to-month,1,3
+CUST-00120,0.7213,High,9,80.37,Two year,0,5
+CUST-02506,0.7212,High,9,45.88,One year,2,1
+CUST-02048,0.7211,High,38,83.43,Month-to-month,0,9
+CUST-00808,0.721,High,8,63.57,Month-to-month,1,2
+CUST-02569,0.7209,High,27,64.93,Month-to-month,2,3
+CUST-00984,0.7208,High,47,92.19,One year,2,2
+CUST-01682,0.72,High,1,160.95,Two year,3,6
+CUST-01511,0.7197,High,24,100.84,Month-to-month,2,3
+CUST-02646,0.7192,High,1,93.27,Month-to-month,1,5
+CUST-01971,0.7189,High,59,21.85,Month-to-month,0,2
+CUST-01565,0.7188,High,40,64.89,Month-to-month,6,2
+CUST-00328,0.7186,High,3,22.24,Month-to-month,3,7
+CUST-01621,0.7186,High,19,56.01,One year,1,5
+CUST-01765,0.7186,High,41,77.65,Month-to-month,2,3
+CUST-01534,0.7179,High,14,141.71,One year,1,2
+CUST-02085,0.7171,High,10,62.01,Month-to-month,1,9
+CUST-01131,0.7171,High,29,45.0,Month-to-month,3,3
+CUST-02910,0.7167,High,25,92.08,Month-to-month,0,10
+CUST-02556,0.7167,High,8,66.61,Month-to-month,3,1
+CUST-01244,0.7165,High,35,105.58,Month-to-month,1,8
+CUST-02781,0.7165,High,23,70.93,Month-to-month,1,10
+CUST-01188,0.7162,High,43,54.59,One year,2,4
+CUST-01328,0.716,High,7,68.31,Month-to-month,2,4
+CUST-00216,0.7159,High,20,21.55,Month-to-month,0,10
+CUST-02394,0.7159,High,16,59.55,Month-to-month,1,4
+CUST-02450,0.7158,High,13,25.1,Month-to-month,2,4
+CUST-02020,0.7155,High,33,70.55,Month-to-month,0,9
+CUST-01357,0.7152,High,25,26.13,Month-to-month,1,10
+CUST-02276,0.7147,High,31,56.61,One year,0,3
+CUST-00670,0.7145,High,10,102.05,One year,1,9
+CUST-01944,0.7143,High,3,101.56,One year,0,7
+CUST-02211,0.7138,High,50,84.64,Month-to-month,1,8
+CUST-01555,0.7138,High,33,99.62,Month-to-month,1,6
+CUST-02514,0.7137,High,54,121.02,Month-to-month,2,5
+CUST-02635,0.7129,High,6,86.56,One year,0,6
+CUST-01011,0.7127,High,20,56.17,Month-to-month,0,9
+CUST-01478,0.7126,High,28,112.65,One year,3,4
+CUST-02738,0.712,High,14,20.82,Two year,1,3
+CUST-02160,0.7118,High,24,62.03,Month-to-month,0,6
+CUST-01212,0.7118,High,56,113.08,One year,0,2
+CUST-00568,0.7116,High,18,15.0,Month-to-month,5,6
+CUST-01643,0.7109,High,32,93.44,Month-to-month,1,1
+CUST-02345,0.7109,High,42,99.49,Month-to-month,0,7
+CUST-01017,0.7109,High,28,15.0,Month-to-month,0,5
+CUST-02000,0.7107,High,20,93.17,Month-to-month,0,8
+CUST-02591,0.7106,High,6,96.68,One year,1,8
+CUST-01741,0.7105,High,31,52.79,Month-to-month,1,2
+CUST-01072,0.7103,High,15,86.27,Month-to-month,0,4
+CUST-02214,0.7099,High,9,15.0,Month-to-month,0,2
+CUST-01181,0.7098,High,44,87.66,Month-to-month,0,1
+CUST-00509,0.7098,High,20,57.09,Month-to-month,2,9
+CUST-00732,0.7093,High,30,42.07,Two year,0,1
+CUST-01162,0.7088,High,36,49.51,One year,3,3
+CUST-00695,0.7085,High,7,76.73,Month-to-month,1,7
+CUST-00672,0.7085,High,44,140.14,Month-to-month,1,9
+CUST-02469,0.708,High,2,26.97,Month-to-month,4,9
+CUST-01078,0.7076,High,12,21.34,One year,3,2
+CUST-02913,0.7074,High,34,35.91,Month-to-month,1,6
+CUST-01216,0.7074,High,9,80.96,Two year,2,9
+CUST-00407,0.7069,High,31,63.73,Month-to-month,1,2
+CUST-00009,0.7068,High,15,27.19,Month-to-month,1,6
+CUST-01522,0.7067,High,51,116.36,Month-to-month,3,3
+CUST-02811,0.7061,High,37,31.86,Month-to-month,2,9
+CUST-02063,0.706,High,11,60.63,One year,0,8
+CUST-00664,0.7055,High,15,72.03,Month-to-month,2,4
+CUST-01771,0.7054,High,25,56.53,Month-to-month,1,6
+CUST-01451,0.705,High,21,55.45,Month-to-month,3,6
+CUST-00680,0.704,High,67,107.77,Month-to-month,1,6
+CUST-02075,0.7035,High,50,84.14,Month-to-month,1,2
+CUST-01647,0.7033,High,25,92.75,One year,3,3
+CUST-00573,0.7032,High,21,89.78,Month-to-month,5,9
+CUST-01882,0.7032,High,19,92.92,One year,0,8
+CUST-01036,0.7029,High,53,136.32,Month-to-month,1,4
+CUST-02171,0.7028,High,2,91.81,Two year,1,7
+CUST-02301,0.7028,High,19,56.68,Month-to-month,1,1
+CUST-00359,0.7028,High,7,84.52,Two year,2,2
+CUST-00854,0.7026,High,17,71.68,Month-to-month,2,2
+CUST-02914,0.7025,High,17,123.15,Month-to-month,0,2
+CUST-00928,0.7022,High,22,90.06,Month-to-month,0,4
+CUST-01063,0.7018,High,11,63.59,One year,1,5
+CUST-01941,0.7014,High,12,81.97,Month-to-month,3,6
+CUST-01823,0.7014,High,22,53.28,Month-to-month,1,10
+CUST-01864,0.7009,High,27,93.36,Month-to-month,3,4
+CUST-00102,0.7008,High,15,74.2,Two year,2,2
+CUST-02303,0.7008,High,41,79.09,Month-to-month,0,3
+CUST-02651,0.7006,High,63,86.76,Month-to-month,2,1
+CUST-02151,0.7004,High,24,89.35,Two year,0,2
+CUST-01164,0.7004,High,38,76.34,Two year,3,1
+CUST-00650,0.7004,High,61,76.34,Month-to-month,2,3
+CUST-02853,0.7003,High,9,71.3,Two year,1,1
+CUST-02134,0.7002,High,29,83.44,One year,0,4
+CUST-01988,0.7,High,16,99.36,Two year,1,2
+CUST-01373,0.6998,Medium,32,99.11,Month-to-month,0,8
+CUST-00168,0.6996,Medium,12,117.71,Month-to-month,0,3
+CUST-01919,0.6994,Medium,33,41.05,One year,1,2
+CUST-01627,0.6992,Medium,42,35.15,Month-to-month,2,6
+CUST-01483,0.6986,Medium,21,70.73,Month-to-month,1,1
+CUST-01929,0.6973,Medium,13,23.52,Month-to-month,2,4
+CUST-02661,0.6967,Medium,31,50.63,Month-to-month,0,3
+CUST-02318,0.6964,Medium,31,83.8,Month-to-month,2,5
+CUST-01678,0.6963,Medium,30,101.97,Month-to-month,2,5
+CUST-01839,0.6954,Medium,16,56.76,Month-to-month,0,5
+CUST-02509,0.6953,Medium,29,51.46,Month-to-month,3,6
+CUST-02836,0.6952,Medium,39,83.53,Month-to-month,1,4
+CUST-00053,0.6948,Medium,26,96.87,Month-to-month,1,6
+CUST-02886,0.6947,Medium,11,80.75,Month-to-month,1,3
+CUST-01080,0.6938,Medium,60,88.94,One year,1,1
+CUST-01044,0.6934,Medium,27,84.53,Month-to-month,1,4
+CUST-02970,0.6931,Medium,46,25.18,Month-to-month,0,3
+CUST-02488,0.6931,Medium,4,15.0,Month-to-month,2,4
+CUST-01635,0.693,Medium,30,124.79,Two year,0,1
+CUST-00422,0.6924,Medium,50,112.66,One year,1,2
+CUST-00798,0.6922,Medium,33,77.4,Month-to-month,2,2
+CUST-02574,0.6917,Medium,28,87.85,One year,6,5
+CUST-00938,0.6912,Medium,11,64.5,Month-to-month,1,7
+CUST-01888,0.6909,Medium,30,75.33,Month-to-month,1,5
+CUST-00751,0.6909,Medium,69,93.71,Month-to-month,1,3
+CUST-02883,0.6908,Medium,40,67.57,Month-to-month,2,9
+CUST-02716,0.69,Medium,33,54.67,One year,3,5
+CUST-01239,0.6897,Medium,22,81.8,One year,1,1
+CUST-01736,0.6893,Medium,57,101.76,Month-to-month,0,5
+CUST-02452,0.6891,Medium,64,142.67,Month-to-month,1,10
+CUST-02929,0.689,Medium,14,21.13,Month-to-month,1,5
+CUST-00537,0.6888,Medium,33,79.12,Month-to-month,0,1
+CUST-01259,0.688,Medium,39,101.18,Month-to-month,1,8
+CUST-02854,0.6875,Medium,7,77.38,Month-to-month,1,5
+CUST-01286,0.6867,Medium,4,104.8,Two year,3,10
+CUST-00607,0.6864,Medium,23,98.94,One year,3,10
+CUST-01794,0.6864,Medium,20,98.98,Month-to-month,0,2
+CUST-02841,0.686,Medium,32,56.7,Month-to-month,3,2
+CUST-00379,0.6859,Medium,27,114.35,Two year,1,9
+CUST-00163,0.6847,Medium,30,92.86,Month-to-month,3,9
+CUST-00817,0.6847,Medium,4,31.66,One year,2,7
+CUST-02157,0.6839,Medium,32,105.75,Month-to-month,0,2
+CUST-00098,0.6838,Medium,49,93.15,Month-to-month,1,2
+CUST-02940,0.6837,Medium,12,32.0,Month-to-month,0,9
+CUST-00787,0.6833,Medium,3,22.53,One year,1,5
+CUST-02642,0.6828,Medium,36,75.13,Month-to-month,1,4
+CUST-00696,0.6826,Medium,18,88.03,One year,2,7
+CUST-01715,0.6826,Medium,46,93.3,Month-to-month,0,5
+CUST-02309,0.6824,Medium,22,97.83,Month-to-month,1,1
+CUST-01482,0.6821,Medium,1,107.95,Month-to-month,0,8
+CUST-02616,0.6812,Medium,48,45.26,Month-to-month,2,2
+CUST-00720,0.6809,Medium,43,58.8,Month-to-month,1,4
+CUST-01900,0.6803,Medium,25,74.97,One year,0,6
+CUST-01366,0.68,Medium,2,66.51,Two year,1,3
+CUST-02865,0.68,Medium,7,42.0,Two year,0,5
+CUST-02732,0.6795,Medium,38,94.66,One year,1,4
+CUST-00660,0.6795,Medium,21,93.18,Month-to-month,3,9
+CUST-01070,0.6794,Medium,1,53.74,Month-to-month,1,3
+CUST-01027,0.6793,Medium,6,73.21,One year,1,6
+CUST-00421,0.6792,Medium,66,91.75,Month-to-month,0,1
+CUST-01423,0.6791,Medium,42,92.57,Month-to-month,0,7
+CUST-01288,0.679,Medium,17,55.9,Month-to-month,2,2
+CUST-01968,0.6786,Medium,34,85.75,One year,0,6
+CUST-00602,0.6784,Medium,56,121.67,Month-to-month,3,9
+CUST-02735,0.6782,Medium,32,108.33,One year,4,10
+CUST-00561,0.678,Medium,39,70.44,Month-to-month,1,10
+CUST-02083,0.678,Medium,24,65.38,Month-to-month,0,3
+CUST-01441,0.6779,Medium,56,53.19,Month-to-month,1,2
+CUST-00353,0.6778,Medium,22,78.21,One year,0,4
+CUST-02255,0.6776,Medium,21,46.55,Two year,1,9
+CUST-00101,0.6769,Medium,60,58.24,Month-to-month,2,2
+CUST-02867,0.6764,Medium,23,101.35,One year,0,6
+CUST-01998,0.6761,Medium,71,41.71,Month-to-month,2,2
+CUST-01724,0.6761,Medium,52,86.95,Month-to-month,0,5
+CUST-01387,0.6757,Medium,40,52.97,Month-to-month,0,5
+CUST-01854,0.6751,Medium,12,74.15,Two year,2,7
+CUST-01970,0.6746,Medium,11,93.78,Month-to-month,0,9
+CUST-01268,0.6739,Medium,27,64.91,Month-to-month,1,4
+CUST-01492,0.6739,Medium,35,92.65,Month-to-month,0,2
+CUST-02526,0.6739,Medium,23,51.34,Month-to-month,1,9
+CUST-01671,0.6738,Medium,55,90.05,Month-to-month,3,6
+CUST-02882,0.6735,Medium,17,103.65,One year,0,3
+CUST-01500,0.6726,Medium,60,128.53,Month-to-month,0,1
+CUST-00069,0.6726,Medium,6,15.0,Month-to-month,2,2
+CUST-02012,0.6725,Medium,28,60.9,Month-to-month,1,2
+CUST-01931,0.6722,Medium,7,37.79,Month-to-month,1,8
+CUST-00321,0.6719,Medium,23,94.28,Two year,1,6
+CUST-00942,0.6717,Medium,29,99.41,Month-to-month,2,8
+CUST-02253,0.6716,Medium,18,65.59,Month-to-month,1,10
+CUST-01946,0.6714,Medium,9,32.57,One year,1,4
+CUST-01637,0.6707,Medium,12,109.85,Month-to-month,0,2
+CUST-02051,0.6699,Medium,13,85.32,Month-to-month,1,10
+CUST-00901,0.6697,Medium,1,117.1,Two year,1,5
+CUST-00750,0.6697,Medium,12,56.97,Month-to-month,1,3
+CUST-02136,0.6697,Medium,49,144.78,Month-to-month,1,6
+CUST-01470,0.6688,Medium,5,60.65,Two year,1,4
+CUST-02290,0.6683,Medium,30,108.98,Month-to-month,1,8
+CUST-02316,0.6675,Medium,1,41.91,Month-to-month,0,6
+CUST-02759,0.6671,Medium,26,121.57,Two year,1,8
+CUST-00944,0.6669,Medium,34,49.07,One year,1,2
+CUST-02957,0.6663,Medium,8,107.08,Month-to-month,2,7
+CUST-00495,0.6663,Medium,21,76.46,Month-to-month,1,1
+CUST-00342,0.6662,Medium,21,83.27,Two year,1,3
+CUST-02947,0.6661,Medium,42,54.0,Month-to-month,2,8
+CUST-01104,0.666,Medium,11,120.47,One year,2,6
+CUST-02175,0.6655,Medium,17,64.86,Month-to-month,1,1
+CUST-00362,0.6653,Medium,64,93.08,Month-to-month,2,6
+CUST-01321,0.6653,Medium,9,115.14,Month-to-month,1,10
+CUST-01343,0.665,Medium,9,96.23,One year,1,5
+CUST-02915,0.6649,Medium,29,96.27,Two year,2,5
+CUST-00308,0.6646,Medium,40,95.26,One year,2,1
+CUST-01603,0.6643,Medium,59,144.15,Month-to-month,1,4
+CUST-02462,0.6641,Medium,16,60.52,One year,4,1
+CUST-02474,0.6638,Medium,15,102.98,Two year,1,8
+CUST-01960,0.6636,Medium,14,106.85,Month-to-month,0,10
+CUST-01431,0.6635,Medium,34,45.47,Month-to-month,0,5
+CUST-01497,0.663,Medium,40,85.94,Month-to-month,1,6
+CUST-00630,0.6628,Medium,27,84.03,Two year,3,1
+CUST-01106,0.6628,Medium,13,41.75,One year,0,4
+CUST-02901,0.6626,Medium,37,80.57,Month-to-month,1,6
+CUST-00478,0.6625,Medium,2,35.14,Month-to-month,3,5
+CUST-00441,0.6619,Medium,70,53.36,Month-to-month,3,2
+CUST-01396,0.6619,Medium,42,117.26,Month-to-month,1,5
+CUST-01407,0.661,Medium,25,85.3,Month-to-month,0,8
+CUST-00384,0.6606,Medium,18,25.08,One year,0,5
+CUST-02577,0.6604,Medium,20,135.97,One year,1,4
+CUST-01687,0.6599,Medium,31,95.07,Month-to-month,1,7
+CUST-02427,0.6599,Medium,12,40.57,Month-to-month,2,8
+CUST-01845,0.6595,Medium,53,162.66,Month-to-month,2,8
+CUST-01279,0.6595,Medium,1,143.75,One year,1,2
+CUST-01261,0.659,Medium,19,75.27,Month-to-month,1,10
+CUST-00756,0.6589,Medium,32,70.42,Month-to-month,0,1
+CUST-02726,0.6588,Medium,44,81.53,Month-to-month,2,1
+CUST-02245,0.6588,Medium,51,85.67,One year,1,1
+CUST-00847,0.6588,Medium,12,128.06,One year,1,6
+CUST-01887,0.6585,Medium,47,77.7,Month-to-month,1,5
+CUST-01323,0.6581,Medium,40,85.03,Month-to-month,1,6
+CUST-02549,0.658,Medium,34,44.86,Month-to-month,0,2
+CUST-01283,0.6575,Medium,28,45.05,Month-to-month,1,6
+CUST-01349,0.6575,Medium,53,78.35,Month-to-month,1,2
+CUST-00396,0.6569,Medium,63,49.24,Month-to-month,3,2
+CUST-01779,0.6569,Medium,22,97.27,Month-to-month,1,5
+CUST-02786,0.6559,Medium,9,69.19,Month-to-month,2,7
+CUST-02565,0.6558,Medium,32,43.38,Month-to-month,2,3
+CUST-01653,0.6558,Medium,4,118.48,One year,1,6
+CUST-00745,0.6556,Medium,57,102.43,Month-to-month,0,3
+CUST-01370,0.6549,Medium,46,144.82,Month-to-month,0,4
+CUST-01271,0.6541,Medium,27,34.91,Month-to-month,0,7
+CUST-00276,0.6534,Medium,35,97.44,Two year,2,1
+CUST-02669,0.6532,Medium,6,63.58,Month-to-month,2,7
+CUST-02238,0.6528,Medium,20,65.03,Month-to-month,0,1
+CUST-01069,0.6524,Medium,24,102.47,Month-to-month,0,9
+CUST-00799,0.6522,Medium,23,102.54,Two year,2,9
+CUST-02098,0.652,Medium,62,82.29,Month-to-month,4,6
+CUST-02161,0.6518,Medium,58,79.85,Month-to-month,0,4
+CUST-01894,0.6516,Medium,51,45.83,Month-to-month,2,1
+CUST-00143,0.6513,Medium,20,107.94,Month-to-month,1,8
+CUST-00030,0.6513,Medium,32,75.36,Month-to-month,0,7
+CUST-01604,0.6507,Medium,23,75.12,Month-to-month,0,10
+CUST-01733,0.6504,Medium,50,72.59,One year,1,1
+CUST-00109,0.6502,Medium,34,91.89,Month-to-month,0,6
+CUST-00748,0.6502,Medium,23,83.13,Month-to-month,2,9
+CUST-01622,0.6499,Medium,1,36.74,One year,0,6
+CUST-00863,0.6495,Medium,9,104.21,Two year,1,6
+CUST-01111,0.6493,Medium,45,138.19,Two year,0,2
+CUST-00699,0.6493,Medium,4,90.32,Two year,2,4
+CUST-01311,0.6487,Medium,38,99.03,Month-to-month,1,9
+CUST-00636,0.6483,Medium,49,93.54,Month-to-month,1,3
+CUST-02740,0.6478,Medium,25,79.55,Month-to-month,1,3
+CUST-01681,0.6477,Medium,67,64.32,Month-to-month,0,5
+CUST-02824,0.6475,Medium,70,56.09,Month-to-month,0,4
+CUST-02058,0.6472,Medium,53,68.2,Month-to-month,3,6
+CUST-01325,0.6468,Medium,62,81.54,Month-to-month,0,5
+CUST-00375,0.6467,Medium,63,87.36,Month-to-month,2,6
+CUST-00113,0.6465,Medium,40,80.25,Month-to-month,2,4
+CUST-00749,0.6464,Medium,23,88.33,One year,0,4
+CUST-01153,0.6464,Medium,31,51.91,Two year,1,4
+CUST-01660,0.6463,Medium,19,32.54,Month-to-month,1,3
+CUST-02805,0.6462,Medium,13,49.87,Two year,3,2
+CUST-00039,0.6457,Medium,20,91.36,One year,0,8
+CUST-01305,0.6454,Medium,44,53.74,Month-to-month,2,6
+CUST-01156,0.6451,Medium,42,49.63,One year,2,2
+CUST-00601,0.6447,Medium,44,26.59,One year,1,2
+CUST-00785,0.6445,Medium,34,84.77,Month-to-month,1,3
+CUST-00726,0.6444,Medium,9,70.52,Month-to-month,1,6
+CUST-01999,0.6436,Medium,20,63.17,Two year,2,8
+CUST-01410,0.6431,Medium,21,87.17,Two year,0,9
+CUST-00082,0.6422,Medium,32,95.2,Two year,2,6
+CUST-01802,0.6422,Medium,34,37.23,Month-to-month,0,3
+CUST-01538,0.6418,Medium,8,139.93,Two year,0,2
+CUST-00294,0.6411,Medium,24,53.03,Month-to-month,0,2
+CUST-00099,0.6394,Medium,46,94.27,Month-to-month,1,9
+CUST-01031,0.639,Medium,35,94.46,One year,3,6
+CUST-01875,0.6386,Medium,30,71.69,One year,1,4
+CUST-00067,0.638,Medium,65,105.96,Month-to-month,0,4
+CUST-02067,0.6377,Medium,52,81.54,Month-to-month,0,2
+CUST-02185,0.6376,Medium,45,61.78,One year,3,1
+CUST-00648,0.6372,Medium,39,38.58,Two year,1,1
+CUST-01689,0.6369,Medium,67,123.3,Month-to-month,0,8
+CUST-00278,0.6365,Medium,56,64.31,Month-to-month,1,1
+CUST-02412,0.636,Medium,4,39.21,Two year,1,7
+CUST-02295,0.6359,Medium,51,63.18,Month-to-month,0,7
+CUST-01124,0.6354,Medium,18,80.19,One year,2,1
+CUST-02317,0.6352,Medium,7,42.81,One year,3,4
+CUST-02213,0.635,Medium,43,87.02,Month-to-month,2,5
+CUST-02138,0.6346,Medium,2,52.87,Two year,1,10
+CUST-02312,0.6343,Medium,5,29.68,Month-to-month,1,5
+CUST-00907,0.6341,Medium,30,103.58,Month-to-month,3,7
+CUST-00036,0.6339,Medium,5,36.88,One year,1,3
+CUST-00005,0.6333,Medium,31,99.66,One year,2,4
+CUST-02325,0.6331,Medium,54,124.75,One year,0,1
+CUST-00871,0.6328,Medium,33,42.94,Month-to-month,1,6
+CUST-02057,0.6324,Medium,53,83.39,Month-to-month,2,8
+CUST-00307,0.6323,Medium,22,33.5,Month-to-month,0,4
+CUST-00479,0.6316,Medium,48,49.68,Month-to-month,1,1
+CUST-01662,0.6316,Medium,44,75.57,Month-to-month,1,1
+CUST-01811,0.6315,Medium,18,102.44,Month-to-month,2,1
+CUST-02285,0.6313,Medium,49,153.99,Two year,2,3
+CUST-00556,0.6302,Medium,36,74.78,One year,1,2
+CUST-02724,0.6301,Medium,27,140.67,One year,1,3
+CUST-01099,0.6299,Medium,3,113.05,Month-to-month,0,7
+CUST-01803,0.6296,Medium,33,79.92,Month-to-month,0,2
+CUST-01322,0.6296,Medium,20,50.17,Month-to-month,0,3
+CUST-02906,0.6295,Medium,62,99.06,Month-to-month,3,10
+CUST-00859,0.6289,Medium,48,137.03,Month-to-month,1,2
+CUST-01138,0.6286,Medium,27,78.61,Month-to-month,0,3
+CUST-01842,0.6283,Medium,7,131.85,Two year,1,7
+CUST-01984,0.6282,Medium,54,58.8,One year,3,6
+CUST-01957,0.6282,Medium,38,73.45,Month-to-month,2,6
+CUST-01745,0.6277,Medium,15,82.87,One year,1,1
+CUST-02876,0.6276,Medium,37,44.35,Two year,3,1
+CUST-00001,0.6276,Medium,7,98.89,One year,1,10
+CUST-01752,0.6271,Medium,64,68.15,Month-to-month,2,3
+CUST-02568,0.6265,Medium,45,89.04,Month-to-month,2,10
+CUST-01379,0.6263,Medium,36,105.89,Two year,0,8
+CUST-01290,0.6261,Medium,45,92.49,Month-to-month,3,5
+CUST-00155,0.626,Medium,31,49.66,Month-to-month,0,1
+CUST-00576,0.6258,Medium,27,92.11,One year,1,5
+CUST-02877,0.6255,Medium,48,74.55,Two year,2,1
+CUST-02410,0.6254,Medium,2,86.89,One year,1,10
+CUST-00835,0.6251,Medium,61,104.95,Month-to-month,2,2
+CUST-00475,0.6251,Medium,46,29.5,One year,1,3
+CUST-01157,0.6246,Medium,9,69.77,Month-to-month,1,9
+CUST-02757,0.6246,Medium,63,106.29,Month-to-month,3,8
+CUST-02458,0.6243,Medium,67,50.46,Month-to-month,1,3
+CUST-02960,0.6239,Medium,34,110.75,Month-to-month,1,8
+CUST-02422,0.6237,Medium,54,112.2,One year,0,2
+CUST-01091,0.6227,Medium,36,19.63,Month-to-month,1,3
+CUST-00812,0.6225,Medium,63,37.29,Month-to-month,3,4
+CUST-00794,0.6212,Medium,59,15.0,Month-to-month,1,2
+CUST-02146,0.6211,Medium,32,94.18,Month-to-month,4,10
+CUST-00205,0.621,Medium,33,105.74,One year,2,9
+CUST-00178,0.6209,Medium,12,99.21,One year,2,5
+CUST-00566,0.6206,Medium,17,25.85,Month-to-month,2,4
+CUST-00420,0.6204,Medium,36,21.22,Month-to-month,0,3
+CUST-02649,0.6203,Medium,67,114.06,One year,1,1
+CUST-00159,0.6202,Medium,36,79.72,One year,2,3
+CUST-00687,0.6195,Medium,29,41.72,Month-to-month,1,5
+CUST-00312,0.6193,Medium,48,72.16,Month-to-month,3,10
+CUST-01619,0.6185,Medium,9,32.24,One year,2,8
+CUST-00992,0.6181,Medium,39,57.91,Month-to-month,1,1
+CUST-01332,0.6181,Medium,51,66.74,Month-to-month,2,3
+CUST-02294,0.6171,Medium,54,92.73,Month-to-month,1,2
+CUST-01074,0.6166,Medium,38,74.37,Month-to-month,0,3
+CUST-02205,0.6157,Medium,33,64.93,Month-to-month,5,2
+CUST-00603,0.6156,Medium,53,78.19,One year,1,3
+CUST-00988,0.615,Medium,23,56.26,Month-to-month,3,4
+CUST-00301,0.6149,Medium,26,34.71,Month-to-month,1,6
+CUST-00887,0.6148,Medium,4,64.71,One year,1,4
+CUST-02793,0.6145,Medium,52,84.47,Month-to-month,0,5
+CUST-02496,0.6145,Medium,15,15.0,Month-to-month,2,4
+CUST-02617,0.6144,Medium,71,15.0,Month-to-month,4,4
+CUST-00902,0.6142,Medium,4,40.06,One year,0,2
+CUST-02885,0.614,Medium,26,53.19,Month-to-month,0,5
+CUST-00263,0.6137,Medium,22,50.12,Month-to-month,0,5
+CUST-02744,0.6134,Medium,68,133.6,Month-to-month,1,5
+CUST-02888,0.6133,Medium,5,15.0,Month-to-month,4,4
+CUST-00888,0.6127,Medium,14,49.25,One year,0,1
+CUST-02046,0.6123,Medium,71,119.44,One year,0,3
+CUST-02758,0.6119,Medium,46,84.32,Month-to-month,1,4
+CUST-02925,0.6119,Medium,31,91.67,Month-to-month,3,9
+CUST-00464,0.6119,Medium,30,103.87,One year,2,5
+CUST-00998,0.6118,Medium,26,51.86,Month-to-month,2,9
+CUST-02461,0.6117,Medium,25,79.69,Month-to-month,4,9
+CUST-00563,0.6115,Medium,36,73.9,Month-to-month,1,2
+CUST-02241,0.6113,Medium,16,68.49,One year,1,3
+CUST-00390,0.611,Medium,11,89.84,Month-to-month,1,7
+CUST-00709,0.6107,Medium,34,47.85,Two year,1,2
+CUST-01060,0.6103,Medium,23,18.66,Month-to-month,1,8
+CUST-01326,0.6098,Medium,14,72.83,Two year,2,7
+CUST-02192,0.6096,Medium,30,77.7,One year,2,2
+CUST-01704,0.6095,Medium,15,90.3,Month-to-month,1,6
+CUST-02748,0.6094,Medium,58,96.63,Month-to-month,1,6
+CUST-01146,0.6089,Medium,35,43.08,One year,2,7
+CUST-00767,0.6088,Medium,44,74.53,One year,1,4
+CUST-00221,0.6082,Medium,10,24.98,Two year,1,8
+CUST-02323,0.6073,Medium,25,41.64,Month-to-month,2,7
+CUST-02584,0.6072,Medium,47,26.7,One year,2,4
+CUST-01361,0.6071,Medium,6,23.78,Month-to-month,2,5
+CUST-00746,0.6068,Medium,26,61.17,Month-to-month,1,8
+CUST-02188,0.6064,Medium,19,58.21,One year,4,9
+CUST-01504,0.6061,Medium,23,47.91,Month-to-month,1,1
+CUST-02737,0.6061,Medium,41,78.5,One year,2,3
+CUST-00507,0.6057,Medium,38,77.15,Month-to-month,0,3
+CUST-02736,0.6057,Medium,10,44.71,Month-to-month,6,10
+CUST-00876,0.6057,Medium,36,72.54,Month-to-month,1,2
+CUST-00029,0.6057,Medium,39,79.85,Month-to-month,4,4
+CUST-00160,0.6051,Medium,56,47.19,Month-to-month,3,3
+CUST-00773,0.6047,Medium,1,31.39,One year,1,10
+CUST-02358,0.6046,Medium,16,75.5,Month-to-month,0,6
+CUST-00626,0.6045,Medium,17,93.31,One year,1,9
+CUST-02251,0.6038,Medium,36,84.11,Month-to-month,0,10
+CUST-01476,0.6037,Medium,22,15.0,Month-to-month,1,5
+CUST-01071,0.6033,Medium,48,104.45,One year,1,4
+CUST-01638,0.6033,Medium,45,50.31,One year,2,1
+CUST-02746,0.603,Medium,29,62.28,Month-to-month,2,2
+CUST-01501,0.6024,Medium,38,31.93,Two year,5,3
+CUST-01770,0.6023,Medium,14,26.42,One year,3,7
+CUST-02637,0.6021,Medium,24,86.51,Month-to-month,2,6
+CUST-00434,0.6019,Medium,10,15.0,Month-to-month,2,5
+CUST-00200,0.6008,Medium,69,73.86,Month-to-month,1,4
+CUST-02359,0.6008,Medium,45,116.81,Month-to-month,2,2
+CUST-01105,0.6006,Medium,22,104.01,Two year,1,6
+CUST-00473,0.6005,Medium,31,44.1,Month-to-month,3,9
+CUST-02104,0.6004,Medium,10,64.9,Month-to-month,1,8
+CUST-00585,0.6003,Medium,29,28.63,Month-to-month,1,8
+CUST-02725,0.5998,Medium,57,69.13,Month-to-month,3,1
+CUST-02243,0.5997,Medium,33,47.77,Two year,1,1
+CUST-00080,0.5995,Medium,48,115.49,Month-to-month,1,5
+CUST-00609,0.5992,Medium,69,85.92,Month-to-month,0,8
+CUST-01182,0.599,Medium,66,67.36,Month-to-month,3,8
+CUST-00635,0.5989,Medium,13,72.84,Month-to-month,0,5
+CUST-00290,0.5988,Medium,34,96.79,Month-to-month,1,7
+CUST-02246,0.5983,Medium,60,63.04,Month-to-month,2,8
+CUST-00127,0.5974,Medium,6,15.0,Month-to-month,3,3
+CUST-01178,0.5965,Medium,14,63.58,One year,0,3
+CUST-02218,0.5965,Medium,71,88.33,One year,1,3
+CUST-00884,0.596,Medium,12,64.34,Month-to-month,1,10
+CUST-02235,0.5957,Medium,42,108.48,Month-to-month,0,5
+CUST-00735,0.5957,Medium,15,75.19,Month-to-month,0,6
+CUST-02612,0.5951,Medium,66,65.28,Month-to-month,0,1
+CUST-00634,0.5944,Medium,27,94.56,One year,1,1
+CUST-01280,0.5943,Medium,62,111.76,Month-to-month,0,5
+CUST-02895,0.5943,Medium,19,39.18,One year,1,2
+CUST-00676,0.5943,Medium,52,59.45,Month-to-month,2,1
+CUST-00858,0.5941,Medium,5,82.15,One year,1,5
+CUST-00822,0.5941,Medium,48,70.4,Month-to-month,1,2
+CUST-01877,0.5935,Medium,17,62.6,Two year,1,7
+CUST-00658,0.5928,Medium,45,73.23,Month-to-month,0,10
+CUST-02147,0.5928,Medium,13,20.57,Two year,0,4
+CUST-01918,0.5926,Medium,35,61.62,Two year,3,8
+CUST-02705,0.5926,Medium,5,63.23,Month-to-month,0,4
+CUST-01973,0.5917,Medium,49,59.77,One year,3,2
+CUST-02628,0.5909,Medium,1,18.51,One year,1,3
+CUST-01537,0.5906,Medium,11,33.7,Month-to-month,0,2
+CUST-00987,0.5906,Medium,44,58.72,Month-to-month,2,3
+CUST-00516,0.5905,Medium,8,93.1,Month-to-month,1,10
+CUST-00802,0.5901,Medium,22,46.46,Month-to-month,1,1
+CUST-02107,0.59,Medium,55,91.52,Month-to-month,0,6
+CUST-01306,0.5899,Medium,48,49.18,One year,2,1
+CUST-02962,0.5897,Medium,30,92.96,One year,0,6
+CUST-02347,0.5895,Medium,24,45.05,One year,3,2
+CUST-02306,0.5895,Medium,7,105.09,One year,2,10
+CUST-00404,0.5894,Medium,69,100.72,Month-to-month,0,7
+CUST-02796,0.5892,Medium,66,99.43,Month-to-month,2,6
+CUST-02964,0.5889,Medium,5,49.13,Month-to-month,0,7
+CUST-02035,0.5885,Medium,71,113.22,Month-to-month,1,2
+CUST-01163,0.5883,Medium,61,116.12,Month-to-month,4,5
+CUST-01064,0.5883,Medium,51,15.99,Month-to-month,2,9
+CUST-00986,0.5882,Medium,47,148.11,Month-to-month,5,10
+CUST-02475,0.5877,Medium,8,81.89,Two year,1,8
+CUST-00813,0.5874,Medium,49,88.94,One year,4,7
+CUST-00076,0.5872,Medium,34,41.22,Month-to-month,0,3
+CUST-00753,0.587,Medium,7,108.75,Two year,2,9
+CUST-01030,0.5867,Medium,24,69.93,One year,1,5
+CUST-00975,0.5867,Medium,11,62.72,Month-to-month,2,6
+CUST-00788,0.5867,Medium,49,47.66,One year,2,1
+CUST-01796,0.5865,Medium,15,80.26,Month-to-month,0,8
+CUST-00642,0.586,Medium,66,18.57,Month-to-month,3,6
+CUST-02660,0.5857,Medium,12,47.99,One year,1,2
+CUST-01828,0.5856,Medium,70,102.2,Month-to-month,0,4
+CUST-00784,0.5855,Medium,9,98.28,One year,2,4
+CUST-00228,0.5853,Medium,42,77.44,Month-to-month,1,3
+CUST-00879,0.5852,Medium,39,101.48,One year,0,9
+CUST-00079,0.5848,Medium,41,42.09,Month-to-month,1,3
+CUST-00035,0.5845,Medium,64,59.39,Month-to-month,4,4
+CUST-00287,0.5839,Medium,12,52.69,One year,3,10
+CUST-02715,0.5837,Medium,36,37.87,One year,2,1
+CUST-01101,0.5835,Medium,35,80.77,One year,0,10
+CUST-02430,0.5812,Medium,20,48.22,One year,1,7
+CUST-01562,0.5808,Medium,19,115.04,Month-to-month,1,4
+CUST-02531,0.5802,Medium,66,78.5,Month-to-month,0,3
+CUST-00652,0.5799,Medium,47,84.89,Month-to-month,0,1
+CUST-00665,0.5799,Medium,43,69.16,Month-to-month,0,10
+CUST-02216,0.5798,Medium,28,129.21,Month-to-month,1,7
+CUST-01586,0.5795,Medium,23,58.79,Two year,2,2
+CUST-02011,0.5795,Medium,36,23.64,One year,5,4
+CUST-01518,0.5795,Medium,4,66.25,One year,1,1
+CUST-02429,0.5794,Medium,54,62.14,Month-to-month,1,1
+CUST-02299,0.5785,Medium,16,81.91,Month-to-month,2,9
+CUST-01490,0.5785,Medium,37,105.08,Month-to-month,2,7
+CUST-02570,0.5782,Medium,66,75.89,Month-to-month,0,1
+CUST-02277,0.5778,Medium,15,55.36,Two year,3,10
+CUST-02355,0.5776,Medium,22,104.46,One year,0,4
+CUST-02368,0.5775,Medium,13,76.93,One year,2,7
+CUST-02396,0.5773,Medium,47,15.0,Month-to-month,1,1
+CUST-00299,0.5771,Medium,21,39.08,One year,2,8
+CUST-02198,0.5767,Medium,62,127.46,Two year,2,2
+CUST-00958,0.5767,Medium,46,51.04,Month-to-month,2,6
+CUST-00830,0.5764,Medium,3,22.59,Month-to-month,2,10
+CUST-00388,0.5762,Medium,60,36.45,Month-to-month,2,2
+CUST-02907,0.576,Medium,45,83.45,Two year,1,6
+CUST-00318,0.576,Medium,52,76.32,One year,2,8
+CUST-00275,0.5759,Medium,30,54.5,Month-to-month,0,9
+CUST-01282,0.5757,Medium,53,89.43,Two year,1,5
+CUST-01365,0.5757,Medium,40,70.28,Month-to-month,1,1
+CUST-00284,0.5753,Medium,35,30.65,Month-to-month,3,8
+CUST-01155,0.5746,Medium,22,15.0,Month-to-month,1,5
+CUST-02112,0.5744,Medium,48,93.55,Month-to-month,2,9
+CUST-02585,0.5741,Medium,25,41.12,One year,2,1
+CUST-02774,0.574,Medium,51,112.23,Month-to-month,2,2
+CUST-00267,0.574,Medium,32,41.78,Month-to-month,3,9
+CUST-02772,0.5739,Medium,3,91.14,One year,3,8
+CUST-01860,0.5735,Medium,53,93.22,Month-to-month,1,10
+CUST-00706,0.5733,Medium,41,107.42,Two year,2,6
+CUST-00560,0.5732,Medium,61,84.3,One year,1,3
+CUST-02419,0.5729,Medium,21,30.95,One year,0,5
+CUST-00033,0.5729,Medium,7,51.32,Month-to-month,0,8
+CUST-00393,0.5728,Medium,27,61.02,Month-to-month,2,10
+CUST-01103,0.5727,Medium,66,109.84,Two year,1,2
+CUST-00061,0.5725,Medium,66,31.96,One year,3,2
+CUST-00184,0.5724,Medium,50,89.45,Two year,3,2
+CUST-00501,0.5718,Medium,9,74.93,Month-to-month,0,5
+CUST-01601,0.5718,Medium,22,105.35,One year,1,2
+CUST-00710,0.5718,Medium,34,51.51,Month-to-month,2,1
+CUST-02037,0.5707,Medium,42,100.1,Month-to-month,0,4
+CUST-00196,0.5707,Medium,7,22.98,Month-to-month,0,1
+CUST-00701,0.5706,Medium,37,54.35,Month-to-month,0,8
+CUST-01010,0.57,Medium,37,70.48,Month-to-month,1,10
+CUST-01065,0.5698,Medium,54,126.79,Month-to-month,1,1
+CUST-02237,0.5694,Medium,18,49.02,One year,1,6
+CUST-00612,0.5685,Medium,33,27.79,Month-to-month,0,7
+CUST-00172,0.5681,Medium,7,45.08,One year,1,6
+CUST-02647,0.5678,Medium,41,15.0,One year,0,7
+CUST-00781,0.5676,Medium,63,106.88,Month-to-month,1,10
+CUST-00078,0.5672,Medium,17,19.38,Month-to-month,0,3
+CUST-02400,0.5669,Medium,53,81.84,Month-to-month,0,9
+CUST-00100,0.5664,Medium,10,65.63,One year,0,8
+CUST-01661,0.5663,Medium,44,80.01,Month-to-month,1,7
+CUST-02866,0.5662,Medium,3,56.73,Two year,2,9
+CUST-02331,0.5661,Medium,5,55.69,Month-to-month,1,7
+CUST-02490,0.566,Medium,26,68.8,Month-to-month,0,9
+CUST-01964,0.5655,Medium,59,40.65,Month-to-month,1,2
+CUST-02672,0.5652,Medium,61,47.0,Month-to-month,1,1
+CUST-01859,0.5646,Medium,38,104.06,One year,1,8
+CUST-00104,0.5645,Medium,1,35.6,Two year,2,4
+CUST-01903,0.5641,Medium,52,76.47,One year,3,1
+CUST-01352,0.564,Medium,28,59.07,One year,3,1
+CUST-02769,0.5637,Medium,34,49.95,One year,2,4
+CUST-02989,0.5637,Medium,65,112.01,Month-to-month,2,2
+CUST-02162,0.5635,Medium,18,51.17,Month-to-month,3,10
+CUST-02983,0.5634,Medium,57,68.89,Month-to-month,0,3
+CUST-00872,0.5634,Medium,15,23.42,Two year,1,3
+CUST-01445,0.5632,Medium,10,57.73,Two year,2,6
+CUST-00523,0.5629,Medium,14,70.93,Month-to-month,0,8
+CUST-00554,0.5625,Medium,23,69.69,Month-to-month,0,10
+CUST-01421,0.5624,Medium,68,79.17,Month-to-month,0,1
+CUST-01079,0.562,Medium,30,88.43,Month-to-month,0,5
+CUST-00867,0.5609,Medium,59,15.0,Month-to-month,0,5
+CUST-02944,0.5607,Medium,14,116.41,One year,1,9
+CUST-01333,0.5599,Medium,31,46.43,Two year,2,2
+CUST-01799,0.5598,Medium,34,43.7,Month-to-month,2,6
+CUST-00641,0.5597,Medium,48,77.7,Month-to-month,0,3
+CUST-01540,0.5594,Medium,45,59.98,Month-to-month,0,4
+CUST-02920,0.5593,Medium,27,30.27,Month-to-month,0,7
+CUST-01173,0.559,Medium,28,68.33,One year,0,2
+CUST-01754,0.559,Medium,29,39.24,Month-to-month,1,8
+CUST-01439,0.5581,Medium,23,44.12,Month-to-month,4,8
+CUST-01706,0.5576,Medium,61,80.21,Month-to-month,0,5
+CUST-02958,0.5576,Medium,35,79.34,Month-to-month,2,9
+CUST-00768,0.5575,Medium,35,87.38,Month-to-month,3,6
+CUST-00605,0.557,Medium,59,60.73,Month-to-month,3,2
+CUST-01544,0.557,Medium,41,23.57,Month-to-month,3,5
+CUST-00271,0.5567,Medium,21,67.27,Two year,0,2
+CUST-00338,0.5563,Medium,23,65.56,Month-to-month,2,9
+CUST-02788,0.5561,Medium,5,85.02,Two year,4,5
+CUST-02847,0.5559,Medium,62,77.79,One year,1,2
+CUST-02431,0.5557,Medium,10,33.53,Two year,2,10
+CUST-00211,0.5556,Medium,19,67.32,Month-to-month,1,6
+CUST-00377,0.5553,Medium,53,76.59,Month-to-month,2,9
+CUST-00298,0.5553,Medium,32,138.03,Month-to-month,1,9
+CUST-00131,0.555,Medium,41,28.41,One year,2,6
+CUST-02548,0.5547,Medium,42,84.09,One year,5,2
+CUST-00051,0.5543,Medium,54,72.04,Month-to-month,1,7
+CUST-01020,0.5537,Medium,9,61.6,One year,1,8
+CUST-02968,0.5531,Medium,17,28.28,Month-to-month,1,10
+CUST-01629,0.5519,Medium,28,74.62,Month-to-month,0,5
+CUST-02685,0.5516,Medium,36,112.6,One year,1,3
+CUST-02743,0.5513,Medium,37,86.22,One year,1,5
+CUST-00476,0.5504,Medium,56,118.13,Month-to-month,0,5
+CUST-02893,0.5504,Medium,26,72.67,Two year,4,3
+CUST-02287,0.5498,Medium,65,20.0,Month-to-month,3,7
+CUST-02643,0.5497,Medium,15,46.66,Month-to-month,2,6
+CUST-02631,0.5497,Medium,67,138.3,Two year,1,5
+CUST-02884,0.5493,Medium,4,55.46,Month-to-month,2,10
+CUST-00011,0.5491,Medium,38,73.28,Month-to-month,1,1
+CUST-01585,0.5487,Medium,46,76.03,One year,1,6
+CUST-01834,0.5486,Medium,6,86.62,One year,0,9
+CUST-02336,0.548,Medium,39,64.86,Month-to-month,1,2
+CUST-02689,0.548,Medium,46,66.51,One year,5,2
+CUST-02896,0.5479,Medium,39,47.48,Month-to-month,0,2
+CUST-02435,0.5474,Medium,32,88.82,One year,2,10
+CUST-02916,0.5468,Medium,32,15.0,Month-to-month,1,7
+CUST-00387,0.5468,Medium,5,70.98,One year,2,6
+CUST-02199,0.5464,Medium,41,42.79,One year,0,1
+CUST-01317,0.5463,Medium,51,86.68,Month-to-month,2,1
+CUST-00040,0.5457,Medium,45,34.56,One year,3,3
+CUST-00621,0.5453,Medium,31,82.22,Two year,0,2
+CUST-00236,0.5451,Medium,52,82.31,Month-to-month,0,4
+CUST-01698,0.5444,Medium,11,62.1,Month-to-month,1,3
+CUST-02924,0.5441,Medium,39,49.24,Month-to-month,0,3
+CUST-02047,0.5441,Medium,33,64.56,Month-to-month,0,8
+CUST-00778,0.544,Medium,9,67.29,Two year,1,6
+CUST-00460,0.5439,Medium,8,26.01,One year,1,1
+CUST-00233,0.5438,Medium,2,28.54,Month-to-month,2,7
+CUST-02739,0.5437,Medium,35,15.0,Month-to-month,2,5
+CUST-03000,0.5433,Medium,48,76.36,Month-to-month,0,9
+CUST-00960,0.5413,Medium,30,15.0,Month-to-month,1,5
+CUST-02140,0.5411,Medium,29,111.88,Month-to-month,1,2
+CUST-01084,0.5409,Medium,40,93.62,Month-to-month,0,9
+CUST-02932,0.5404,Medium,48,108.43,Month-to-month,0,5
+CUST-00292,0.5401,Medium,19,51.43,Month-to-month,2,9
+CUST-01130,0.5392,Medium,47,88.73,One year,0,2
+CUST-01098,0.539,Medium,54,95.19,Month-to-month,2,9
+CUST-00815,0.5372,Medium,56,73.81,Two year,0,1
+CUST-02297,0.537,Medium,12,64.04,Two year,0,6
+CUST-01602,0.5369,Medium,53,75.98,One year,1,5
+CUST-02468,0.5369,Medium,49,27.35,Month-to-month,0,3
+CUST-01386,0.5369,Medium,17,38.64,Month-to-month,2,8
+CUST-02682,0.5366,Medium,8,173.62,Two year,0,6
+CUST-02158,0.5357,Medium,45,48.96,Month-to-month,1,7
+CUST-02487,0.5356,Medium,18,109.24,Month-to-month,1,9
+CUST-00323,0.5355,Medium,44,15.0,One year,2,2
+CUST-00399,0.5354,Medium,20,81.8,Month-to-month,0,8
+CUST-01974,0.5353,Medium,25,73.21,Month-to-month,2,8
+CUST-01054,0.5351,Medium,69,94.15,One year,1,3
+CUST-02094,0.5349,Medium,15,18.88,One year,0,3
+CUST-00164,0.5345,Medium,29,105.27,One year,1,10
+CUST-00445,0.5344,Medium,37,88.57,Month-to-month,1,3
+CUST-02264,0.5342,Medium,37,97.34,One year,2,9
+CUST-02223,0.5342,Medium,2,74.1,One year,0,3
+CUST-00844,0.5341,Medium,3,56.96,Month-to-month,2,9
+CUST-00851,0.5338,Medium,70,94.79,Month-to-month,2,7
+CUST-02621,0.5335,Medium,61,103.23,Month-to-month,0,7
+CUST-00862,0.5333,Medium,66,107.73,Two year,1,6
+CUST-02110,0.5331,Medium,21,95.53,One year,2,10
+CUST-02800,0.5325,Medium,29,58.92,Month-to-month,1,4
+CUST-01120,0.5321,Medium,36,111.17,Month-to-month,0,4
+CUST-00204,0.5321,Medium,50,123.95,Month-to-month,0,2
+CUST-02260,0.5318,Medium,71,78.43,One year,0,1
+CUST-02190,0.5318,Medium,42,71.55,Month-to-month,0,9
+CUST-01107,0.5317,Medium,18,76.04,Two year,2,1
+CUST-02031,0.5317,Medium,40,33.63,Month-to-month,1,7
+CUST-00314,0.5311,Medium,20,121.18,Month-to-month,2,10
+CUST-00722,0.531,Medium,67,77.03,One year,1,7
+CUST-02381,0.5305,Medium,13,28.52,One year,2,3
+CUST-02135,0.5301,Medium,32,58.7,One year,1,6
+CUST-02093,0.5296,Medium,58,101.01,Two year,0,1
+CUST-00967,0.5296,Medium,43,133.21,Two year,0,5
+CUST-00857,0.5295,Medium,18,61.35,Month-to-month,0,6
+CUST-01263,0.5294,Medium,32,17.96,Month-to-month,1,2
+CUST-00449,0.5289,Medium,37,55.9,One year,4,2
+CUST-01399,0.5288,Medium,2,59.81,Month-to-month,1,8
+CUST-02184,0.5287,Medium,46,50.58,Month-to-month,0,4
+CUST-02369,0.5284,Medium,12,77.06,One year,1,10
+CUST-00522,0.5281,Medium,11,53.19,One year,2,1
+CUST-00210,0.5278,Medium,56,49.04,Month-to-month,1,7
+CUST-02373,0.5276,Medium,5,64.67,One year,2,10
+CUST-01623,0.5276,Medium,66,76.88,Month-to-month,0,8
+CUST-02377,0.5272,Medium,61,87.34,Month-to-month,3,4
+CUST-02930,0.527,Medium,47,117.91,Two year,0,7
+CUST-00406,0.527,Medium,36,74.72,One year,1,5
+CUST-00542,0.5268,Medium,4,50.02,Month-to-month,3,6
+CUST-01161,0.5263,Medium,42,49.46,Two year,1,6
+CUST-02730,0.5254,Medium,33,133.65,One year,0,5
+CUST-01861,0.5249,Medium,53,21.81,Month-to-month,0,4
+CUST-00197,0.5244,Medium,25,81.65,Month-to-month,1,10
+CUST-02193,0.5238,Medium,21,95.6,Two year,4,9
+CUST-01121,0.5233,Medium,1,40.27,Month-to-month,0,3
+CUST-01444,0.5226,Medium,31,53.89,One year,1,5
+CUST-00690,0.5224,Medium,56,73.82,One year,3,7
+CUST-01901,0.5221,Medium,38,68.32,Two year,0,5
+CUST-00281,0.5221,Medium,20,58.34,Month-to-month,1,7
+CUST-00943,0.5221,Medium,65,78.44,Month-to-month,1,6
+CUST-02777,0.522,Medium,38,76.13,Month-to-month,2,4
+CUST-00925,0.5218,Medium,18,90.52,One year,0,3
+CUST-01374,0.5212,Medium,30,40.13,One year,0,7
+CUST-01873,0.5201,Medium,43,15.0,Month-to-month,0,1
+CUST-00446,0.5197,Medium,48,35.17,Month-to-month,3,4
+CUST-02239,0.5196,Medium,34,38.14,Month-to-month,0,4
+CUST-02515,0.5196,Medium,8,49.95,Two year,0,8
+CUST-00791,0.5196,Medium,7,38.9,Two year,3,8
+CUST-02990,0.5195,Medium,31,70.2,One year,2,6
+CUST-02334,0.5195,Medium,59,91.67,One year,1,4
+CUST-02858,0.5195,Medium,56,53.74,Month-to-month,2,4
+CUST-00486,0.519,Medium,17,15.91,Month-to-month,1,9
+CUST-00618,0.519,Medium,19,71.61,Month-to-month,0,9
+CUST-00910,0.5188,Medium,7,93.67,One year,1,5
+CUST-00252,0.5186,Medium,36,15.0,Month-to-month,2,6
+CUST-01862,0.5184,Medium,22,60.61,Month-to-month,2,6
+CUST-00048,0.5184,Medium,64,68.71,One year,1,3
+CUST-00020,0.5183,Medium,32,121.18,One year,0,8
+CUST-02164,0.518,Medium,65,101.56,One year,0,4
+CUST-01928,0.5179,Medium,9,54.98,Two year,0,6
+CUST-00087,0.5174,Medium,7,16.58,Two year,2,7
+CUST-01923,0.5173,Medium,59,126.35,One year,0,8
+CUST-01508,0.5161,Medium,35,49.55,Month-to-month,0,10
+CUST-00852,0.5159,Medium,57,78.38,Month-to-month,1,2
+CUST-00807,0.5159,Medium,39,88.25,Two year,1,3
+CUST-02695,0.5157,Medium,67,49.44,Month-to-month,2,7
+CUST-00093,0.5154,Medium,60,52.55,Month-to-month,0,7
+CUST-00336,0.5154,Medium,58,60.23,Month-to-month,1,5
+CUST-01294,0.5151,Medium,1,73.42,One year,2,6
+CUST-01644,0.5147,Medium,43,101.58,Month-to-month,0,5
+CUST-01320,0.5147,Medium,29,39.67,Month-to-month,0,1
+CUST-00021,0.5136,Medium,36,83.5,One year,0,1
+CUST-02813,0.5135,Medium,15,81.84,Two year,0,6
+CUST-00227,0.5132,Medium,58,53.85,Month-to-month,1,6
+CUST-00620,0.5132,Medium,10,42.55,Month-to-month,3,10
+CUST-01869,0.5132,Medium,3,49.78,Two year,1,4
+CUST-01904,0.513,Medium,18,42.15,Two year,1,4
+CUST-01112,0.5127,Medium,17,89.2,Month-to-month,0,10
+CUST-00258,0.5124,Medium,8,54.15,One year,0,6
+CUST-01907,0.5123,Medium,22,70.9,One year,1,2
+CUST-00827,0.5123,Medium,49,90.92,Month-to-month,1,10
+CUST-01690,0.5123,Medium,7,77.17,Two year,2,5
+CUST-00679,0.5117,Medium,38,79.57,Month-to-month,1,8
+CUST-01127,0.5116,Medium,61,72.48,Month-to-month,2,5
+CUST-02785,0.5108,Medium,65,76.66,Month-to-month,0,2
+CUST-00391,0.5108,Medium,54,50.75,Month-to-month,0,1
+CUST-00734,0.5104,Medium,55,71.1,Month-to-month,0,1
+CUST-00392,0.5102,Medium,13,76.94,Two year,0,2
+CUST-02438,0.5098,Medium,49,123.73,One year,2,10
+CUST-02353,0.5097,Medium,51,54.19,One year,1,6
+CUST-01364,0.5089,Medium,15,39.06,Two year,2,2
+CUST-02530,0.5086,Medium,41,42.76,One year,0,7
+CUST-01838,0.5084,Medium,22,68.17,Month-to-month,0,6
+CUST-01528,0.508,Medium,10,117.58,One year,1,9
+CUST-00034,0.5078,Medium,40,37.85,Month-to-month,1,9
+CUST-00119,0.5076,Medium,18,15.0,One year,2,5
+CUST-01043,0.5075,Medium,30,100.26,One year,2,7
+CUST-00268,0.5074,Medium,25,54.12,One year,0,6
+CUST-01737,0.5073,Medium,36,30.95,Month-to-month,1,10
+CUST-01192,0.5073,Medium,20,15.0,Month-to-month,3,4
+CUST-01620,0.5057,Medium,71,101.44,Month-to-month,2,6
+CUST-00989,0.5057,Medium,18,93.07,Month-to-month,1,9
+CUST-02084,0.5055,Medium,48,82.14,Two year,1,2
+CUST-02266,0.5054,Medium,7,111.61,Month-to-month,0,8
+CUST-00874,0.5051,Medium,9,68.99,Two year,2,5
+CUST-01587,0.5049,Medium,59,84.56,One year,3,7
+CUST-01293,0.5048,Medium,32,21.43,Month-to-month,0,3
+CUST-02508,0.5041,Medium,44,38.67,Month-to-month,3,4
+CUST-02360,0.5035,Medium,15,60.99,Month-to-month,2,8
+CUST-00613,0.5027,Medium,56,15.0,Month-to-month,3,3
+CUST-02268,0.5026,Medium,52,88.97,Month-to-month,3,8
+CUST-02115,0.5024,Medium,53,51.75,Month-to-month,0,3
+CUST-02928,0.5023,Medium,23,88.33,One year,2,5
+CUST-01956,0.5019,Medium,29,71.97,Two year,1,7
+CUST-00972,0.5017,Medium,30,100.83,Month-to-month,4,8
+CUST-01344,0.5011,Medium,41,40.54,Month-to-month,1,9
+CUST-00503,0.501,Medium,69,61.87,Month-to-month,0,1
+CUST-01025,0.5006,Medium,59,66.99,One year,0,1
+CUST-01669,0.5004,Medium,38,48.22,Month-to-month,2,4
+CUST-01467,0.5004,Medium,46,94.02,Month-to-month,1,4
+CUST-00845,0.5003,Medium,1,81.08,Two year,1,5
+CUST-02351,0.5001,Medium,39,78.03,Two year,0,3
+CUST-01475,0.5001,Medium,70,47.34,Month-to-month,1,4
+CUST-02849,0.5,Medium,20,80.09,One year,1,9
+CUST-00790,0.4995,Medium,1,104.97,Two year,2,8
+CUST-02756,0.4995,Medium,62,111.39,Month-to-month,2,3
+CUST-02825,0.4993,Medium,44,57.69,Month-to-month,0,1
+CUST-00739,0.4992,Medium,53,63.55,Month-to-month,0,7
+CUST-00526,0.4991,Medium,23,61.3,Month-to-month,0,6
+CUST-02833,0.499,Medium,22,44.03,Month-to-month,1,3
+CUST-00645,0.4987,Medium,55,61.61,Month-to-month,2,3
+CUST-01334,0.4987,Medium,58,54.51,Month-to-month,2,9
+CUST-01061,0.4981,Medium,55,63.54,One year,1,3
+CUST-00485,0.4974,Medium,33,58.61,Two year,1,7
+CUST-00833,0.4973,Medium,33,106.08,Month-to-month,1,4
+CUST-00417,0.4971,Medium,69,91.89,Month-to-month,0,6
+CUST-00241,0.497,Medium,10,36.16,One year,1,8
+CUST-02783,0.497,Medium,55,38.54,Month-to-month,1,1
+CUST-00185,0.4969,Medium,36,25.24,Month-to-month,1,4
+CUST-01005,0.4967,Medium,10,48.92,Two year,0,6
+CUST-00673,0.4962,Medium,46,58.66,Month-to-month,0,4
+CUST-02706,0.4962,Medium,21,79.12,Two year,2,3
+CUST-00173,0.4961,Medium,55,74.38,Month-to-month,1,3
+CUST-01435,0.496,Medium,23,50.13,Two year,0,1
+CUST-01019,0.4959,Medium,3,92.86,One year,2,9
+CUST-00285,0.4955,Medium,32,90.14,One year,4,6
+CUST-01318,0.4954,Medium,42,56.09,One year,1,9
+CUST-02604,0.4951,Medium,40,51.15,Month-to-month,1,10
+CUST-01947,0.495,Medium,12,91.29,Month-to-month,0,8
+CUST-01214,0.4948,Medium,62,84.56,One year,1,2
+CUST-02088,0.4948,Medium,48,101.47,One year,1,8
+CUST-00640,0.4941,Medium,68,116.3,Month-to-month,3,6
+CUST-01795,0.4941,Medium,34,58.89,Month-to-month,1,3
+CUST-01997,0.4937,Medium,40,77.09,Month-to-month,1,5
+CUST-00744,0.4937,Medium,20,88.14,Month-to-month,2,7
+CUST-02996,0.4933,Medium,45,144.08,Two year,0,5
+CUST-02521,0.4928,Medium,32,79.82,One year,3,5
+CUST-01642,0.4925,Medium,4,54.33,Month-to-month,0,8
+CUST-02183,0.4922,Medium,44,67.29,Month-to-month,2,6
+CUST-01166,0.4918,Medium,8,65.35,Month-to-month,0,9
+CUST-00893,0.4913,Medium,38,68.88,One year,1,5
+CUST-02754,0.4906,Medium,47,66.01,Month-to-month,3,5
+CUST-00337,0.4903,Medium,69,60.18,Month-to-month,0,6
+CUST-01932,0.4898,Medium,35,18.2,Month-to-month,1,6
+CUST-00251,0.4897,Medium,13,52.57,Month-to-month,0,4
+CUST-02124,0.4894,Medium,44,68.15,One year,1,7
+CUST-00063,0.4892,Medium,27,62.98,Month-to-month,3,2
+CUST-00176,0.4888,Medium,33,102.54,Month-to-month,0,9
+CUST-00130,0.4888,Medium,46,56.33,Month-to-month,0,2
+CUST-01301,0.4887,Medium,54,49.17,Month-to-month,0,5
+CUST-01549,0.4883,Medium,36,61.89,Two year,0,9
+CUST-01455,0.4883,Medium,41,80.72,Two year,0,7
+CUST-02679,0.4881,Medium,42,39.73,Two year,2,5
+CUST-02614,0.4879,Medium,43,112.48,Two year,0,9
+CUST-02902,0.4876,Medium,57,80.17,Month-to-month,0,3
+CUST-00010,0.4875,Medium,7,16.97,Two year,2,2
+CUST-02453,0.4869,Medium,7,55.73,Month-to-month,1,3
+CUST-00803,0.4869,Medium,37,74.15,One year,3,3
+CUST-00189,0.4866,Medium,17,64.64,Month-to-month,1,9
+CUST-01672,0.4862,Medium,41,49.91,Month-to-month,0,4
+CUST-01726,0.4861,Medium,56,28.96,One year,1,6
+CUST-02634,0.4861,Medium,40,34.45,One year,1,5
+CUST-01218,0.4858,Medium,53,85.26,Month-to-month,0,2
+CUST-00783,0.4856,Medium,9,28.19,One year,0,5
+CUST-02271,0.4853,Medium,23,47.93,Month-to-month,0,6
+CUST-01026,0.4851,Medium,4,66.57,Month-to-month,0,8
+CUST-02156,0.4848,Medium,35,95.85,Month-to-month,1,8
+CUST-01429,0.4846,Medium,19,58.08,Two year,0,1
+CUST-00014,0.4842,Medium,55,15.0,Month-to-month,3,1
+CUST-00850,0.4841,Medium,44,77.84,One year,0,4
+CUST-01048,0.4841,Medium,43,80.76,Month-to-month,1,8
+CUST-00203,0.4837,Medium,36,66.92,One year,4,1
+CUST-02042,0.4833,Medium,64,109.66,Two year,1,10
+CUST-01177,0.4826,Medium,23,60.12,One year,1,7
+CUST-02141,0.482,Medium,50,99.05,Month-to-month,0,9
+CUST-00536,0.4818,Medium,11,81.76,One year,0,1
+CUST-01850,0.4817,Medium,12,56.68,Month-to-month,1,8
+CUST-02559,0.4813,Medium,3,60.37,Two year,0,8
+CUST-02439,0.481,Medium,60,50.91,Month-to-month,5,6
+CUST-00740,0.4809,Medium,64,45.6,Month-to-month,0,4
+CUST-01646,0.4804,Medium,21,71.34,Month-to-month,1,8
+CUST-01525,0.4803,Medium,43,30.36,One year,3,10
+CUST-02105,0.4803,Medium,62,111.44,Two year,0,2
+CUST-00900,0.4802,Medium,44,117.14,Month-to-month,2,7
+CUST-01331,0.4801,Medium,32,114.39,One year,2,4
+CUST-01806,0.4796,Medium,4,81.85,Two year,0,9
+CUST-00582,0.4793,Medium,60,89.8,Two year,5,8
+CUST-00529,0.4793,Medium,65,45.81,Month-to-month,0,6
+CUST-01533,0.4786,Medium,67,68.23,Month-to-month,1,3
+CUST-00544,0.4779,Medium,13,77.56,Month-to-month,0,4
+CUST-01067,0.4779,Medium,66,67.9,Month-to-month,1,7
+CUST-01867,0.4777,Medium,8,87.56,Month-to-month,0,9
+CUST-00199,0.4777,Medium,25,92.55,Month-to-month,1,5
+CUST-01477,0.4776,Medium,35,16.99,Month-to-month,0,10
+CUST-01506,0.4774,Medium,18,22.0,Two year,2,2
+CUST-01833,0.4774,Medium,42,55.16,Month-to-month,3,3
+CUST-00026,0.4772,Medium,46,45.72,Month-to-month,1,10
+CUST-00842,0.4772,Medium,47,43.3,Month-to-month,1,5
+CUST-02709,0.4768,Medium,52,67.18,Month-to-month,4,2
+CUST-02827,0.4767,Medium,26,48.58,Month-to-month,0,9
+CUST-00964,0.4766,Medium,16,56.93,Two year,3,8
+CUST-02372,0.4763,Medium,59,134.3,Two year,1,1
+CUST-01777,0.4761,Medium,24,102.92,Two year,1,2
+CUST-02457,0.4761,Medium,60,60.51,Two year,3,3
+CUST-02629,0.4756,Medium,44,56.76,Month-to-month,2,9
+CUST-02889,0.4753,Medium,11,82.21,One year,0,6
+CUST-01542,0.4749,Medium,18,90.63,Two year,0,10
+CUST-00430,0.4742,Medium,51,86.29,One year,2,6
+CUST-01299,0.474,Medium,38,92.5,One year,2,4
+CUST-02749,0.4739,Medium,30,103.66,One year,0,8
+CUST-00156,0.4737,Medium,47,85.96,Month-to-month,2,3
+CUST-02444,0.4736,Medium,16,63.07,Month-to-month,0,6
+CUST-02597,0.4733,Medium,36,95.97,Month-to-month,3,7
+CUST-02403,0.4733,Medium,53,34.49,Month-to-month,2,8
+CUST-02139,0.4725,Medium,39,16.75,Month-to-month,0,2
+CUST-00167,0.4719,Medium,23,15.0,Two year,2,2
+CUST-01007,0.4715,Medium,61,56.78,Month-to-month,0,6
+CUST-00841,0.4714,Medium,21,55.29,One year,1,4
+CUST-00796,0.4713,Medium,21,34.53,One year,2,1
+CUST-02552,0.4711,Medium,23,77.69,Month-to-month,0,7
+CUST-00557,0.4708,Medium,53,69.16,Month-to-month,1,1
+CUST-00951,0.4708,Medium,7,42.97,Two year,1,2
+CUST-00457,0.4708,Medium,11,51.52,Two year,4,8
+CUST-00296,0.4706,Medium,37,88.86,Month-to-month,4,10
+CUST-01034,0.4706,Medium,23,47.14,One year,3,3
+CUST-01247,0.4705,Medium,62,82.01,Month-to-month,3,2
+CUST-00927,0.4705,Medium,39,21.74,One year,1,7
+CUST-01924,0.4705,Medium,31,49.93,Month-to-month,2,6
+CUST-00300,0.4704,Medium,2,72.11,One year,0,9
+CUST-01195,0.4703,Medium,38,69.38,Month-to-month,0,8
+CUST-02844,0.4701,Medium,35,52.16,One year,0,1
+CUST-02861,0.47,Medium,14,48.52,Month-to-month,1,9
+CUST-01040,0.4685,Medium,59,106.96,Month-to-month,0,8
+CUST-02405,0.4683,Medium,28,18.53,One year,2,5
+CUST-02546,0.4683,Medium,29,60.77,Two year,3,8
+CUST-02291,0.4682,Medium,29,61.54,Month-to-month,1,7
+CUST-00106,0.468,Medium,56,50.96,Month-to-month,0,8
+CUST-00381,0.468,Medium,1,52.38,Two year,1,9
+CUST-01514,0.4678,Medium,24,52.48,Month-to-month,1,6
+CUST-01391,0.4674,Medium,22,65.35,One year,0,3
+CUST-01778,0.4673,Medium,12,92.24,Two year,0,10
+CUST-00890,0.4668,Medium,20,92.48,Two year,2,7
+CUST-00496,0.4666,Medium,30,39.26,Month-to-month,1,5
+CUST-02619,0.4664,Medium,47,58.13,Month-to-month,0,1
+CUST-01136,0.4663,Medium,5,45.32,Two year,1,6
+CUST-02622,0.466,Medium,28,95.82,Month-to-month,0,2
+CUST-00627,0.4656,Medium,25,67.14,One year,1,9
+CUST-01634,0.4653,Medium,63,46.48,Month-to-month,1,3
+CUST-01154,0.4653,Medium,65,58.23,Month-to-month,1,1
+CUST-00990,0.4652,Medium,56,94.57,One year,1,1
+CUST-01468,0.4652,Medium,28,78.3,Month-to-month,0,7
+CUST-00801,0.4645,Medium,1,15.0,Two year,0,2
+CUST-01827,0.4641,Medium,8,29.23,One year,1,1
+CUST-00962,0.4639,Medium,30,61.58,Month-to-month,1,4
+CUST-02054,0.4637,Medium,68,102.27,Month-to-month,0,1
+CUST-01348,0.4636,Medium,50,15.0,Month-to-month,0,5
+CUST-01996,0.4632,Medium,1,44.62,Month-to-month,0,6
+CUST-00512,0.4631,Medium,53,60.8,Month-to-month,0,5
+CUST-01038,0.4629,Medium,2,15.0,Two year,0,5
+CUST-02232,0.4628,Medium,5,67.43,One year,4,9
+CUST-00065,0.4627,Medium,30,57.27,Month-to-month,2,10
+CUST-01809,0.462,Medium,7,60.61,One year,2,5
+CUST-00144,0.462,Medium,30,27.35,Month-to-month,2,2
+CUST-01249,0.4617,Medium,24,79.07,One year,0,8
+CUST-02089,0.4615,Medium,22,47.17,Month-to-month,1,10
+CUST-00598,0.4612,Medium,56,15.69,Month-to-month,2,7
+CUST-01085,0.4609,Medium,15,68.63,Month-to-month,1,9
+CUST-02267,0.4607,Medium,49,76.85,One year,2,2
+CUST-01666,0.4605,Medium,29,86.7,Two year,0,3
+CUST-02179,0.4602,Medium,45,77.12,Month-to-month,1,9
+CUST-01573,0.4593,Medium,53,33.11,Month-to-month,0,2
+CUST-02052,0.4592,Medium,22,28.18,Month-to-month,3,6
+CUST-01840,0.459,Medium,40,74.55,Month-to-month,0,6
+CUST-02380,0.459,Medium,47,64.91,Month-to-month,1,3
+CUST-02816,0.459,Medium,7,58.39,Month-to-month,0,7
+CUST-00596,0.459,Medium,57,87.49,Two year,1,3
+CUST-01557,0.4585,Medium,64,51.07,Month-to-month,0,5
+CUST-02163,0.4584,Medium,29,43.5,Month-to-month,1,2
+CUST-02172,0.4581,Medium,53,105.72,Month-to-month,3,6
+CUST-02201,0.4576,Medium,26,70.45,One year,2,9
+CUST-00217,0.4575,Medium,6,99.66,Two year,0,8
+CUST-01362,0.4572,Medium,5,78.97,Two year,0,5
+CUST-01812,0.4572,Medium,47,60.21,Month-to-month,2,2
+CUST-02868,0.4568,Medium,12,84.16,One year,0,3
+CUST-02720,0.4567,Medium,12,46.43,Two year,2,5
+CUST-00073,0.4567,Medium,33,99.44,One year,0,8
+CUST-00619,0.4565,Medium,5,15.0,One year,1,3
+CUST-02436,0.4565,Medium,41,22.05,One year,0,4
+CUST-02922,0.4565,Medium,55,79.38,Month-to-month,1,8
+CUST-02821,0.4564,Medium,39,112.25,One year,2,2
+CUST-00742,0.4557,Medium,55,64.69,Two year,2,4
+CUST-01665,0.4556,Medium,38,77.28,Month-to-month,0,2
+CUST-02599,0.4555,Medium,69,87.66,One year,1,1
+CUST-02463,0.4553,Medium,34,36.95,Month-to-month,3,9
+CUST-00875,0.4551,Medium,50,55.25,Month-to-month,2,10
+CUST-00721,0.4545,Medium,10,133.63,Month-to-month,3,9
+CUST-02873,0.4541,Medium,59,115.86,Month-to-month,0,4
+CUST-01548,0.454,Medium,61,101.81,Month-to-month,0,8
+CUST-02988,0.454,Medium,56,70.58,Month-to-month,0,1
+CUST-00394,0.4538,Medium,43,90.16,Month-to-month,1,9
+CUST-02073,0.4537,Medium,29,109.21,One year,1,5
+CUST-01510,0.4536,Medium,49,69.03,Two year,0,7
+CUST-02263,0.4531,Medium,3,98.05,Two year,1,10
+CUST-02016,0.4525,Medium,23,88.32,Two year,0,6
+CUST-01168,0.4524,Medium,29,113.99,One year,1,9
+CUST-02578,0.4517,Medium,33,69.47,One year,0,9
+CUST-02826,0.4514,Medium,60,120.77,Month-to-month,0,10
+CUST-02645,0.4514,Medium,33,59.45,One year,1,7
+CUST-02935,0.4512,Medium,58,35.14,Month-to-month,1,4
+CUST-01547,0.4511,Medium,49,15.0,Month-to-month,0,4
+CUST-00774,0.451,Medium,51,117.48,Two year,2,6
+CUST-01092,0.4508,Medium,32,66.75,Two year,1,6
+CUST-01438,0.4506,Medium,47,72.36,One year,0,5
+CUST-02402,0.45,Medium,41,91.42,Month-to-month,0,6
+CUST-01024,0.4498,Medium,60,68.93,Month-to-month,1,10
+CUST-00963,0.4494,Medium,60,116.5,Month-to-month,0,6
+CUST-02798,0.4493,Medium,41,103.53,Two year,1,6
+CUST-02711,0.4492,Medium,5,101.85,One year,2,5
+CUST-02807,0.449,Medium,21,46.02,Two year,2,3
+CUST-02219,0.4483,Medium,21,49.39,Month-to-month,2,9
+CUST-01355,0.4479,Medium,16,70.22,Month-to-month,1,6
+CUST-01459,0.4475,Medium,19,39.41,Two year,4,1
+CUST-01808,0.4474,Medium,35,68.83,Two year,1,6
+CUST-01978,0.4471,Medium,25,73.01,Two year,2,5
+CUST-01731,0.4465,Medium,56,27.34,One year,1,3
+CUST-01251,0.4464,Medium,18,68.48,One year,1,4
+CUST-01062,0.4463,Medium,49,123.47,One year,1,8
+CUST-02834,0.4462,Medium,39,108.44,Two year,1,6
+CUST-00930,0.4462,Medium,42,68.65,Two year,1,8
+CUST-00904,0.4458,Medium,63,84.41,Month-to-month,2,1
+CUST-02349,0.445,Medium,15,67.03,One year,1,5
+CUST-02382,0.4449,Medium,32,67.36,One year,0,6
+CUST-01350,0.4448,Medium,43,28.72,Month-to-month,2,10
+CUST-02482,0.4442,Medium,62,60.87,Month-to-month,2,6
+CUST-01513,0.4441,Medium,53,69.08,Month-to-month,2,1
+CUST-02503,0.4436,Medium,54,85.51,Two year,0,7
+CUST-02750,0.4435,Medium,70,59.69,Month-to-month,0,6
+CUST-02875,0.4435,Medium,28,87.32,Two year,1,2
+CUST-02995,0.4423,Medium,55,87.7,Two year,0,2
+CUST-01914,0.4423,Medium,56,52.48,Month-to-month,2,7
+CUST-00043,0.4421,Medium,50,109.75,Month-to-month,2,4
+CUST-02879,0.4415,Medium,62,70.87,Month-to-month,2,10
+CUST-01313,0.4411,Medium,56,62.67,Month-to-month,1,1
+CUST-01223,0.441,Medium,69,99.87,Two year,0,2
+CUST-02603,0.4403,Medium,56,50.44,Month-to-month,1,3
+CUST-01631,0.4398,Medium,41,107.14,Month-to-month,0,6
+CUST-01950,0.4391,Medium,23,68.79,Month-to-month,4,9
+CUST-01943,0.4391,Medium,63,48.61,Month-to-month,1,6
+CUST-00589,0.4387,Medium,60,73.07,Month-to-month,1,10
+CUST-00622,0.4383,Medium,34,81.61,Month-to-month,0,9
+CUST-02024,0.4381,Medium,43,109.3,Two year,1,8
+CUST-01711,0.4381,Medium,25,101.93,One year,1,3
+CUST-02470,0.4366,Medium,16,47.33,Month-to-month,0,10
+CUST-01559,0.4364,Medium,71,81.36,Month-to-month,0,7
+CUST-00055,0.4359,Medium,36,19.53,Month-to-month,1,10
+CUST-02002,0.4354,Medium,5,27.62,One year,4,9
+CUST-00088,0.4353,Medium,23,45.9,Month-to-month,1,7
+CUST-01826,0.4352,Medium,65,100.27,Month-to-month,0,5
+CUST-01909,0.4352,Medium,3,79.09,One year,1,5
+CUST-00528,0.4351,Medium,11,46.98,Month-to-month,0,10
+CUST-01196,0.4347,Medium,45,52.42,Month-to-month,1,2
+CUST-00511,0.4345,Medium,71,62.92,Month-to-month,0,2
+CUST-00693,0.4345,Medium,67,44.6,Month-to-month,1,1
+CUST-01654,0.4344,Medium,43,93.39,Month-to-month,1,5
+CUST-00514,0.4342,Medium,58,120.9,Month-to-month,0,6
+CUST-01180,0.434,Medium,2,52.44,One year,0,3
+CUST-00150,0.4339,Medium,5,58.49,One year,0,8
+CUST-02536,0.4338,Medium,70,49.64,Month-to-month,0,9
+CUST-00818,0.4334,Medium,8,126.59,One year,0,2
+CUST-02480,0.4326,Medium,10,114.41,Two year,2,6
+CUST-02501,0.4323,Medium,50,109.29,Two year,2,6
+CUST-01057,0.4313,Medium,32,70.33,Month-to-month,0,7
+CUST-01415,0.4311,Medium,42,73.51,One year,1,1
+CUST-01818,0.431,Medium,18,15.0,One year,0,8
+CUST-02610,0.4308,Medium,59,15.0,Month-to-month,2,2
+CUST-02580,0.4307,Medium,41,64.79,Two year,1,1
+CUST-01936,0.4302,Medium,12,88.03,Two year,1,8
+CUST-01075,0.4298,Medium,34,64.75,One year,0,7
+CUST-01509,0.4297,Medium,62,130.94,Month-to-month,2,7
+CUST-02946,0.4296,Medium,8,108.1,One year,0,8
+CUST-00027,0.4291,Medium,29,96.34,Month-to-month,0,7
+CUST-01347,0.4281,Medium,61,121.78,Month-to-month,1,9
+CUST-02292,0.428,Medium,23,51.05,Month-to-month,0,7
+CUST-01022,0.4279,Medium,6,43.56,One year,1,2
+CUST-01983,0.4278,Medium,4,71.92,One year,0,9
+CUST-00624,0.4276,Medium,30,74.75,Two year,1,6
+CUST-02209,0.4273,Medium,17,17.97,Two year,1,9
+CUST-01899,0.4268,Medium,54,39.41,Month-to-month,0,8
+CUST-01874,0.4265,Medium,67,58.08,Two year,0,2
+CUST-00316,0.4263,Medium,47,78.91,Month-to-month,0,5
+CUST-01536,0.4258,Medium,3,47.01,One year,0,10
+CUST-02638,0.4254,Medium,53,94.53,Month-to-month,0,8
+CUST-00403,0.4254,Medium,23,112.38,Month-to-month,1,8
+CUST-01935,0.4253,Medium,11,87.51,One year,2,10
+CUST-01406,0.4252,Medium,12,32.28,Month-to-month,1,7
+CUST-00594,0.4251,Medium,70,155.72,Month-to-month,1,3
+CUST-00866,0.4248,Medium,50,85.5,Month-to-month,1,1
+CUST-01312,0.4248,Medium,25,87.3,One year,2,3
+CUST-00836,0.4247,Medium,56,97.83,One year,1,7
+CUST-02504,0.4246,Medium,8,56.35,Month-to-month,1,8
+CUST-00054,0.4245,Medium,34,15.0,Month-to-month,2,6
+CUST-01189,0.4244,Medium,41,78.74,One year,1,5
+CUST-01408,0.4244,Medium,63,115.88,Month-to-month,0,10
+CUST-01730,0.4244,Medium,8,29.14,Month-to-month,0,6
+CUST-01472,0.4239,Medium,50,96.09,Two year,0,9
+CUST-01134,0.4238,Medium,55,91.39,Two year,0,1
+CUST-02492,0.4234,Medium,19,141.52,Two year,0,2
+CUST-01479,0.4228,Medium,17,57.96,Two year,2,2
+CUST-02389,0.4226,Medium,68,95.99,One year,1,6
+CUST-00334,0.4214,Medium,59,60.98,Two year,1,7
+CUST-02829,0.4211,Medium,45,66.09,One year,0,4
+CUST-01574,0.4207,Medium,58,80.71,Month-to-month,2,10
+CUST-00331,0.4205,Medium,39,20.25,Month-to-month,1,6
+CUST-01701,0.4204,Medium,19,68.45,Two year,0,8
+CUST-00333,0.42,Medium,23,78.22,Month-to-month,0,9
+CUST-01053,0.4197,Medium,36,76.49,Two year,0,8
+CUST-01110,0.4197,Medium,4,84.08,Month-to-month,1,8
+CUST-02385,0.4195,Medium,14,72.58,Two year,3,5
+CUST-00015,0.4195,Medium,51,64.28,Month-to-month,0,6
+CUST-00091,0.4194,Medium,31,22.99,Two year,1,9
+CUST-01234,0.4191,Medium,54,59.03,One year,1,1
+CUST-01380,0.4179,Medium,39,72.26,Month-to-month,0,7
+CUST-00681,0.4179,Medium,52,67.15,One year,1,2
+CUST-02513,0.4175,Medium,69,77.04,Two year,3,1
+CUST-02284,0.4173,Medium,56,88.95,Month-to-month,1,6
+CUST-00828,0.4172,Medium,64,138.32,Two year,0,6
+CUST-02592,0.4162,Medium,27,67.02,Two year,1,9
+CUST-01165,0.4159,Medium,37,53.44,Month-to-month,0,4
+CUST-02596,0.415,Medium,12,81.27,One year,2,1
+CUST-01753,0.4148,Medium,45,91.12,One year,1,3
+CUST-02478,0.4148,Medium,13,84.09,Month-to-month,2,10
+CUST-00471,0.414,Medium,53,18.43,Month-to-month,1,1
+CUST-01847,0.4135,Medium,29,84.54,One year,0,6
+CUST-00955,0.4125,Medium,56,103.3,One year,0,9
+CUST-01989,0.4124,Medium,15,53.85,Month-to-month,0,7
+CUST-01784,0.4123,Medium,68,77.75,Month-to-month,0,10
+CUST-00926,0.412,Medium,68,51.58,Month-to-month,1,4
+CUST-00103,0.4117,Medium,58,45.5,Month-to-month,1,1
+CUST-01384,0.4116,Medium,64,91.95,Month-to-month,2,3
+CUST-01625,0.4115,Medium,40,55.88,One year,0,4
+CUST-02632,0.4113,Medium,49,71.85,Month-to-month,2,3
+CUST-02950,0.4106,Medium,37,19.07,One year,3,2
+CUST-00257,0.4101,Medium,49,52.49,Month-to-month,0,7
+CUST-01211,0.41,Medium,45,90.73,Month-to-month,0,10
+CUST-02563,0.4097,Medium,48,29.3,Month-to-month,1,3
+CUST-02027,0.4088,Medium,44,91.99,One year,2,1
+CUST-01749,0.4088,Medium,58,100.63,Month-to-month,2,1
+CUST-01454,0.4084,Medium,18,15.0,One year,1,4
+CUST-01804,0.408,Medium,19,118.36,One year,1,8
+CUST-02728,0.4076,Medium,3,58.97,Two year,0,8
+CUST-00447,0.4075,Medium,23,70.97,Month-to-month,1,9
+CUST-01892,0.4067,Medium,18,82.61,Month-to-month,2,4
+CUST-01304,0.4066,Medium,64,96.67,Month-to-month,0,5
+CUST-00883,0.4065,Medium,32,15.0,Month-to-month,2,8
+CUST-01185,0.4058,Medium,30,113.41,Two year,1,5
+CUST-00599,0.4056,Medium,45,51.92,Month-to-month,1,5
+CUST-00364,0.4055,Medium,64,89.34,One year,1,3
+CUST-02212,0.4055,Medium,55,85.8,Month-to-month,1,9
+CUST-01488,0.4053,Medium,1,82.67,Two year,0,6
+CUST-01460,0.4051,Medium,37,97.36,Two year,1,10
+CUST-00289,0.405,Medium,39,55.25,Month-to-month,0,7
+CUST-02181,0.4046,Medium,50,23.32,Month-to-month,1,8
+CUST-01985,0.4044,Medium,46,103.18,Month-to-month,0,6
+CUST-00906,0.4044,Medium,51,114.4,One year,0,3
+CUST-00003,0.4038,Medium,47,44.39,Month-to-month,0,6
+CUST-00922,0.4036,Medium,41,93.71,Two year,1,6
+CUST-01205,0.4035,Medium,47,57.32,One year,1,5
+CUST-02671,0.403,Medium,57,100.52,One year,1,1
+CUST-02056,0.4029,Medium,27,60.87,Two year,5,1
+CUST-00004,0.4029,Medium,32,83.79,One year,2,6
+CUST-01762,0.4028,Medium,30,72.56,Two year,2,3
+CUST-01609,0.4027,Medium,17,132.3,Month-to-month,0,9
+CUST-00668,0.402,Medium,62,54.29,Month-to-month,3,7
+CUST-00971,0.4019,Medium,22,24.33,One year,2,7
+CUST-01967,0.4018,Medium,27,81.42,Two year,2,9
+CUST-02426,0.4014,Medium,40,71.68,Month-to-month,1,4
+CUST-02753,0.4013,Medium,42,86.62,Two year,2,8
+CUST-02032,0.4006,Medium,13,41.34,Month-to-month,0,8
+CUST-02668,0.4006,Medium,69,60.87,Month-to-month,5,2
+CUST-00779,0.4006,Medium,20,42.92,One year,1,5
+CUST-01667,0.4004,Medium,54,68.72,Month-to-month,1,5
+CUST-00534,0.4003,Medium,21,98.96,Two year,1,9
+CUST-02899,0.4002,Medium,57,56.56,Two year,2,8
+CUST-00169,0.4001,Medium,24,81.25,Month-to-month,2,9
+CUST-00977,0.4,Medium,7,40.51,Month-to-month,1,10
+CUST-01962,0.3991,Low,71,66.54,Month-to-month,0,5
+CUST-01921,0.3988,Low,28,76.78,Two year,0,9
+CUST-02498,0.3985,Low,64,99.5,Month-to-month,1,6
+CUST-01567,0.3978,Low,69,92.07,One year,4,9
+CUST-01844,0.3975,Low,61,99.28,One year,1,7
+CUST-01673,0.3974,Low,20,71.55,One year,0,6
+CUST-00936,0.3974,Low,67,35.2,Month-to-month,3,7
+CUST-02806,0.3969,Low,69,55.67,Month-to-month,1,5
+CUST-00662,0.3967,Low,53,71.33,Month-to-month,0,4
+CUST-01463,0.3966,Low,4,31.81,Month-to-month,1,6
+CUST-01535,0.3965,Low,58,55.44,Month-to-month,1,4
+CUST-00244,0.3961,Low,47,15.0,Month-to-month,2,8
+CUST-00352,0.396,Low,4,15.0,One year,2,4
+CUST-02573,0.3959,Low,52,87.62,Month-to-month,1,2
+CUST-00615,0.3956,Low,49,71.69,Month-to-month,3,2
+CUST-02338,0.3954,Low,59,38.34,One year,3,7
+CUST-02747,0.3953,Low,16,70.27,Month-to-month,1,8
+CUST-01742,0.3953,Low,53,104.9,One year,0,7
+CUST-00765,0.3951,Low,26,37.01,Month-to-month,2,7
+CUST-01767,0.3951,Low,36,42.56,Two year,2,4
+CUST-00013,0.3949,Low,53,69.6,Month-to-month,2,9
+CUST-01051,0.3948,Low,37,51.96,Month-to-month,1,8
+CUST-00022,0.3945,Low,27,86.9,Month-to-month,1,5
+CUST-01400,0.3943,Low,22,43.31,One year,0,10
+CUST-02231,0.3942,Low,45,91.55,One year,2,10
+CUST-01659,0.3936,Low,60,45.28,Month-to-month,1,6
+CUST-02247,0.3936,Low,41,64.64,Month-to-month,0,7
+CUST-01758,0.3936,Low,44,106.25,Two year,0,6
+CUST-02926,0.3936,Low,13,58.59,Two year,0,8
+CUST-01822,0.3933,Low,55,93.06,Month-to-month,4,9
+CUST-00171,0.3933,Low,8,33.4,One year,0,8
+CUST-02459,0.3933,Low,34,76.64,Month-to-month,3,9
+CUST-00885,0.3932,Low,58,94.35,Month-to-month,2,10
+CUST-00380,0.3928,Low,19,42.98,Month-to-month,0,8
+CUST-01082,0.3924,Low,71,82.23,One year,0,2
+CUST-00044,0.3919,Low,26,79.91,Month-to-month,0,10
+CUST-02969,0.3914,Low,52,64.34,Month-to-month,0,2
+CUST-01699,0.3913,Low,26,26.29,One year,0,1
+CUST-02388,0.3908,Low,70,152.19,Month-to-month,1,10
+CUST-00797,0.3906,Low,69,79.96,Month-to-month,1,2
+CUST-01657,0.3893,Low,61,50.0,Month-to-month,2,5
+CUST-00762,0.3886,Low,40,46.95,One year,2,5
+CUST-02432,0.388,Low,38,27.59,One year,0,3
+CUST-01814,0.3879,Low,36,58.68,Month-to-month,0,3
+CUST-01141,0.3877,Low,63,53.69,Month-to-month,1,7
+CUST-00270,0.3877,Low,42,71.13,Month-to-month,0,9
+CUST-00608,0.3875,Low,37,69.03,Two year,2,4
+CUST-01583,0.3872,Low,37,43.31,Month-to-month,2,3
+CUST-00606,0.3867,Low,39,64.81,One year,1,1
+CUST-02341,0.3864,Low,31,60.43,Two year,3,6
+CUST-00354,0.3863,Low,31,69.79,Two year,0,6
+CUST-01568,0.3862,Low,43,29.25,One year,2,7
+CUST-00997,0.3858,Low,38,99.88,Month-to-month,1,8
+CUST-01250,0.3854,Low,70,66.6,Month-to-month,1,2
+CUST-01783,0.3848,Low,2,77.79,One year,1,6
+CUST-01469,0.3845,Low,56,29.49,Month-to-month,0,6
+CUST-00401,0.3843,Low,71,89.67,Month-to-month,0,1
+CUST-01764,0.3841,Low,43,15.0,Month-to-month,2,7
+CUST-01217,0.384,Low,37,116.97,Two year,1,7
+CUST-02979,0.384,Low,21,28.07,Two year,1,9
+CUST-02677,0.384,Low,69,111.49,Month-to-month,0,5
+CUST-01315,0.3838,Low,65,57.17,Month-to-month,2,2
+CUST-02933,0.3838,Low,12,37.74,Month-to-month,2,9
+CUST-01432,0.3835,Low,14,82.65,One year,2,7
+CUST-01449,0.3831,Low,53,34.03,One year,0,2
+CUST-00911,0.3828,Low,55,36.98,Month-to-month,1,5
+CUST-00179,0.3825,Low,64,70.25,Month-to-month,4,7
+CUST-02395,0.3824,Low,34,72.75,Two year,1,8
+CUST-02532,0.3823,Low,58,38.98,Month-to-month,1,2
+CUST-02279,0.3822,Low,27,49.81,Month-to-month,1,9
+CUST-02870,0.382,Low,15,16.86,Month-to-month,3,9
+CUST-02528,0.3817,Low,68,83.2,Two year,1,1
+CUST-00939,0.3816,Low,33,50.67,One year,0,4
+CUST-00347,0.381,Low,71,84.31,Month-to-month,2,10
+CUST-00358,0.3807,Low,64,97.98,Month-to-month,2,3
+CUST-01278,0.3807,Low,55,62.95,Month-to-month,0,8
+CUST-02666,0.3803,Low,39,67.35,Month-to-month,0,5
+CUST-01987,0.3802,Low,59,57.36,Month-to-month,2,2
+CUST-02609,0.3802,Low,38,67.18,One year,2,7
+CUST-00654,0.3795,Low,58,75.96,Month-to-month,0,1
+CUST-01262,0.3789,Low,66,108.7,One year,0,5
+CUST-01114,0.3787,Low,21,75.49,One year,1,7
+CUST-00348,0.3785,Low,67,69.98,Month-to-month,2,8
+CUST-02081,0.3784,Low,59,75.31,Month-to-month,1,2
+CUST-02731,0.3783,Low,69,100.1,Two year,2,7
+CUST-02540,0.3782,Low,36,32.4,Month-to-month,0,7
+CUST-00122,0.3782,Low,48,65.41,Month-to-month,2,8
+CUST-00123,0.3781,Low,47,86.51,Month-to-month,1,2
+CUST-01734,0.3781,Low,62,34.58,Month-to-month,1,6
+CUST-02897,0.3781,Low,47,95.32,One year,2,4
+CUST-01529,0.3777,Low,2,76.66,One year,0,10
+CUST-02226,0.3776,Low,44,78.03,Month-to-month,3,8
+CUST-02518,0.377,Low,38,62.38,One year,1,6
+CUST-02551,0.3768,Low,47,80.85,Two year,2,5
+CUST-01714,0.3764,Low,53,71.18,One year,1,6
+CUST-02491,0.3764,Low,25,48.19,Month-to-month,4,7
+CUST-00254,0.376,Low,24,66.6,Month-to-month,0,10
+CUST-00286,0.3757,Low,67,46.76,Month-to-month,0,6
+CUST-00558,0.3754,Low,63,50.19,Month-to-month,0,2
+CUST-02992,0.3751,Low,46,62.59,Month-to-month,1,2
+CUST-02965,0.375,Low,53,39.88,Month-to-month,1,2
+CUST-02605,0.3743,Low,54,75.44,Month-to-month,1,3
+CUST-00764,0.374,Low,67,46.18,Month-to-month,1,7
+CUST-02801,0.3739,Low,57,78.75,Month-to-month,0,1
+CUST-01102,0.3738,Low,34,71.38,Month-to-month,0,8
+CUST-02694,0.3737,Low,31,44.83,One year,1,4
+CUST-00698,0.3735,Low,42,45.72,Month-to-month,0,8
+CUST-02535,0.3735,Low,57,88.06,Month-to-month,1,5
+CUST-02225,0.3734,Low,29,38.49,Two year,1,10
+CUST-01420,0.3729,Low,34,81.89,One year,1,5
+CUST-02145,0.3728,Low,26,72.1,Month-to-month,0,8
+CUST-02411,0.3726,Low,38,70.53,Month-to-month,3,6
+CUST-01340,0.3725,Low,29,50.69,Month-to-month,1,10
+CUST-01933,0.3725,Low,60,46.13,Month-to-month,2,5
+CUST-00213,0.3723,Low,57,74.05,Month-to-month,0,5
+CUST-02734,0.372,Low,16,39.9,Two year,1,5
+CUST-00820,0.3718,Low,71,15.0,Month-to-month,0,1
+CUST-00423,0.3716,Low,55,56.3,Month-to-month,2,5
+CUST-02702,0.3715,Low,57,30.16,Month-to-month,0,8
+CUST-00689,0.3715,Low,32,59.07,Two year,0,9
+CUST-02029,0.3707,Low,38,72.69,Two year,1,10
+CUST-02775,0.3702,Low,39,106.88,Two year,0,2
+CUST-02265,0.3701,Low,8,66.98,One year,0,10
+CUST-01721,0.37,Low,7,40.39,One year,1,10
+CUST-02154,0.37,Low,39,56.1,One year,1,6
+CUST-02296,0.3698,Low,57,55.1,Month-to-month,0,2
+CUST-02434,0.3692,Low,23,38.31,Two year,0,3
+CUST-02473,0.3682,Low,30,80.54,One year,2,9
+CUST-00981,0.3675,Low,42,72.1,Month-to-month,0,4
+CUST-02370,0.3673,Low,13,36.24,One year,0,5
+CUST-01232,0.3669,Low,53,39.04,Month-to-month,0,2
+CUST-00191,0.3667,Low,49,54.8,Month-to-month,0,7
+CUST-02892,0.3664,Low,41,35.56,One year,2,4
+CUST-00633,0.3664,Low,31,73.96,Month-to-month,0,9
+CUST-01937,0.3659,Low,27,42.88,Month-to-month,2,8
+CUST-01045,0.3657,Low,51,106.53,One year,6,6
+CUST-00444,0.3656,Low,35,66.1,One year,1,3
+CUST-02843,0.3653,Low,55,48.33,One year,1,4
+CUST-00547,0.3652,Low,31,67.17,One year,1,6
+CUST-00533,0.3652,Low,12,76.95,One year,1,9
+CUST-01147,0.3651,Low,38,40.21,One year,0,9
+CUST-01965,0.365,Low,59,154.43,Month-to-month,0,8
+CUST-02898,0.365,Low,45,59.12,Month-to-month,2,4
+CUST-01991,0.3648,Low,38,22.56,Month-to-month,1,10
+CUST-02049,0.3648,Low,54,86.38,Month-to-month,0,2
+CUST-00007,0.364,Low,7,31.41,Two year,1,10
+CUST-00520,0.3638,Low,43,84.66,Two year,1,2
+CUST-02857,0.3637,Low,41,88.39,Month-to-month,1,5
+CUST-02571,0.3633,Low,57,33.27,One year,2,4
+CUST-02956,0.3632,Low,71,43.99,Month-to-month,0,5
+CUST-01139,0.363,Low,53,15.0,One year,1,1
+CUST-00330,0.3626,Low,40,100.47,One year,2,3
+CUST-01870,0.3623,Low,55,62.16,One year,3,5
+CUST-01982,0.3618,Low,45,71.4,Month-to-month,1,5
+CUST-01335,0.3617,Low,38,103.01,Month-to-month,1,10
+CUST-01266,0.3613,Low,3,58.88,One year,0,3
+CUST-00325,0.3612,Low,70,90.63,Two year,3,5
+CUST-01310,0.3609,Low,61,93.1,Month-to-month,1,3
+CUST-02142,0.3605,Low,63,142.53,Month-to-month,3,10
+CUST-01108,0.3604,Low,65,83.19,Month-to-month,1,1
+CUST-02601,0.3603,Low,62,77.35,Month-to-month,1,3
+CUST-01241,0.36,Low,37,95.72,One year,0,6
+CUST-02350,0.3594,Low,36,82.1,One year,2,5
+CUST-00684,0.359,Low,69,81.83,Month-to-month,1,4
+CUST-02543,0.3587,Low,68,78.2,One year,2,2
+CUST-01314,0.3585,Low,61,65.09,One year,3,5
+CUST-01405,0.3582,Low,13,37.42,One year,1,9
+CUST-00729,0.3582,Low,35,130.33,One year,2,3
+CUST-02170,0.3577,Low,70,88.92,Month-to-month,0,4
+CUST-02254,0.357,Low,36,72.42,Month-to-month,1,9
+CUST-01273,0.3567,Low,67,121.82,Month-to-month,2,10
+CUST-00145,0.3565,Low,71,60.63,Month-to-month,1,9
+CUST-02911,0.3558,Low,8,23.36,Month-to-month,1,10
+CUST-02066,0.3557,Low,37,117.05,One year,0,6
+CUST-02129,0.3555,Low,5,46.01,Two year,2,5
+CUST-01059,0.3553,Low,31,86.66,One year,0,8
+CUST-00513,0.3549,Low,60,73.14,Month-to-month,2,5
+CUST-02701,0.3547,Low,63,30.05,Month-to-month,0,7
+CUST-00373,0.3546,Low,30,36.48,One year,3,7
+CUST-01722,0.3545,Low,53,25.06,Month-to-month,6,3
+CUST-01426,0.3527,Low,58,79.1,Month-to-month,1,9
+CUST-00780,0.3525,Low,61,60.85,Month-to-month,2,5
+CUST-00555,0.3524,Low,70,117.71,Month-to-month,4,9
+CUST-02100,0.3524,Low,18,45.21,Month-to-month,1,6
+CUST-02122,0.3522,Low,68,131.64,Two year,1,6
+CUST-02941,0.3522,Low,51,68.55,One year,0,3
+CUST-02440,0.3521,Low,5,79.63,Two year,2,5
+CUST-00941,0.352,Low,50,56.62,Month-to-month,2,6
+CUST-01436,0.3516,Low,8,33.69,Month-to-month,0,10
+CUST-02949,0.3512,Low,38,68.34,One year,2,3
+CUST-00591,0.3511,Low,57,93.01,Month-to-month,0,9
+CUST-01595,0.3506,Low,50,56.46,Two year,2,4
+CUST-02507,0.3506,Low,33,40.16,Month-to-month,0,5
+CUST-00945,0.3505,Low,10,44.02,One year,0,7
+CUST-01746,0.3505,Low,70,59.71,Month-to-month,2,1
+CUST-01546,0.3504,Low,42,56.12,Month-to-month,1,4
+CUST-01938,0.3503,Low,40,62.19,One year,3,3
+CUST-02696,0.3503,Low,27,53.21,Two year,4,6
+CUST-00047,0.3501,Low,32,15.0,Month-to-month,0,7
+CUST-01184,0.35,Low,32,41.29,Two year,1,10
+CUST-02952,0.3495,Low,37,65.95,Two year,4,7
+CUST-02817,0.3494,Low,48,92.99,Month-to-month,1,7
+CUST-01572,0.3493,Low,26,87.16,Two year,2,10
+CUST-02497,0.3489,Low,57,47.2,Month-to-month,3,5
+CUST-01596,0.3485,Low,12,35.85,One year,2,9
+CUST-01230,0.3484,Low,21,15.0,One year,2,3
+CUST-00800,0.3481,Low,32,86.53,Two year,1,5
+CUST-01580,0.348,Low,43,67.84,One year,2,9
+CUST-02900,0.3473,Low,15,128.64,Two year,2,10
+CUST-00713,0.347,Low,52,61.01,One year,0,2
+CUST-02804,0.3462,Low,5,96.03,Two year,3,10
+CUST-01916,0.3457,Low,37,51.75,One year,0,6
+CUST-02721,0.3454,Low,45,106.14,Two year,0,1
+CUST-02791,0.3448,Low,67,61.97,Month-to-month,2,4
+CUST-02204,0.3446,Low,24,79.44,Two year,0,1
+CUST-01905,0.3444,Low,24,84.57,Two year,0,5
+CUST-02298,0.3444,Low,35,31.84,Month-to-month,1,5
+CUST-01688,0.3443,Low,29,66.58,Month-to-month,0,7
+CUST-01972,0.3436,Low,66,112.1,Month-to-month,1,8
+CUST-02561,0.3435,Low,41,75.86,Two year,0,4
+CUST-02416,0.3435,Low,35,82.05,Two year,1,2
+CUST-01757,0.3431,Low,25,30.49,Month-to-month,1,7
+CUST-00360,0.3429,Low,54,62.18,Month-to-month,2,10
+CUST-01878,0.3426,Low,64,84.64,Two year,2,3
+CUST-00231,0.3419,Low,33,53.96,Month-to-month,1,6
+CUST-01735,0.3419,Low,62,66.53,Two year,2,4
+CUST-00956,0.3418,Low,44,110.7,Month-to-month,1,5
+CUST-00311,0.3417,Low,48,56.46,One year,2,1
+CUST-00493,0.3413,Low,54,16.71,Month-to-month,0,5
+CUST-01893,0.3413,Low,63,94.77,One year,0,1
+CUST-01843,0.341,Low,58,98.18,Month-to-month,0,6
+CUST-00727,0.3407,Low,52,66.35,Month-to-month,2,7
+CUST-01785,0.3406,Low,52,84.55,One year,0,8
+CUST-00313,0.3404,Low,9,31.14,One year,3,9
+CUST-01204,0.34,Low,55,27.14,Month-to-month,1,8
+CUST-01303,0.3397,Low,50,53.99,One year,0,1
+CUST-00135,0.3396,Low,57,81.34,One year,0,6
+CUST-02917,0.3395,Low,45,24.59,Two year,2,5
+CUST-00012,0.3395,Low,70,103.75,Two year,4,9
+CUST-01100,0.3393,Low,31,114.7,Month-to-month,0,10
+CUST-00715,0.3391,Low,66,80.05,One year,1,9
+CUST-00484,0.3383,Low,57,15.0,Month-to-month,3,9
+CUST-00482,0.3379,Low,59,72.84,Month-to-month,1,7
+CUST-02070,0.3369,Low,30,66.64,One year,0,7
+CUST-02352,0.3366,Low,54,60.85,Month-to-month,0,5
+CUST-01922,0.3362,Low,39,79.75,Month-to-month,3,9
+CUST-00454,0.3361,Low,2,15.0,One year,0,10
+CUST-00339,0.3361,Low,15,53.1,Two year,1,5
+CUST-00500,0.3361,Low,31,52.42,Two year,0,7
+CUST-01125,0.3359,Low,60,83.81,Two year,2,2
+CUST-01001,0.3356,Low,58,32.22,Month-to-month,3,2
+CUST-01376,0.3355,Low,69,66.77,One year,1,7
+CUST-02693,0.3354,Low,65,81.28,Two year,1,2
+CUST-01821,0.3347,Low,23,122.31,Two year,0,8
+CUST-02973,0.3345,Low,43,85.86,Two year,0,6
+CUST-02131,0.3341,Low,51,68.51,Month-to-month,1,3
+CUST-02406,0.3336,Low,59,37.22,One year,2,8
+CUST-02799,0.3335,Low,51,115.33,Two year,0,1
+CUST-00909,0.3333,Low,27,43.5,Month-to-month,4,9
+CUST-01994,0.333,Low,46,91.64,Two year,0,10
+CUST-01505,0.3326,Low,43,70.85,Month-to-month,0,9
+CUST-02567,0.3312,Low,57,50.69,One year,3,2
+CUST-01094,0.3305,Low,28,15.0,Month-to-month,1,10
+CUST-01170,0.3301,Low,66,68.73,Month-to-month,1,1
+CUST-00914,0.3297,Low,70,117.79,One year,1,7
+CUST-01329,0.3297,Low,48,52.7,Two year,0,7
+CUST-02398,0.3296,Low,21,70.31,One year,1,10
+CUST-01558,0.3296,Low,55,101.72,One year,1,10
+CUST-01389,0.3291,Low,64,93.59,Month-to-month,1,9
+CUST-01394,0.3282,Low,53,77.3,One year,3,4
+CUST-02121,0.3282,Low,55,89.35,Month-to-month,0,4
+CUST-02454,0.3274,Low,34,30.39,Month-to-month,1,7
+CUST-01042,0.3273,Low,61,77.47,Month-to-month,1,5
+CUST-02428,0.3265,Low,28,57.59,Two year,1,6
+CUST-00946,0.3262,Low,9,20.58,Month-to-month,3,7
+CUST-01179,0.3254,Low,19,89.93,Two year,1,8
+CUST-00372,0.3254,Low,47,71.72,Month-to-month,2,2
+CUST-00590,0.3249,Low,60,36.31,Month-to-month,2,8
+CUST-02424,0.3244,Low,59,107.07,Month-to-month,1,6
+CUST-01284,0.3242,Low,57,16.71,Month-to-month,3,7
+CUST-02974,0.3237,Low,70,81.34,Month-to-month,1,2
+CUST-00477,0.3235,Low,61,69.0,Month-to-month,0,1
+CUST-02086,0.3226,Low,47,50.53,One year,2,2
+CUST-02919,0.3225,Low,61,55.83,One year,1,4
+CUST-01265,0.3219,Low,17,52.44,One year,1,10
+CUST-01050,0.3219,Low,9,60.79,One year,2,8
+CUST-01751,0.3219,Low,67,71.24,Month-to-month,2,10
+CUST-02590,0.3216,Low,25,71.83,Two year,4,3
+CUST-01413,0.3212,Low,18,37.79,Month-to-month,0,10
+CUST-02633,0.3212,Low,65,47.04,Two year,0,4
+CUST-01727,0.3211,Low,68,40.57,Two year,0,1
+CUST-01300,0.321,Low,3,96.16,One year,1,10
+CUST-01246,0.3204,Low,70,64.71,Month-to-month,0,1
+CUST-02019,0.3204,Low,52,104.14,Month-to-month,1,7
+CUST-02976,0.3202,Low,34,95.44,Two year,0,10
+CUST-02931,0.3201,Low,13,75.47,One year,3,8
+CUST-02887,0.3199,Low,67,43.19,Month-to-month,3,9
+CUST-00918,0.3194,Low,56,49.03,Month-to-month,2,9
+CUST-02566,0.3193,Low,31,41.06,Month-to-month,0,3
+CUST-01417,0.3192,Low,46,30.33,Month-to-month,1,4
+CUST-01383,0.3191,Low,25,87.41,One year,1,10
+CUST-01491,0.3191,Low,20,34.91,Month-to-month,1,8
+CUST-01023,0.3185,Low,62,76.52,Month-to-month,0,2
+CUST-00994,0.3184,Low,31,45.17,One year,2,8
+CUST-00578,0.318,Low,38,99.9,Month-to-month,0,7
+CUST-00510,0.3179,Low,17,93.9,Two year,0,9
+CUST-02524,0.3178,Low,29,28.97,Month-to-month,1,10
+CUST-01015,0.3177,Low,37,42.77,One year,1,5
+CUST-01645,0.3175,Low,10,67.88,Two year,1,6
+CUST-02221,0.3175,Low,68,51.0,Month-to-month,2,5
+CUST-02494,0.3172,Low,44,57.77,One year,1,5
+CUST-00215,0.3167,Low,53,63.18,One year,1,9
+CUST-00094,0.3166,Low,28,59.04,One year,1,8
+CUST-00458,0.3162,Low,46,100.76,Two year,0,2
+CUST-01275,0.3158,Low,55,69.23,Month-to-month,2,5
+CUST-02096,0.3157,Low,56,62.42,Month-to-month,0,9
+CUST-02262,0.3156,Low,71,90.89,Month-to-month,3,6
+CUST-00490,0.3156,Low,44,130.03,Two year,0,9
+CUST-01831,0.3153,Low,26,63.49,One year,3,9
+CUST-00991,0.3152,Low,25,53.95,Two year,1,2
+CUST-01233,0.3151,Low,69,68.1,Two year,2,6
+CUST-00935,0.315,Low,32,43.38,Month-to-month,0,5
+CUST-01150,0.3148,Low,61,30.07,Month-to-month,1,6
+CUST-00932,0.3147,Low,50,91.18,Two year,2,9
+CUST-00472,0.3131,Low,58,57.89,Two year,0,1
+CUST-01766,0.313,Low,67,52.24,Month-to-month,2,5
+CUST-02830,0.313,Low,10,82.42,Two year,2,9
+CUST-00181,0.3125,Low,67,25.87,Month-to-month,1,4
+CUST-01142,0.3122,Low,25,112.34,Two year,0,6
+CUST-01018,0.3117,Low,36,76.35,Month-to-month,2,10
+CUST-02894,0.3117,Low,65,26.06,Month-to-month,3,8
+CUST-01049,0.3116,Low,48,97.16,One year,1,7
+CUST-02908,0.3114,Low,68,64.63,Month-to-month,0,8
+CUST-02023,0.311,Low,47,99.24,Two year,1,7
+CUST-02208,0.3091,Low,60,36.98,Month-to-month,1,8
+CUST-01825,0.3085,Low,55,47.78,Month-to-month,3,10
+CUST-00132,0.3084,Low,40,27.7,Month-to-month,0,3
+CUST-01832,0.3084,Low,68,78.32,One year,1,9
+CUST-02437,0.3082,Low,46,28.96,Two year,2,7
+CUST-01183,0.3081,Low,50,40.92,Two year,0,2
+CUST-01816,0.308,Low,8,36.04,One year,2,10
+CUST-02493,0.3079,Low,66,68.01,Month-to-month,1,4
+CUST-01863,0.3078,Low,61,74.97,Month-to-month,0,4
+CUST-01255,0.3077,Low,47,65.76,Month-to-month,1,3
+CUST-02863,0.3074,Low,60,25.13,Month-to-month,2,2
+CUST-00917,0.3072,Low,39,85.13,Month-to-month,1,7
+CUST-00466,0.3072,Low,69,34.23,Month-to-month,1,4
+CUST-01231,0.307,Low,59,31.62,One year,2,6
+CUST-01593,0.3067,Low,28,42.89,Month-to-month,3,8
+CUST-01152,0.3065,Low,36,94.71,Two year,1,8
+CUST-00062,0.3063,Low,53,15.0,Two year,0,2
+CUST-02625,0.3055,Low,66,100.79,One year,0,2
+CUST-01648,0.3051,Low,48,73.95,Month-to-month,1,10
+CUST-01755,0.305,Low,45,100.51,One year,1,4
+CUST-01865,0.3049,Low,60,97.3,Month-to-month,0,6
+CUST-02153,0.3043,Low,61,52.62,Two year,1,4
+CUST-00834,0.3042,Low,11,57.2,One year,1,7
+CUST-00340,0.3041,Low,68,56.71,One year,1,7
+CUST-02197,0.3041,Low,21,63.01,One year,0,10
+CUST-01129,0.304,Low,40,79.28,Two year,1,5
+CUST-02189,0.303,Low,33,111.02,Two year,4,4
+CUST-01081,0.3021,Low,66,84.41,Month-to-month,1,7
+CUST-01088,0.3019,Low,71,130.62,One year,0,4
+CUST-02729,0.3014,Low,42,48.17,Month-to-month,0,3
+CUST-02464,0.3008,Low,42,89.97,One year,2,9
+CUST-01203,0.3005,Low,70,59.58,One year,2,2
+CUST-01274,0.3003,Low,48,56.13,Month-to-month,0,5
+CUST-00597,0.2998,Low,42,55.21,Two year,3,6
+CUST-02997,0.2998,Low,22,51.34,Month-to-month,0,10
+CUST-00703,0.2997,Low,12,109.03,Two year,0,10
+CUST-00309,0.2996,Low,23,42.47,One year,0,9
+CUST-00683,0.2994,Low,69,151.12,Month-to-month,2,10
+CUST-01760,0.299,Low,42,100.06,One year,0,4
+CUST-00639,0.299,Low,57,15.76,Month-to-month,2,6
+CUST-00378,0.2986,Low,54,62.24,One year,2,8
+CUST-02282,0.2981,Low,26,47.27,Month-to-month,1,8
+CUST-02236,0.298,Low,57,46.31,Month-to-month,2,3
+CUST-00223,0.2976,Low,50,53.87,One year,0,6
+CUST-02691,0.2975,Low,52,58.12,Month-to-month,0,6
+CUST-01145,0.2972,Low,24,105.37,One year,4,10
+CUST-02835,0.297,Low,28,72.24,One year,0,8
+CUST-00587,0.2968,Low,49,89.81,Month-to-month,1,9
+CUST-00616,0.2961,Low,46,31.42,One year,0,6
+CUST-01135,0.296,Low,44,21.75,Month-to-month,1,8
+CUST-00232,0.296,Low,61,22.82,Month-to-month,1,4
+CUST-01385,0.2959,Low,28,50.06,One year,1,8
+CUST-00019,0.2949,Low,60,58.28,Two year,2,6
+CUST-00553,0.2949,Low,59,89.76,One year,2,4
+CUST-02572,0.2945,Low,67,56.15,Month-to-month,1,6
+CUST-01776,0.2944,Low,10,86.37,Two year,1,9
+CUST-01210,0.294,Low,69,50.33,Month-to-month,2,5
+CUST-01272,0.2935,Low,8,30.94,Two year,1,1
+CUST-02324,0.2933,Low,47,110.55,One year,1,8
+CUST-02310,0.2931,Low,38,92.51,Month-to-month,1,6
+CUST-02401,0.2929,Low,1,33.56,One year,1,10
+CUST-01302,0.2928,Low,29,21.49,Two year,0,9
+CUST-02281,0.2928,Low,55,22.38,Month-to-month,1,10
+CUST-01245,0.2926,Low,63,76.33,One year,0,10
+CUST-01371,0.2924,Low,63,42.54,One year,2,2
+CUST-02872,0.2921,Low,70,34.24,Month-to-month,5,9
+CUST-02838,0.2919,Low,64,50.22,Month-to-month,3,10
+CUST-01708,0.2916,Low,65,51.41,One year,2,10
+CUST-00320,0.2905,Low,55,113.87,Two year,0,6
+CUST-02934,0.2892,Low,31,42.31,One year,0,4
+CUST-02144,0.2889,Low,44,113.75,One year,2,6
+CUST-02688,0.2889,Low,41,129.83,Two year,2,5
+CUST-00657,0.2886,Low,55,71.88,One year,3,7
+CUST-00895,0.2885,Low,54,34.44,Month-to-month,1,9
+CUST-00502,0.2884,Low,47,50.79,One year,1,10
+CUST-02755,0.2883,Low,71,66.4,Month-to-month,2,9
+CUST-01566,0.287,Low,33,70.4,Month-to-month,0,10
+CUST-02991,0.2867,Low,33,46.94,Two year,2,7
+CUST-00549,0.2867,Low,37,105.66,Two year,0,10
+CUST-00190,0.2867,Low,22,49.18,Two year,2,10
+CUST-00248,0.2857,Low,30,77.79,Month-to-month,0,7
+CUST-02228,0.2854,Low,67,82.82,One year,2,4
+CUST-01494,0.2851,Low,24,15.0,Two year,2,6
+CUST-00515,0.2847,Low,69,29.79,One year,3,6
+CUST-01238,0.2832,Low,9,74.37,One year,0,10
+CUST-00162,0.2831,Low,48,71.4,Two year,2,1
+CUST-00456,0.283,Low,40,15.0,Two year,3,1
+CUST-02113,0.2829,Low,65,80.9,Two year,0,9
+CUST-01171,0.2819,Low,45,72.7,Two year,1,5
+CUST-01464,0.2819,Low,4,50.67,Two year,1,7
+CUST-02579,0.2815,Low,69,49.2,Month-to-month,1,4
+CUST-00177,0.2814,Low,51,17.04,Month-to-month,0,6
+CUST-00112,0.2814,Low,56,63.4,Month-to-month,1,10
+CUST-00424,0.281,Low,42,73.04,Two year,1,5
+CUST-01674,0.2809,Low,54,51.29,Two year,1,4
+CUST-00483,0.2807,Low,18,33.16,Two year,1,2
+CUST-00259,0.2806,Low,13,88.19,One year,2,10
+CUST-00730,0.2803,Low,47,86.47,One year,1,8
+CUST-00368,0.2802,Low,23,116.76,One year,0,8
+CUST-02069,0.28,Low,24,23.79,One year,0,4
+CUST-01841,0.2787,Low,31,86.51,One year,0,10
+CUST-02987,0.2784,Low,54,82.73,One year,1,6
+CUST-00432,0.2781,Low,53,46.5,Month-to-month,1,5
+CUST-01925,0.2775,Low,26,67.8,Two year,1,4
+CUST-00853,0.2774,Low,69,111.06,Two year,4,5
+CUST-00245,0.2773,Low,45,77.1,One year,2,1
+CUST-00060,0.2771,Low,49,15.0,Month-to-month,1,5
+CUST-00755,0.2771,Low,40,44.01,Month-to-month,0,9
+CUST-02538,0.2771,Low,36,62.63,One year,2,7
+CUST-02004,0.2764,Low,33,28.57,One year,1,3
+CUST-00896,0.2761,Low,44,15.0,One year,1,6
+CUST-02670,0.276,Low,69,40.68,One year,1,9
+CUST-01743,0.2757,Low,33,60.81,Two year,1,9
+CUST-01378,0.2754,Low,54,76.92,Month-to-month,2,7
+CUST-00545,0.2751,Low,60,27.86,Two year,3,8
+CUST-01298,0.2748,Low,49,79.95,One year,1,5
+CUST-00949,0.2748,Low,68,15.0,Month-to-month,0,1
+CUST-01636,0.2748,Low,39,35.99,Month-to-month,1,3
+CUST-02077,0.2745,Low,33,98.13,Two year,1,5
+CUST-00488,0.2745,Low,38,42.73,One year,0,4
+CUST-01890,0.2741,Low,32,42.49,One year,4,10
+CUST-01068,0.2741,Low,46,58.86,Month-to-month,1,5
+CUST-00856,0.2739,Low,61,80.99,Month-to-month,2,1
+CUST-01829,0.2735,Low,44,57.82,Month-to-month,2,7
+CUST-02557,0.2732,Low,57,115.26,Month-to-month,3,9
+CUST-00953,0.2728,Low,44,18.92,Month-to-month,0,5
+CUST-00126,0.2726,Low,41,21.37,Month-to-month,1,4
+CUST-02476,0.2715,Low,31,76.26,One year,1,10
+CUST-00194,0.2713,Low,26,58.43,Month-to-month,1,7
+CUST-00134,0.2712,Low,40,48.11,Month-to-month,2,10
+CUST-00151,0.2712,Low,61,78.65,Month-to-month,0,10
+CUST-00219,0.2708,Low,32,48.22,One year,0,10
+CUST-01254,0.2706,Low,57,35.79,Month-to-month,0,3
+CUST-01577,0.2706,Low,39,74.17,Month-to-month,2,10
+CUST-01089,0.2699,Low,47,17.95,Month-to-month,1,2
+CUST-02733,0.2698,Low,67,87.29,Month-to-month,1,5
+CUST-02770,0.2691,Low,69,97.15,Month-to-month,1,9
+CUST-00882,0.2689,Low,61,64.3,Two year,0,7
+CUST-00524,0.2687,Low,59,62.44,Two year,1,5
+CUST-01700,0.2683,Low,69,49.05,Month-to-month,0,10
+CUST-02393,0.2681,Low,44,29.39,One year,2,10
+CUST-00324,0.2676,Low,66,40.5,Month-to-month,1,7
+CUST-01658,0.2674,Low,63,65.4,One year,0,3
+CUST-00743,0.2674,Low,46,72.72,Month-to-month,1,7
+CUST-00264,0.2671,Low,66,127.69,One year,1,9
+CUST-01401,0.267,Low,61,25.94,Month-to-month,1,1
+CUST-01773,0.2667,Low,26,37.74,Month-to-month,0,8
+CUST-01552,0.266,Low,61,59.4,Month-to-month,1,4
+CUST-01427,0.266,Low,48,85.35,One year,2,10
+CUST-00968,0.2658,Low,23,52.69,Month-to-month,1,10
+CUST-00206,0.2658,Low,19,49.11,One year,1,8
+CUST-02586,0.2658,Low,40,65.52,One year,1,5
+CUST-00366,0.2657,Low,37,90.21,One year,3,7
+CUST-01608,0.2653,Low,43,83.06,Month-to-month,2,8
+CUST-00451,0.2649,Low,69,46.59,Month-to-month,1,10
+CUST-01589,0.2645,Low,62,96.67,Month-to-month,2,6
+CUST-01980,0.2643,Low,57,127.75,Month-to-month,0,10
+CUST-00886,0.2631,Low,53,40.91,Month-to-month,2,7
+CUST-00355,0.2629,Low,69,75.11,Month-to-month,0,7
+CUST-01748,0.2622,Low,27,79.61,Two year,2,8
+CUST-02994,0.262,Low,61,82.18,Two year,1,5
+CUST-02143,0.2619,Low,69,28.31,Month-to-month,2,6
+CUST-01073,0.2619,Low,54,77.34,One year,3,5
+CUST-01434,0.2618,Low,40,50.1,Two year,1,3
+CUST-02980,0.2618,Low,34,41.13,One year,1,6
+CUST-02005,0.2616,Low,57,84.74,Two year,1,3
+CUST-02390,0.2614,Low,62,45.67,One year,0,8
+CUST-01296,0.2609,Low,37,34.07,One year,1,8
+CUST-00976,0.2604,Low,17,41.26,Two year,0,8
+CUST-00302,0.2604,Low,59,46.67,Month-to-month,0,4
+CUST-01707,0.2601,Low,70,43.72,Month-to-month,1,6
+CUST-00766,0.26,Low,56,77.03,One year,3,5
+CUST-00806,0.2592,Low,56,93.68,Month-to-month,1,5
+CUST-00249,0.2592,Low,56,100.75,Two year,1,10
+CUST-00344,0.2591,Low,37,57.71,One year,0,8
+CUST-01966,0.259,Low,53,81.26,Month-to-month,4,7
+CUST-01471,0.2588,Low,64,47.62,Two year,2,1
+CUST-02986,0.2587,Low,47,37.67,Two year,2,1
+CUST-02003,0.2585,Low,29,30.55,Month-to-month,0,7
+CUST-00402,0.2577,Low,56,37.46,Month-to-month,1,10
+CUST-00865,0.2576,Low,61,15.0,One year,2,3
+CUST-02159,0.2566,Low,58,80.45,Month-to-month,3,8
+CUST-00760,0.2564,Low,52,25.43,Month-to-month,1,1
+CUST-02486,0.256,Low,26,68.48,Two year,0,3
+CUST-02938,0.2559,Low,52,56.07,Month-to-month,2,6
+CUST-01269,0.2555,Low,68,125.24,One year,0,10
+CUST-00611,0.2554,Low,60,59.74,Month-to-month,1,10
+CUST-01039,0.2554,Low,32,53.56,Two year,1,6
+CUST-02040,0.2546,Low,32,87.84,One year,0,7
+CUST-02001,0.254,Low,63,73.05,One year,2,3
+CUST-01087,0.2538,Low,57,60.64,Month-to-month,2,6
+CUST-01849,0.2536,Low,37,39.73,Two year,1,2
+CUST-01496,0.2534,Low,31,39.46,One year,2,3
+CUST-02481,0.2527,Low,47,73.46,Two year,0,6
+CUST-02409,0.2526,Low,33,79.45,Two year,1,9
+CUST-00096,0.2526,Low,21,51.15,One year,1,6
+CUST-01194,0.2524,Low,50,45.2,Month-to-month,0,2
+CUST-00146,0.2524,Low,61,110.74,One year,0,1
+CUST-02256,0.2524,Low,49,44.18,One year,2,3
+CUST-00031,0.2521,Low,32,51.51,Two year,2,5
+CUST-01172,0.2518,Low,45,40.41,One year,1,4
+CUST-00158,0.251,Low,40,16.69,Month-to-month,0,7
+CUST-02583,0.251,Low,21,69.06,One year,1,5
+CUST-01884,0.2506,Low,61,93.46,One year,4,7
+CUST-01440,0.2506,Low,68,94.26,Month-to-month,0,8
+CUST-02707,0.2504,Low,51,35.87,Two year,1,6
+CUST-00335,0.2502,Low,33,15.0,One year,1,4
+CUST-00593,0.2502,Low,18,104.77,One year,0,9
+CUST-00677,0.2501,Low,42,77.47,Month-to-month,1,8
+CUST-02598,0.25,Low,52,91.4,One year,0,8
+CUST-02413,0.249,Low,67,55.3,Month-to-month,1,2
+CUST-00702,0.2487,Low,44,41.68,Month-to-month,0,1
+CUST-02044,0.248,Low,54,34.29,Month-to-month,1,7
+CUST-00283,0.248,Low,48,85.2,One year,1,9
+CUST-00697,0.2477,Low,52,79.98,One year,2,3
+CUST-01598,0.2473,Low,52,55.76,Month-to-month,1,7
+CUST-01037,0.2469,Low,65,66.34,Month-to-month,1,4
+CUST-02030,0.2468,Low,25,62.88,Two year,0,2
+CUST-01119,0.2462,Low,52,107.99,One year,1,7
+CUST-01516,0.246,Low,67,79.54,Month-to-month,1,2
+CUST-02784,0.2458,Low,60,47.44,Month-to-month,0,2
+CUST-01578,0.2448,Low,57,67.12,Month-to-month,1,7
+CUST-00305,0.2444,Low,39,38.44,One year,2,7
+CUST-01788,0.244,Low,8,29.5,One year,1,10
+CUST-00006,0.2437,Low,61,71.21,Month-to-month,0,10
+CUST-00297,0.2435,Low,61,121.3,Two year,2,8
+CUST-00319,0.2434,Low,67,36.36,Month-to-month,2,9
+CUST-00448,0.2431,Low,68,74.42,Month-to-month,1,7
+CUST-02288,0.2429,Low,59,97.0,One year,3,7
+CUST-02859,0.2425,Low,52,41.57,Month-to-month,1,6
+CUST-01133,0.242,Low,57,84.09,Two year,2,6
+CUST-00933,0.2417,Low,19,20.2,Month-to-month,1,7
+CUST-01457,0.2412,Low,70,117.28,Two year,0,9
+CUST-01276,0.2411,Low,51,57.92,Month-to-month,1,8
+CUST-02166,0.2403,Low,66,130.66,Two year,2,3
+CUST-00242,0.24,Low,42,55.2,Month-to-month,1,9
+CUST-01729,0.24,Low,32,59.28,Two year,0,5
+CUST-02978,0.2398,Low,64,94.54,One year,2,5
+CUST-01813,0.2393,Low,48,64.68,Two year,3,4
+CUST-01975,0.2389,Low,40,31.62,One year,1,1
+CUST-01539,0.2381,Low,51,94.58,Two year,0,3
+CUST-02234,0.2379,Low,10,30.33,One year,1,2
+CUST-00712,0.2378,Low,38,37.67,One year,4,1
+CUST-01324,0.2375,Low,63,101.98,Two year,1,7
+CUST-02851,0.2371,Low,14,79.79,Two year,0,10
+CUST-02397,0.2371,Low,68,35.53,Month-to-month,3,6
+CUST-02999,0.2367,Low,31,52.73,Month-to-month,1,9
+CUST-00825,0.2366,Low,45,83.76,Two year,0,9
+CUST-01515,0.2365,Low,18,73.57,Two year,2,5
+CUST-00747,0.2364,Low,38,56.32,Month-to-month,1,9
+CUST-00491,0.2364,Low,67,71.69,Month-to-month,0,6
+CUST-02379,0.2362,Low,71,60.44,One year,1,6
+CUST-00829,0.2361,Low,62,99.13,Month-to-month,0,9
+CUST-00577,0.2358,Low,66,56.12,One year,1,3
+CUST-00198,0.2357,Low,9,17.21,Two year,2,9
+CUST-02242,0.235,Low,48,43.25,Month-to-month,0,9
+CUST-02425,0.2348,Low,25,47.33,Month-to-month,0,9
+CUST-00459,0.2344,Low,60,60.48,One year,1,1
+CUST-02076,0.2336,Low,29,29.93,Month-to-month,1,9
+CUST-01564,0.2336,Low,66,47.13,Month-to-month,2,6
+CUST-02252,0.233,Low,40,90.05,One year,1,8
+CUST-00570,0.2328,Low,41,55.66,Two year,2,3
+CUST-00923,0.2325,Low,32,24.01,Month-to-month,0,10
+CUST-01628,0.2322,Low,42,42.84,Month-to-month,1,5
+CUST-01732,0.232,Low,65,45.34,Two year,1,2
+CUST-02356,0.2308,Low,27,48.04,One year,2,7
+CUST-01353,0.2307,Low,36,57.38,One year,0,6
+CUST-01412,0.2303,Low,40,49.67,One year,0,3
+CUST-02050,0.2302,Low,47,38.9,Two year,1,6
+CUST-02337,0.2302,Low,33,20.21,Month-to-month,0,6
+CUST-00775,0.2293,Low,61,42.3,Month-to-month,1,6
+CUST-02374,0.229,Low,29,46.76,Month-to-month,2,10
+CUST-01713,0.2289,Low,63,99.3,One year,0,7
+CUST-00894,0.2289,Low,70,75.93,Month-to-month,2,10
+CUST-01895,0.2282,Low,10,59.65,One year,0,4
+CUST-01337,0.2267,Low,46,86.81,Month-to-month,1,9
+CUST-01617,0.2266,Low,57,69.73,Month-to-month,1,2
+CUST-01600,0.2264,Low,51,60.53,Two year,0,9
+CUST-00980,0.2258,Low,41,66.11,One year,0,8
+CUST-02321,0.2257,Low,8,81.25,Two year,0,10
+CUST-02346,0.2256,Low,19,15.0,One year,1,8
+CUST-02840,0.225,Low,69,64.35,Month-to-month,2,6
+CUST-01033,0.2248,Low,52,92.98,Month-to-month,0,4
+CUST-02673,0.2238,Low,61,80.49,One year,1,6
+CUST-01649,0.2237,Low,70,31.19,One year,1,4
+CUST-01430,0.2231,Low,56,60.03,One year,1,9
+CUST-00141,0.223,Low,70,68.35,Month-to-month,1,6
+CUST-02533,0.2227,Low,66,60.85,Month-to-month,0,4
+CUST-02869,0.2226,Low,62,87.05,Month-to-month,1,9
+CUST-00868,0.2226,Low,60,114.1,One year,3,6
+CUST-02128,0.2225,Low,45,76.1,Two year,0,6
+CUST-01902,0.2223,Low,38,15.0,Month-to-month,4,4
+CUST-02945,0.2221,Low,59,67.53,One year,1,6
+CUST-02132,0.222,Low,70,110.42,Month-to-month,4,7
+CUST-01208,0.222,Low,52,61.86,Month-to-month,0,9
+CUST-00487,0.2216,Low,24,47.44,Month-to-month,3,10
+CUST-01498,0.2215,Low,56,73.41,Month-to-month,0,10
+CUST-02152,0.2214,Low,23,47.04,One year,1,7
+CUST-00804,0.2208,Low,66,64.15,Two year,3,5
+CUST-00711,0.2207,Low,49,44.48,One year,1,8
+CUST-00452,0.2207,Low,66,85.29,Month-to-month,3,8
+CUST-00374,0.2207,Low,27,82.44,One year,0,9
+CUST-02065,0.2207,Low,42,42.39,One year,2,3
+CUST-00824,0.2206,Low,47,78.31,Month-to-month,1,9
+CUST-01530,0.2206,Low,66,111.51,Two year,1,4
+CUST-02465,0.2199,Low,33,70.38,Two year,1,10
+CUST-02240,0.2193,Low,63,33.2,Two year,3,6
+CUST-00584,0.219,Low,4,47.1,Two year,2,10
+CUST-02280,0.2188,Low,48,55.78,One year,2,4
+CUST-02654,0.2186,Low,27,86.41,Month-to-month,0,9
+CUST-00810,0.2184,Low,71,56.34,One year,3,1
+CUST-02981,0.2184,Low,51,79.99,Month-to-month,1,10
+CUST-00255,0.2182,Low,47,39.62,One year,3,6
+CUST-01448,0.2176,Low,69,70.6,Month-to-month,2,7
+CUST-00920,0.2174,Low,46,67.4,Two year,0,3
+CUST-01686,0.2169,Low,37,81.17,Two year,0,5
+CUST-00667,0.216,Low,36,136.2,Two year,0,8
+CUST-02880,0.2154,Low,70,62.5,Month-to-month,5,10
+CUST-01961,0.2152,Low,60,70.24,Two year,0,1
+CUST-01611,0.2151,Low,56,95.77,Two year,1,9
+CUST-00370,0.2148,Low,55,63.21,One year,1,6
+CUST-00057,0.2145,Low,39,48.55,Two year,2,6
+CUST-02125,0.2141,Low,53,79.27,Month-to-month,2,10
+CUST-02165,0.2126,Low,68,68.08,One year,0,6
+CUST-02828,0.2125,Low,67,49.6,Month-to-month,0,5
+CUST-00018,0.2125,Low,10,26.29,Two year,1,4
+CUST-02855,0.2124,Low,52,69.14,Month-to-month,0,6
+CUST-01782,0.2123,Low,25,44.42,Two year,1,10
+CUST-01740,0.2117,Low,15,57.45,One year,0,7
+CUST-00376,0.2116,Low,7,72.64,Two year,1,9
+CUST-01856,0.2112,Low,61,95.89,Month-to-month,1,5
+CUST-01029,0.2102,Low,41,111.33,Month-to-month,0,10
+CUST-01955,0.2102,Low,69,36.82,Month-to-month,0,1
+CUST-02099,0.2095,Low,54,87.44,Two year,0,9
+CUST-02376,0.2092,Low,71,78.45,One year,1,8
+CUST-02028,0.2084,Low,68,77.97,Month-to-month,1,5
+CUST-02809,0.2083,Low,57,104.74,Two year,2,7
+CUST-01097,0.2081,Low,60,15.0,Month-to-month,0,4
+CUST-02036,0.2077,Low,61,68.75,Month-to-month,1,3
+CUST-01800,0.2072,Low,38,59.88,Two year,2,8
+CUST-01920,0.2069,Low,38,61.66,Two year,0,6
+CUST-01810,0.2067,Low,69,45.45,Month-to-month,2,5
+CUST-02918,0.2062,Low,68,66.03,One year,0,5
+CUST-01398,0.206,Low,47,73.78,Month-to-month,0,7
+CUST-02118,0.2059,Low,39,75.58,One year,1,9
+CUST-01258,0.2054,Low,40,74.86,One year,1,10
+CUST-00235,0.2052,Low,35,32.53,One year,3,10
+CUST-02227,0.2052,Low,63,33.62,Month-to-month,0,9
+CUST-01545,0.2047,Low,17,62.04,One year,0,9
+CUST-00414,0.2045,Low,10,34.17,Two year,1,8
+CUST-00291,0.2045,Low,58,46.76,Two year,0,3
+CUST-01287,0.2042,Low,65,101.38,Two year,0,7
+CUST-02357,0.204,Low,30,68.12,One year,0,9
+CUST-02516,0.2039,Low,59,78.88,Two year,0,4
+CUST-01388,0.2037,Low,24,51.38,Month-to-month,1,5
+CUST-02593,0.2037,Low,38,81.97,Two year,0,8
+CUST-01981,0.2036,Low,47,129.47,Two year,0,6
+CUST-00776,0.2032,Low,68,38.68,Month-to-month,0,9
+CUST-01684,0.2031,Low,57,77.66,One year,1,1
+CUST-02684,0.203,Low,58,58.58,One year,2,10
+CUST-01149,0.2027,Low,49,94.82,One year,0,10
+CUST-01716,0.2016,Low,63,17.16,One year,2,8
+CUST-01191,0.2015,Low,30,38.28,One year,0,4
+CUST-00405,0.2014,Low,36,78.7,One year,1,9
+CUST-00559,0.2009,Low,57,87.46,One year,1,8
+CUST-00107,0.2008,Low,56,35.1,Month-to-month,0,5
+CUST-00153,0.1987,Low,66,68.72,One year,0,10
+CUST-02814,0.1985,Low,69,125.32,Month-to-month,0,8
+CUST-00116,0.1969,Low,41,32.13,Two year,2,5
+CUST-00463,0.1966,Low,54,15.0,Month-to-month,4,5
+CUST-00878,0.196,Low,53,95.04,Two year,0,4
+CUST-02560,0.196,Low,42,70.16,Month-to-month,0,10
+CUST-02354,0.1959,Low,33,62.63,Month-to-month,1,9
+CUST-00288,0.1955,Low,41,79.41,Two year,1,8
+CUST-01248,0.1953,Low,34,15.0,One year,1,6
+CUST-02343,0.1952,Low,39,63.38,Two year,0,10
+CUST-01945,0.1951,Low,27,24.53,One year,0,2
+CUST-00247,0.1948,Low,54,56.4,One year,1,9
+CUST-00789,0.1946,Low,39,68.36,One year,0,3
+CUST-00733,0.1946,Low,66,40.03,Month-to-month,2,1
+CUST-02648,0.1939,Low,56,108.29,One year,1,10
+CUST-00959,0.1933,Low,69,88.49,One year,2,10
+CUST-02414,0.193,Low,43,33.64,One year,2,2
+CUST-01750,0.1929,Low,52,53.55,One year,1,9
+CUST-01159,0.1922,Low,28,46.86,Two year,1,9
+CUST-01151,0.192,Low,27,19.96,Month-to-month,0,9
+CUST-00723,0.1917,Low,60,15.0,One year,1,6
+CUST-01747,0.1914,Low,71,84.39,Two year,1,10
+CUST-01703,0.1913,Low,49,86.64,Two year,0,5
+CUST-02943,0.1913,Low,55,49.43,Two year,2,9
+CUST-00685,0.1901,Low,13,48.42,Two year,0,2
+CUST-00499,0.1891,Low,66,61.41,Month-to-month,1,10
+CUST-00979,0.1884,Low,25,99.87,One year,0,8
+CUST-00356,0.1876,Low,71,56.14,Month-to-month,2,10
+CUST-01952,0.1873,Low,44,15.0,One year,2,2
+CUST-02224,0.1872,Low,31,56.55,One year,2,2
+CUST-01375,0.1871,Low,64,84.8,Two year,2,1
+CUST-02447,0.1868,Low,55,22.15,Two year,1,10
+CUST-01570,0.1866,Low,70,78.19,Month-to-month,0,2
+CUST-02527,0.1865,Low,34,36.28,One year,2,10
+CUST-00965,0.1865,Low,68,73.03,Two year,1,9
+CUST-02710,0.1864,Low,63,85.11,One year,1,7
+CUST-01824,0.1861,Low,63,109.14,Two year,0,6
+CUST-00771,0.1858,Low,47,84.55,One year,0,8
+CUST-02542,0.1849,Low,69,96.86,One year,0,9
+CUST-01093,0.1849,Low,60,56.99,One year,1,1
+CUST-01461,0.1846,Low,57,48.34,Two year,0,4
+CUST-00535,0.1843,Low,41,72.64,Two year,1,7
+CUST-01207,0.1843,Low,37,58.01,Two year,1,9
+CUST-01835,0.1841,Low,30,52.51,Two year,1,8
+CUST-00161,0.184,Low,71,87.32,Month-to-month,2,7
+CUST-00461,0.1839,Low,52,37.19,One year,1,5
+CUST-00973,0.1835,Low,34,39.45,One year,2,8
+CUST-01319,0.1834,Low,32,83.96,Two year,2,7
+CUST-00261,0.1832,Low,57,101.42,Month-to-month,0,3
+CUST-02150,0.1828,Low,61,68.83,One year,1,1
+CUST-01221,0.1826,Low,47,106.99,One year,2,10
+CUST-02448,0.1824,Low,46,38.56,Month-to-month,2,8
+CUST-01242,0.1817,Low,56,36.64,One year,0,2
+CUST-02564,0.1815,Low,30,23.73,Two year,0,5
+CUST-01117,0.1806,Low,71,45.53,Month-to-month,1,6
+CUST-01554,0.18,Low,44,73.56,Two year,1,6
+CUST-02655,0.1799,Low,61,45.74,Month-to-month,0,6
+CUST-02762,0.1798,Low,31,86.28,Two year,0,7
+CUST-02500,0.1789,Low,67,45.13,Month-to-month,0,2
+CUST-02342,0.1784,Low,29,47.54,One year,2,6
+CUST-02778,0.1778,Low,65,76.78,Two year,0,1
+CUST-02760,0.1777,Low,31,58.41,One year,1,9
+CUST-02300,0.1773,Low,64,16.4,Month-to-month,0,4
+CUST-00341,0.1769,Low,46,68.81,One year,1,5
+CUST-02942,0.1767,Low,67,56.03,Two year,3,8
+CUST-00183,0.1764,Low,36,15.0,One year,0,7
+CUST-01295,0.1762,Low,68,102.37,Month-to-month,1,4
+CUST-02445,0.176,Low,43,21.45,Month-to-month,0,8
+CUST-00492,0.176,Low,62,77.36,Month-to-month,0,7
+CUST-01260,0.176,Low,57,37.42,Month-to-month,1,10
+CUST-00071,0.176,Low,57,86.66,Month-to-month,0,10
+CUST-01339,0.1757,Low,56,87.2,One year,2,3
+CUST-01281,0.1756,Low,53,44.41,Two year,1,4
+CUST-00437,0.1748,Low,41,23.47,One year,1,7
+CUST-00128,0.1748,Low,55,98.28,One year,2,10
+CUST-01077,0.1737,Low,51,44.04,One year,1,1
+CUST-01416,0.1736,Low,56,15.0,Month-to-month,2,10
+CUST-01725,0.1733,Low,38,90.7,Two year,1,8
+CUST-00694,0.1732,Low,68,37.73,Month-to-month,2,6
+CUST-01977,0.173,Low,67,50.46,Month-to-month,2,9
+CUST-00786,0.1724,Low,42,51.38,Two year,1,4
+CUST-02332,0.1717,Low,62,116.46,Two year,0,3
+CUST-01144,0.1716,Low,60,76.14,Month-to-month,0,8
+CUST-02719,0.1716,Low,42,15.0,Month-to-month,0,6
+CUST-00212,0.1714,Low,51,22.06,Month-to-month,1,4
+CUST-00129,0.171,Low,41,40.45,Two year,0,6
+CUST-02387,0.1705,Low,68,67.18,Two year,1,8
+CUST-01858,0.1699,Low,42,49.9,One year,1,9
+CUST-02837,0.1699,Low,69,62.16,Month-to-month,1,2
+CUST-02948,0.1696,Low,36,77.34,Month-to-month,1,10
+CUST-01696,0.1695,Low,49,46.71,Two year,2,5
+CUST-02686,0.1691,Low,35,15.0,Month-to-month,0,9
+CUST-01414,0.1687,Low,57,15.0,Month-to-month,1,3
+CUST-00489,0.1686,Low,55,43.86,Month-to-month,1,10
+CUST-00494,0.1684,Low,43,50.38,One year,1,9
+CUST-00208,0.1683,Low,69,70.06,Month-to-month,1,1
+CUST-02937,0.1682,Low,55,71.98,One year,1,8
+CUST-01363,0.1679,Low,25,90.28,Two year,0,7
+CUST-00531,0.1676,Low,43,81.72,One year,2,9
+CUST-00277,0.1671,Low,34,28.95,Month-to-month,1,10
+CUST-02818,0.1663,Low,62,62.82,Two year,2,2
+CUST-00136,0.166,Low,22,83.58,Two year,0,4
+CUST-00708,0.1656,Low,41,18.72,Two year,0,9
+CUST-02304,0.1654,Low,63,87.71,One year,3,9
+CUST-00108,0.1645,Low,48,74.86,Month-to-month,2,10
+CUST-01797,0.1645,Low,70,50.58,One year,2,10
+CUST-01199,0.1645,Low,57,64.6,Two year,2,1
+CUST-00610,0.1644,Low,61,64.12,Month-to-month,0,5
+CUST-02168,0.164,Low,60,42.22,Two year,0,9
+CUST-00686,0.1639,Low,57,49.17,Month-to-month,1,9
+CUST-02767,0.1636,Low,27,81.92,Two year,0,9
+CUST-00550,0.1636,Low,49,88.77,Month-to-month,0,7
+CUST-00600,0.1631,Low,46,37.21,One year,2,5
+CUST-01264,0.163,Low,59,75.39,Month-to-month,2,8
+CUST-00095,0.1629,Low,64,28.72,Month-to-month,1,3
+CUST-01219,0.1628,Low,58,16.8,Two year,0,4
+CUST-02091,0.1627,Low,64,47.72,Month-to-month,0,10
+CUST-00395,0.1624,Low,52,84.25,One year,0,6
+CUST-01927,0.162,Low,26,69.3,One year,0,5
+CUST-00481,0.1618,Low,21,31.76,Two year,0,9
+CUST-00435,0.161,Low,31,62.01,One year,0,4
+CUST-00428,0.1603,Low,58,75.99,One year,2,7
+CUST-01986,0.1601,Low,57,60.13,Two year,1,7
+CUST-00008,0.1599,Low,50,29.19,Month-to-month,2,3
+CUST-02348,0.1596,Low,54,74.77,One year,0,9
+CUST-00805,0.1594,Low,53,84.33,Month-to-month,1,5
+CUST-01228,0.1593,Low,70,62.81,Month-to-month,1,7
+CUST-02555,0.1582,Low,70,75.13,One year,1,10
+CUST-02206,0.158,Low,57,22.54,Month-to-month,0,9
+CUST-00269,0.1578,Low,44,72.2,One year,1,9
+CUST-00438,0.1572,Low,66,83.59,One year,3,9
+CUST-00758,0.1567,Low,28,67.06,Two year,1,9
+CUST-01626,0.1564,Low,71,92.18,Two year,3,8
+CUST-00548,0.1559,Low,42,36.67,One year,0,10
+CUST-00260,0.1558,Low,42,29.85,Month-to-month,0,8
+CUST-00064,0.1554,Low,69,64.35,Month-to-month,0,8
+CUST-00714,0.1547,Low,55,33.5,Month-to-month,0,4
+CUST-02850,0.1547,Low,26,15.0,One year,0,3
+CUST-00383,0.1546,Low,68,96.37,One year,1,4
+CUST-00631,0.1546,Low,53,75.85,Two year,1,10
+CUST-02415,0.154,Low,27,31.64,One year,0,10
+CUST-02053,0.1538,Low,26,51.23,Two year,0,9
+CUST-01792,0.1538,Low,63,68.66,Month-to-month,3,9
+CUST-02456,0.1537,Low,34,62.68,Two year,1,7
+CUST-01560,0.1534,Low,61,15.0,Month-to-month,2,7
+CUST-00234,0.1531,Low,54,54.04,Two year,0,1
+CUST-02064,0.1528,Low,52,22.43,Month-to-month,0,10
+CUST-02137,0.1527,Low,39,57.17,One year,3,9
+CUST-00840,0.1519,Low,65,60.82,One year,2,8
+CUST-02842,0.1515,Low,51,102.88,Two year,1,7
+CUST-01169,0.1513,Low,71,45.5,Two year,0,8
+CUST-01650,0.1512,Low,60,45.61,Month-to-month,1,8
+CUST-01618,0.151,Low,37,18.24,Two year,0,10
+CUST-00643,0.1505,Low,61,48.59,Two year,0,6
+CUST-02043,0.1498,Low,53,89.08,Month-to-month,0,9
+CUST-01584,0.1493,Low,30,55.23,Two year,0,10
+CUST-01837,0.1487,Low,67,83.27,Month-to-month,2,10
+CUST-00409,0.1486,Low,67,58.88,Two year,1,10
+CUST-02678,0.1481,Low,63,76.05,One year,2,2
+CUST-02575,0.1477,Low,55,48.26,Month-to-month,0,10
+CUST-02904,0.1475,Low,44,52.11,One year,0,8
+CUST-02383,0.1473,Low,66,78.88,One year,2,10
+CUST-02386,0.1473,Low,63,15.0,One year,1,5
+CUST-02517,0.1472,Low,50,79.38,Two year,2,8
+CUST-01419,0.1469,Low,62,45.06,Month-to-month,1,8
+CUST-02903,0.1468,Low,62,58.91,Month-to-month,1,7
+CUST-02600,0.1464,Low,28,67.05,Two year,3,8
+CUST-02117,0.1463,Low,69,80.19,Two year,2,1
+CUST-00038,0.1462,Low,59,35.5,Two year,1,10
+CUST-00343,0.1461,Low,45,60.87,Month-to-month,1,7
+CUST-02335,0.1459,Low,40,25.69,Two year,2,2
+CUST-00086,0.1455,Low,50,62.9,Two year,1,10
+CUST-01369,0.1441,Low,69,20.07,Month-to-month,1,7
+CUST-01056,0.1439,Low,71,52.4,Month-to-month,2,3
+CUST-01896,0.1437,Low,61,15.0,Month-to-month,0,8
+CUST-02782,0.1436,Low,67,44.54,Month-to-month,2,5
+CUST-02270,0.1435,Low,70,77.41,Month-to-month,1,4
+CUST-02102,0.1434,Low,48,73.4,Two year,2,10
+CUST-01597,0.143,Low,47,56.75,One year,0,9
+CUST-00539,0.1429,Low,39,54.08,One year,0,8
+CUST-02449,0.1428,Low,56,38.78,One year,1,7
+CUST-01206,0.1424,Low,65,73.56,Two year,0,4
+CUST-00982,0.1421,Low,50,87.14,Two year,1,6
+CUST-02017,0.1399,Low,30,15.0,One year,1,7
+CUST-00892,0.1396,Low,51,88.65,Month-to-month,0,9
+CUST-01885,0.1395,Low,44,25.95,One year,0,2
+CUST-02905,0.1388,Low,47,15.0,One year,0,1
+CUST-02971,0.1381,Low,44,68.41,Two year,2,10
+CUST-00978,0.1364,Low,41,78.29,One year,1,9
+CUST-00915,0.1357,Low,43,59.36,Two year,1,6
+CUST-00725,0.1351,Low,56,17.78,One year,1,7
+CUST-01224,0.1351,Low,47,49.3,Two year,0,10
+CUST-00716,0.1348,Low,57,71.55,Two year,3,9
+CUST-00940,0.1345,Low,37,87.66,Two year,0,10
+CUST-02822,0.1345,Low,59,15.0,Month-to-month,0,6
+CUST-00089,0.1343,Low,55,86.54,Month-to-month,0,9
+CUST-00691,0.1337,Low,71,68.09,Two year,1,5
+CUST-00351,0.1336,Low,38,15.0,Two year,4,7
+CUST-02455,0.1326,Low,59,15.0,One year,0,5
+CUST-02101,0.1325,Low,65,91.53,One year,2,10
+CUST-02547,0.1322,Low,57,60.46,One year,1,4
+CUST-01830,0.1318,Low,70,39.14,One year,0,1
+CUST-01390,0.1313,Low,65,99.28,Month-to-month,0,7
+CUST-00382,0.1313,Low,67,70.33,One year,0,4
+CUST-01197,0.1308,Low,51,78.04,Two year,1,3
+CUST-02120,0.1307,Low,50,29.87,Month-to-month,3,9
+CUST-01705,0.1299,Low,66,50.65,Month-to-month,1,5
+CUST-00754,0.1292,Low,67,123.35,Month-to-month,0,10
+CUST-02087,0.1285,Low,53,118.16,Two year,0,9
+CUST-01879,0.1272,Low,52,37.63,Two year,0,6
+CUST-02114,0.127,Low,65,67.83,Month-to-month,1,9
+CUST-01632,0.1269,Low,64,50.05,One year,0,1
+CUST-01422,0.1263,Low,71,96.81,Month-to-month,1,8
+CUST-01670,0.1254,Low,52,81.09,Month-to-month,1,9
+CUST-01381,0.1253,Low,70,64.96,Month-to-month,2,8
+CUST-02155,0.125,Low,51,15.0,Month-to-month,1,5
+CUST-02713,0.1241,Low,67,72.21,One year,0,10
+CUST-02014,0.1239,Low,66,86.51,Two year,2,6
+CUST-00046,0.1237,Low,69,84.96,Two year,0,3
+CUST-02471,0.1233,Low,64,38.31,One year,1,6
+CUST-00517,0.1232,Low,63,15.0,One year,2,3
+CUST-00389,0.1228,Low,64,58.46,Two year,0,4
+CUST-01086,0.1225,Low,60,55.39,Two year,1,6
+CUST-00266,0.1213,Low,42,72.93,One year,2,9
+CUST-01083,0.1213,Low,69,60.38,Month-to-month,1,8
+CUST-00692,0.1212,Low,57,91.94,One year,1,8
+CUST-01990,0.121,Low,66,68.87,Month-to-month,2,8
+CUST-02558,0.1205,Low,62,99.03,Two year,0,1
+CUST-02274,0.1203,Low,33,58.76,Two year,2,10
+CUST-01002,0.1185,Low,53,30.6,One year,1,7
+CUST-01910,0.118,Low,67,73.74,Month-to-month,1,10
+CUST-02624,0.1178,Low,66,58.88,Month-to-month,1,8
+CUST-00016,0.1175,Low,56,65.12,One year,1,2
+CUST-02722,0.1168,Low,48,72.38,One year,3,10
+CUST-01443,0.1168,Low,67,100.64,Two year,3,7
+CUST-00110,0.1164,Low,51,22.39,One year,1,9
+CUST-00772,0.1159,Low,71,37.67,One year,0,2
+CUST-02344,0.1153,Low,53,79.03,Two year,1,4
+CUST-02305,0.115,Low,66,68.05,One year,0,8
+CUST-00433,0.1146,Low,59,35.89,Month-to-month,0,6
+CUST-01041,0.1138,Low,51,86.59,One year,0,10
+CUST-02018,0.1137,Low,52,63.32,One year,0,9
+CUST-01198,0.1136,Low,70,41.48,One year,1,6
+CUST-00345,0.1132,Low,65,72.77,Month-to-month,0,10
+CUST-01599,0.113,Low,61,49.84,One year,1,7
+CUST-00861,0.1129,Low,69,82.58,One year,0,9
+CUST-01569,0.1127,Low,65,44.77,Month-to-month,1,7
+CUST-02676,0.112,Low,43,51.73,One year,0,10
+CUST-02832,0.1115,Low,57,22.78,Month-to-month,1,3
+CUST-02286,0.1114,Low,60,59.0,Two year,1,1
+CUST-00736,0.1107,Low,48,15.0,One year,1,7
+CUST-01775,0.1107,Low,55,55.46,One year,1,8
+CUST-00092,0.1104,Low,58,48.27,Two year,1,5
+CUST-02652,0.1103,Low,63,86.76,One year,2,10
+CUST-01897,0.1103,Low,41,51.36,One year,1,6
+CUST-01243,0.1087,Low,69,95.06,Two year,1,7
+CUST-00202,0.1085,Low,65,37.0,One year,1,3
+CUST-00916,0.1081,Low,33,15.0,Month-to-month,0,7
+CUST-02097,0.1081,Low,67,63.65,Two year,2,5
+CUST-01336,0.1076,Low,71,90.27,Two year,0,3
+CUST-02803,0.1072,Low,71,56.0,One year,0,10
+CUST-00816,0.1053,Low,60,15.0,Month-to-month,2,7
+CUST-00195,0.1052,Low,69,62.91,Two year,3,1
+CUST-00793,0.105,Low,52,90.25,Month-to-month,2,9
+CUST-01495,0.1049,Low,30,15.0,Two year,0,5
+CUST-02174,0.1042,Low,55,66.18,One year,0,7
+CUST-02230,0.1041,Low,70,110.51,One year,0,2
+CUST-01728,0.1025,Low,41,48.3,Two year,2,10
+CUST-00025,0.1016,Low,56,93.33,Two year,0,10
+CUST-02659,0.1012,Low,48,48.81,Month-to-month,2,10
+CUST-00586,0.1009,Low,66,40.17,One year,2,3
+CUST-02953,0.1006,Low,67,92.39,One year,0,10
+CUST-02176,0.1006,Low,55,31.28,One year,2,3
+CUST-01201,0.1005,Low,63,39.75,Month-to-month,2,9
+CUST-02520,0.099,Low,71,93.26,One year,1,3
+CUST-02068,0.0988,Low,65,30.29,Two year,2,7
+CUST-02627,0.0985,Low,70,45.45,Month-to-month,1,4
+CUST-01486,0.0981,Low,62,76.81,Month-to-month,1,6
+CUST-00115,0.0981,Low,36,26.39,Two year,2,6
+CUST-00059,0.0977,Low,53,60.54,Two year,1,7
+CUST-00880,0.0974,Low,45,95.32,Two year,2,10
+CUST-01377,0.0963,Low,69,86.63,One year,0,7
+CUST-00504,0.0957,Low,62,62.92,Month-to-month,3,10
+CUST-02714,0.0956,Low,37,47.61,One year,2,8
+CUST-00293,0.0956,Low,68,50.31,One year,0,8
+CUST-01521,0.0952,Low,62,67.31,Two year,3,4
+CUST-02289,0.0946,Low,67,48.19,Month-to-month,1,9
+CUST-01679,0.0946,Low,66,86.12,One year,0,6
+CUST-01951,0.0944,Low,65,15.0,Month-to-month,1,9
+CUST-01109,0.0942,Low,67,15.71,Month-to-month,0,4
+CUST-02704,0.0936,Low,60,29.64,Two year,1,1
+CUST-02119,0.0931,Low,39,86.73,Two year,2,7
+CUST-00361,0.0931,Low,61,15.0,Month-to-month,1,10
+CUST-00860,0.093,Low,57,61.89,Two year,1,8
+CUST-01691,0.0928,Low,55,78.11,Two year,2,9
+CUST-01016,0.0924,Low,60,71.09,One year,0,6
+CUST-00084,0.0921,Low,60,66.85,Month-to-month,1,7
+CUST-02620,0.0906,Low,68,54.7,Month-to-month,2,9
+CUST-01934,0.0904,Low,68,38.59,Month-to-month,2,9
+CUST-00240,0.09,Low,45,76.11,Two year,1,10
+CUST-02640,0.0895,Low,61,63.41,One year,0,5
+CUST-02326,0.0885,Low,59,33.53,One year,0,6
+CUST-01058,0.0884,Low,55,113.08,One year,1,7
+CUST-01613,0.0878,Low,48,22.87,Month-to-month,2,7
+CUST-01676,0.0875,Low,70,36.25,One year,1,5
+CUST-02939,0.0875,Low,65,39.58,Month-to-month,0,10
+CUST-02675,0.0869,Low,67,38.42,Two year,1,2
+CUST-01641,0.0865,Low,52,39.52,One year,0,4
+CUST-02862,0.0863,Low,67,73.0,Two year,2,2
+CUST-02588,0.0863,Low,23,53.01,Two year,1,9
+CUST-01006,0.0862,Low,66,46.78,Month-to-month,0,7
+CUST-00042,0.0861,Low,54,51.26,Two year,0,9
+CUST-00763,0.0858,Low,68,72.58,Two year,1,4
+CUST-02451,0.0839,Low,60,110.58,Two year,1,8
+CUST-00220,0.0839,Low,65,61.58,Two year,2,7
+CUST-00028,0.0837,Low,59,28.81,One year,1,8
+CUST-00921,0.0834,Low,62,61.79,Two year,3,7
+CUST-02062,0.0834,Low,40,71.21,One year,1,8
+CUST-00969,0.0829,Low,66,69.49,Month-to-month,1,7
+CUST-00081,0.0827,Low,67,62.17,Two year,1,2
+CUST-02061,0.0825,Low,64,48.18,Two year,1,6
+CUST-02589,0.0813,Low,69,64.69,One year,0,7
+CUST-00274,0.0813,Low,69,26.74,Month-to-month,1,10
+CUST-02653,0.0812,Low,71,50.72,One year,0,8
+CUST-01465,0.0802,Low,61,49.71,Month-to-month,1,8
+CUST-01447,0.0799,Low,67,104.28,One year,0,9
+CUST-02365,0.0795,Low,54,60.13,Two year,2,10
+CUST-02771,0.0793,Low,47,104.87,Two year,0,8
+CUST-00002,0.0793,Low,55,48.26,One year,0,4
+CUST-02257,0.0772,Low,57,93.07,Two year,0,9
+CUST-00671,0.0768,Low,68,72.94,One year,3,10
+CUST-00416,0.0752,Low,49,15.15,Two year,0,8
+CUST-00024,0.0749,Low,66,79.9,One year,1,4
+CUST-01428,0.0747,Low,65,74.25,Two year,0,6
+CUST-01009,0.0737,Low,53,89.86,Two year,1,10
+CUST-00225,0.0733,Low,52,50.81,One year,0,8
+CUST-00864,0.0728,Low,55,70.35,Two year,0,4
+CUST-02611,0.0726,Low,69,63.41,Month-to-month,2,7
+CUST-00125,0.07,Low,61,66.42,One year,1,4
+CUST-00666,0.0698,Low,50,75.8,Two year,1,10
+CUST-00996,0.0691,Low,45,72.69,Two year,0,9
+CUST-02831,0.0691,Low,66,56.74,Two year,2,4
+CUST-00843,0.0681,Low,65,15.0,Month-to-month,1,7
+CUST-02963,0.0679,Low,70,27.35,One year,1,2
+CUST-02169,0.0675,Low,67,106.81,One year,0,6
+CUST-00317,0.0674,Low,52,29.6,One year,2,6
+CUST-00304,0.0664,Low,64,38.29,Month-to-month,3,10
+CUST-01723,0.0646,Low,47,48.64,Two year,1,10
+CUST-00999,0.0644,Low,69,15.0,Month-to-month,3,10
+CUST-02015,0.0644,Low,46,30.73,Two year,0,10
+CUST-02797,0.0642,Low,62,17.88,One year,2,8
+CUST-00551,0.063,Low,58,32.06,Two year,0,10
+CUST-00592,0.0622,Low,65,33.26,Month-to-month,1,6
+CUST-00675,0.0615,Low,45,46.04,One year,1,10
+CUST-00193,0.0614,Low,44,86.09,Two year,1,8
+CUST-00741,0.0607,Low,59,53.81,One year,0,8
+CUST-00782,0.0607,Low,46,45.82,One year,1,10
+CUST-00649,0.0605,Low,69,46.06,Two year,2,7
+CUST-01000,0.0604,Low,37,15.0,Two year,0,6
+CUST-00427,0.0598,Low,62,38.09,Two year,0,3
+CUST-02149,0.0587,Low,61,93.6,One year,0,9
+CUST-00757,0.0571,Low,53,70.34,One year,0,10
+CUST-01292,0.0568,Low,61,58.19,One year,0,10
+CUST-01143,0.0556,Low,67,67.36,Two year,1,2
+CUST-00037,0.0555,Low,61,79.68,Two year,0,5
+CUST-02233,0.0554,Low,67,15.0,Month-to-month,1,10
+CUST-01148,0.0554,Low,55,64.11,Two year,1,7
+CUST-01898,0.0553,Low,63,54.27,One year,1,7
+CUST-02927,0.0549,Low,44,61.5,Two year,2,7
+CUST-02690,0.0546,Low,70,18.0,Month-to-month,2,10
+CUST-00149,0.0545,Low,59,63.47,Two year,1,10
+CUST-00265,0.0534,Low,71,103.82,Two year,0,8
+CUST-01354,0.052,Low,65,53.99,Two year,0,9
+CUST-00527,0.0517,Low,66,75.95,One year,0,6
+CUST-02320,0.0517,Low,55,15.0,Two year,1,5
+CUST-01442,0.0517,Low,37,27.8,One year,0,3
+CUST-00470,0.0505,Low,67,91.97,One year,0,9
+CUST-01226,0.049,Low,69,74.24,Two year,2,10
+CUST-00579,0.0456,Low,64,40.19,Two year,1,2
+CUST-02417,0.045,Low,44,36.3,Two year,1,10
+CUST-01692,0.0434,Low,64,42.73,One year,1,10
+CUST-01012,0.0431,Low,57,57.0,Two year,1,10
+CUST-01606,0.0407,Low,64,70.12,Two year,0,8
+CUST-01939,0.0402,Low,69,15.0,Two year,0,9
+CUST-02173,0.0361,Low,71,50.42,One year,1,9
+CUST-00530,0.0352,Low,66,29.19,Two year,1,8
+CUST-01930,0.0348,Low,68,54.67,Two year,0,3
+CUST-01004,0.0345,Low,63,34.33,Month-to-month,0,10
+CUST-01912,0.0323,Low,64,23.91,One year,0,8
+CUST-01346,0.0321,Low,71,73.26,Two year,0,8
+CUST-02363,0.0306,Low,69,68.09,Two year,0,9
+CUST-02319,0.0293,Low,61,67.86,Two year,0,9
+CUST-02878,0.0287,Low,67,55.87,One year,0,8
+CUST-01815,0.0264,Low,63,15.0,Month-to-month,0,9
+CUST-00565,0.0168,Low,64,30.0,Two year,0,10
